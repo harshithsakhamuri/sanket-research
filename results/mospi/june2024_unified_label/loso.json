@@ -1,0 +1,122 @@
+{
+  "model": "xgb",
+  "rule": "sectors with >= 30 projects and >= 5 of each class; train on all other sectors (uncalibrated pipeline), score the held-out sector",
+  "n_sectors_evaluated": 6,
+  "sectors_excluded": [
+    "ATOMIC ENERGY",
+    "DEPARTMENT OF HIGHER EDUCATION",
+    "DONER",
+    "DPIIT",
+    "FINANCE",
+    "HEALTH AND FAMILY WELFARE",
+    "HOME AFFAIRS",
+    "MINES",
+    "SHIPPING AND PORTS",
+    "SOCIAL JUSTICE",
+    "STEEL",
+    "TELECOMMUNICATIONS",
+    "URBAN DEVELOPMENT",
+    "WATER RESOURCES"
+  ],
+  "weighted_mean_auc": 0.9488243745887112,
+  "min_auc": 0.8633250311332504,
+  "max_auc": 1.0,
+  "per_sector": [
+    {
+      "sector": "ROAD TRANSPORT AND HIGHWAYS",
+      "n": 1049,
+      "delay_rate": 0.674928503336511,
+      "auc": 0.9585383634044105,
+      "auc_ci_low": 0.9478976173377385,
+      "auc_ci_high": 0.9675761241214835,
+      "brier": 0.08148481696844101,
+      "auc_ci": {
+        "estimate": 0.9585383634044105,
+        "ci_low": 0.9478976173377385,
+        "ci_high": 0.9675761241214835,
+        "se": 0.005112547998342576,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "RAILWAYS",
+      "n": 211,
+      "delay_rate": 0.5639810426540285,
+      "auc": 0.9320423821702594,
+      "auc_ci_low": 0.9003766378546251,
+      "auc_ci_high": 0.9615916877064329,
+      "brier": 0.10128635913133621,
+      "auc_ci": {
+        "estimate": 0.9320423821702594,
+        "ci_low": 0.9003766378546251,
+        "ci_high": 0.9615916877064329,
+        "se": 0.01622521571768569,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "PETROLEUM",
+      "n": 117,
+      "delay_rate": 0.6239316239316239,
+      "auc": 0.8633250311332504,
+      "auc_ci_low": 0.7925063703273351,
+      "auc_ci_high": 0.9256052822571499,
+      "brier": 0.1756761372089386,
+      "auc_ci": {
+        "estimate": 0.8633250311332504,
+        "ci_low": 0.7925063703273351,
+        "ci_high": 0.9256052822571499,
+        "se": 0.0340845677480353,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "COAL",
+      "n": 116,
+      "delay_rate": 0.4827586206896552,
+      "auc": 0.9642857142857142,
+      "auc_ci_low": 0.9247247081618754,
+      "auc_ci_high": 0.9925785531395019,
+      "brier": 0.058192744851112366,
+      "auc_ci": {
+        "estimate": 0.9642857142857142,
+        "ci_low": 0.9247247081618754,
+        "ci_high": 0.9925785531395019,
+        "se": 0.0177353307289341,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "POWER",
+      "n": 108,
+      "delay_rate": 0.6388888888888888,
+      "auc": 0.9457450761798588,
+      "auc_ci_low": 0.8989541903409091,
+      "auc_ci_high": 0.9832508564902931,
+      "brier": 0.07290748506784439,
+      "auc_ci": {
+        "estimate": 0.9457450761798588,
+        "ci_low": 0.8989541903409091,
+        "ci_high": 0.9832508564902931,
+        "se": 0.021178670206516828,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "CIVIL AVIATION",
+      "n": 37,
+      "delay_rate": 0.7297297297297297,
+      "auc": 1.0,
+      "auc_ci_low": 0.9999999999999999,
+      "auc_ci_high": 1.0,
+      "brier": 0.04036448523402214,
+      "auc_ci": {
+        "estimate": 1.0,
+        "ci_low": 0.9999999999999999,
+        "ci_high": 1.0,
+        "se": 1.825195409314665e-17,
+        "n_resamples": 1000
+      }
+    }
+  ]
+}

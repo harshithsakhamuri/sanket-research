@@ -1,0 +1,85 @@
+{
+  "scope": "flagged projects in the held-out test split (descriptive, not real-time tracking)",
+  "min_n_for_interpretation": 100,
+  "stage_sizes_full_dataset": {
+    "Acquisition": 3945,
+    "Compensation": 3184,
+    "Handover": 1628,
+    "Objection": 1094,
+    "Notification": 146,
+    "Survey": 3
+  },
+  "stage_sizes_test": {
+    "Acquisition": 748,
+    "Compensation": 642,
+    "Handover": 339,
+    "Objection": 241,
+    "Notification": 30
+  },
+  "flagged_by_stage_test": {
+    "Compensation": 507,
+    "Acquisition": 416,
+    "Objection": 228,
+    "Handover": 119,
+    "Notification": 30
+  },
+  "overall_factor_shares": [
+    {
+      "stage": "ALL",
+      "n_flagged": 1300,
+      "factor": "acquired_land_parcels",
+      "share_in_minimal_action_set": 0.9276923076923077,
+      "share_top_shap_lever": 0.45,
+      "reliable": true
+    },
+    {
+      "stage": "ALL",
+      "n_flagged": 1300,
+      "factor": "compensation_pending",
+      "share_in_minimal_action_set": 0.27615384615384614,
+      "share_top_shap_lever": 0.2723076923076923,
+      "reliable": true
+    },
+    {
+      "stage": "ALL",
+      "n_flagged": 1300,
+      "factor": "approval_pending_days",
+      "share_in_minimal_action_set": 0.16615384615384615,
+      "share_top_shap_lever": 0.16,
+      "reliable": true
+    },
+    {
+      "stage": "ALL",
+      "n_flagged": 1300,
+      "factor": "legal_cases",
+      "share_in_minimal_action_set": 0.12076923076923077,
+      "share_top_shap_lever": 0.06615384615384616,
+      "reliable": true
+    },
+    {
+      "stage": "ALL",
+      "n_flagged": 1300,
+      "factor": "survey_completed_percent",
+      "share_in_minimal_action_set": 0.07461538461538461,
+      "share_top_shap_lever": 0.006923076923076923,
+      "reliable": true
+    },
+    {
+      "stage": "ALL",
+      "n_flagged": 1300,
+      "factor": "objections_count",
+      "share_in_minimal_action_set": 0.026923076923076925,
+      "share_top_shap_lever": 0.036923076923076927,
+      "reliable": true
+    },
+    {
+      "stage": "ALL",
+      "n_flagged": 1300,
+      "factor": "documents_pending",
+      "share_in_minimal_action_set": 0.0,
+      "share_top_shap_lever": 0.0038461538461538464,
+      "reliable": true
+    }
+  ],
+  "shap_base_value_log_odds": -0.0970258170108503
+}

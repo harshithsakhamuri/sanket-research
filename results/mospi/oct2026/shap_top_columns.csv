@@ -1,0 +1,16 @@
+column,mean_abs_shap
+num__approval_year,2.5115063
+num__planned_duration_months,2.058552
+num__log_original_cost,0.2524087
+cat__sector_Roads & Highways,0.22491094
+cat__agency_NHAI,0.15169899
+num__is_north_east,0.12571333
+cat__state_infrequent_sklearn,0.077808544
+cat__state_Maharashtra,0.057437416
+cat__agency_infrequent_sklearn,0.05533626
+cat__state_Karnataka,0.05518694
+cat__sector_Coal,0.054140925
+cat__sector_Railways,0.04586256
+cat__state_Uttar Pradesh,0.042247016
+cat__state_Chhattisgarh,0.039652012
+cat__state_Gujarat,0.0391843

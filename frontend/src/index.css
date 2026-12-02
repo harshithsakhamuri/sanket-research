@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #f7f5ef; color: #13201b; }
+body { font-family: "Plus Jakarta Sans", system-ui, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+input, select, textarea, button { font: inherit; }
+
+@layer components {
+  .field { @apply w-full rounded-xl border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-ink-3 transition focus:outline-none focus:border-brand-400 focus:ring-4 focus:ring-brand-100 disabled:bg-surface disabled:text-ink-2; }
+  .label { @apply block text-xs font-semibold text-ink-2 mb-1.5 tracking-wide; }
+  .eyebrow { @apply text-[11px] font-bold uppercase tracking-[0.14em] text-gold-600; }
+}
+
+input[type="range"] { accent-color: #1c7358; }
+.leaflet-container { font: inherit; background: #eaf0ec; }
+.grain { background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px); background-size: 14px 14px; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .45s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }

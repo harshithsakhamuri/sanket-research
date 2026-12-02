@@ -1,0 +1,76 @@
+{
+  "model": "lr",
+  "rule": "sectors with >= 30 projects and >= 5 of each class; train on all other sectors (uncalibrated pipeline), score the held-out sector",
+  "n_sectors_evaluated": 3,
+  "sectors_excluded": [
+    "Aviation & Aviation Infrastructure",
+    "Coal",
+    "Construction",
+    "Education",
+    "Electricity Generation",
+    "Energy Storage",
+    "Healthcare",
+    "Metals & Mining",
+    "Oil & Gas",
+    "Real Estate",
+    "Shipping",
+    "Steel",
+    "Telecommunication",
+    "Tourism; Hospitality & Wellness",
+    "Urban Public Transport",
+    "Water Resources"
+  ],
+  "weighted_mean_auc": 0.7444501504490417,
+  "min_auc": 0.7192276749798874,
+  "max_auc": 0.7893518518518519,
+  "per_sector": [
+    {
+      "sector": "Roads & Highways",
+      "n": 337,
+      "delay_rate": 0.19287833827893175,
+      "auc": 0.7489819004524887,
+      "auc_ci_low": 0.6781811316338352,
+      "auc_ci_high": 0.803596127112555,
+      "brier": 0.14636482226407588,
+      "auc_ci": {
+        "estimate": 0.7489819004524887,
+        "ci_low": 0.6781811316338352,
+        "ci_high": 0.803596127112555,
+        "se": 0.03169286035296811,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Railways",
+      "n": 146,
+      "delay_rate": 0.22602739726027396,
+      "auc": 0.7192276749798874,
+      "auc_ci_low": 0.6289126404539667,
+      "auc_ci_high": 0.8033780944810356,
+      "brier": 0.1669858494981467,
+      "auc_ci": {
+        "estimate": 0.7192276749798874,
+        "ci_low": 0.6289126404539667,
+        "ci_high": 0.8033780944810356,
+        "se": 0.04388551773011559,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Transmission & Distribution",
+      "n": 48,
+      "delay_rate": 0.25,
+      "auc": 0.7893518518518519,
+      "auc_ci_low": 0.6365388431013431,
+      "auc_ci_high": 0.9070830150241915,
+      "brier": 0.1581320647013023,
+      "auc_ci": {
+        "estimate": 0.7893518518518519,
+        "ci_low": 0.6365388431013431,
+        "ci_high": 0.9070830150241915,
+        "se": 0.06987402679241618,
+        "n_resamples": 1000
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "finished_at": "2026-11-18T07:45:54+00:00",
+  "seed": 42,
+  "data_path": "Data\\land_acquisition_delay_dataset_10000.csv",
+  "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "libraries": {
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "dice-ml": "0.12"
+  },
+  "step_seconds": {
+    "recourse_ablation": 1571.6520674000058,
+    "fairness": 0.7745528000086779,
+    "runtime": 142.0597018999979,
+    "confidence": 118.60065150000446,
+    "figures_tables_summary": 7.283299199989415
+  },
+  "total_seconds": 1841.537417200001,
+  "args": {
+    "only": [
+      "recourse_ablation",
+      "fairness",
+      "runtime",
+      "confidence"
+    ],
+    "no_figures": false,
+    "figures_only": false,
+    "retrain": false,
+    "ablation_fallback": true
+  },
+  "partial_runs": [
+    {
+      "finished_at": "2026-11-18T15:13:00+00:00",
+      "seed": 42,
+      "data_path": "Data\\land_acquisition_delay_dataset_10000.csv",
+      "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0",
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "libraries": {
+        "scikit-learn": "1.9.1",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.4.1",
+        "shap": "0.54.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "dice-ml": "0.12"
+      },
+      "step_seconds": {
+        "frontier": 208.20617770000536,
+        "mondrian": 1.150579299996025
+      },
+      "total_seconds": 209.54274000000441,
+      "args": {
+        "only": [
+          "mondrian",
+          "frontier"
+        ],
+        "no_figures": true,
+        "figures_only": false,
+        "retrain": false,
+        "ablation_fallback": false
+      }
+    },
+    {
+      "finished_at": "2026-11-29T13:53:34+00:00",
+      "seed": 42,
+      "data_path": "Data\\land_acquisition_delay_dataset_10000.csv",
+      "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0",
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "libraries": {
+        "scikit-learn": "1.9.1",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.4.1",
+        "shap": "0.54.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "dice-ml": "0.12"
+      },
+      "step_seconds": {
+        "figures_tables_summary": 18.22651560002123
+      },
+      "total_seconds": 18.352993799984688,
+      "args": {
+        "only": null,
+        "no_figures": false,
+        "figures_only": true,
+        "retrain": false,
+        "ablation_fallback": false,
+        "mospi": false
+      }
+    },
+    {
+      "finished_at": "2026-11-29T13:54:05+00:00",
+      "seed": 42,
+      "data_path": "Data\\land_acquisition_delay_dataset_10000.csv",
+      "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0",
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "libraries": {
+        "scikit-learn": "1.9.1",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.4.1",
+        "shap": "0.54.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "dice-ml": "0.12"
+      },
+      "step_seconds": {
+        "figures_tables_summary": 19.008729799999855
+      },
+      "total_seconds": 19.143313000007765,
+      "args": {
+        "only": null,
+        "no_figures": false,
+        "figures_only": true,
+        "retrain": false,
+        "ablation_fallback": false,
+        "mospi": false
+      }
+    },
+    {
+      "finished_at": "2026-12-02T05:33:49+00:00",
+      "seed": 42,
+      "data_path": "Data\\land_acquisition_delay_dataset_10000.csv",
+      "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0",
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "libraries": {
+        "scikit-learn": "1.9.1",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.4.1",
+        "shap": "0.54.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "dice-ml": "0.12"
+      },
+      "step_seconds": {
+        "figures_tables_summary": 7.500233000027947
+      },
+      "total_seconds": 7.54724000004353,
+      "args": {
+        "only": null,
+        "no_figures": false,
+        "figures_only": true,
+        "retrain": false,
+        "ablation_fallback": false,
+        "mospi": false
+      }
+    }
+  ]
+}

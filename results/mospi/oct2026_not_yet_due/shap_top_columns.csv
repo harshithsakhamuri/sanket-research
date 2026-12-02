@@ -1,0 +1,16 @@
+column,mean_abs_shap
+num__approval_year,1.6448404871213247
+num__planned_duration_months,1.6029325055391463
+cat__agency_NHAI,0.269964325750038
+cat__state_infrequent_sklearn,0.22343413777428026
+cat__state_Maharashtra,0.18631399279205021
+cat__agency_MoRTH,0.17769726594640745
+cat__sector_Coal,0.1504489994920587
+cat__state_Madhya Pradesh,0.131086207772405
+num__log_original_cost,0.1284707906598164
+cat__state_Karnataka,0.11796753808201046
+cat__sector_Oil & Gas,0.10775971749206116
+num__is_north_east,0.09275803322928278
+cat__state_Jharkhand,0.08376929982266276
+cat__agency_infrequent_sklearn,0.07892014091574451
+cat__state_Uttar Pradesh,0.0661845131093633

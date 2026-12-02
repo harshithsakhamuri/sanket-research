@@ -1,0 +1,67 @@
+{
+  "selected_model": "gb",
+  "selection_rule": "highest mean ROC-AUC over repeated stratified 5x3 CV",
+  "top3": [
+    "gb",
+    "xgb",
+    "lgbm"
+  ],
+  "top3_pairwise_nadeau_bengio": [
+    {
+      "reference": "gb",
+      "other": "xgb",
+      "metric": "auc",
+      "mean_diff": 0.0006351508052786577,
+      "t": 0.4239884141296112,
+      "p_value": 0.6780166788493392,
+      "dof": 14
+    },
+    {
+      "reference": "gb",
+      "other": "xgb",
+      "metric": "brier",
+      "mean_diff": -0.00035786305740232637,
+      "t": -0.4660044908271155,
+      "p_value": 0.648379792426493,
+      "dof": 14
+    },
+    {
+      "reference": "gb",
+      "other": "lgbm",
+      "metric": "auc",
+      "mean_diff": 0.0029834471697665213,
+      "t": 1.6737421727012656,
+      "p_value": 0.11636757958648453,
+      "dof": 14
+    },
+    {
+      "reference": "gb",
+      "other": "lgbm",
+      "metric": "brier",
+      "mean_diff": -0.0018469352627730252,
+      "t": -1.9962757170054177,
+      "p_value": 0.06573258272869809,
+      "dof": 14
+    },
+    {
+      "reference": "xgb",
+      "other": "lgbm",
+      "metric": "auc",
+      "mean_diff": 0.0023482963644878637,
+      "t": 2.164596428213467,
+      "p_value": 0.04818768556287126,
+      "dof": 14
+    },
+    {
+      "reference": "xgb",
+      "other": "lgbm",
+      "metric": "brier",
+      "mean_diff": -0.0014890722053706987,
+      "t": -2.3860105646604057,
+      "p_value": 0.03170663428646473,
+      "dof": 14
+    }
+  ],
+  "runtime_seconds": 64.0613269999958,
+  "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0"
+}

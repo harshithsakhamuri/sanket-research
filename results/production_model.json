@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "model_name": "gb",
+    "model_label": "Gradient boosting",
+    "model_description": {
+      "key": "gb",
+      "label": "Gradient boosting",
+      "class": "GradientBoostingClassifier",
+      "params": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 200,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 0.8,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "calibration_method": "sigmoid",
+    "trained_at": "2026-11-18T03:35:07+00:00",
+    "data_path": "Data\\land_acquisition_delay_dataset_10000.csv",
+    "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0",
+    "seed": 42,
+    "split": {
+      "train": 6000,
+      "validation": 2000,
+      "test": 2000,
+      "proportions": [
+        0.6,
+        0.2,
+        0.2
+      ]
+    },
+    "n_train_rows": 6000,
+    "n_feedback_rows": 0,
+    "features": [
+      "district",
+      "current_stage",
+      "total_land_parcels",
+      "acquired_land_parcels",
+      "pending_land_parcels",
+      "total_landowners",
+      "compensation_pending",
+      "legal_cases",
+      "documents_pending",
+      "approval_pending_days",
+      "objections_count",
+      "survey_completed_percent",
+      "previous_delay_days",
+      "land_pending_percent"
+    ],
+    "actionable": {
+      "acquired_land_parcels": 1,
+      "compensation_pending": -1,
+      "legal_cases": -1,
+      "documents_pending": -1,
+      "objections_count": -1,
+      "survey_completed_percent": 1,
+      "approval_pending_days": -1
+    },
+    "immutable": [
+      "district",
+      "current_stage",
+      "total_land_parcels",
+      "total_landowners",
+      "previous_delay_days"
+    ],
+    "derived": [
+      "pending_land_parcels",
+      "land_pending_percent"
+    ],
+    "selection_rule": "highest mean ROC-AUC over repeated stratified 5x3 CV",
+    "python": "3.12.10",
+    "libraries": {
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "shap": "0.54.1",
+      "pandas": "3.1.1",
+      "numpy": "2.5.5"
+    },
+    "training_seconds": 76.2767262999987
+  },
+  "cv_summary_selected": {
+    "model": "gb",
+    "auc_mean": 0.8243030673160909,
+    "auc_std": 0.008175908556537284,
+    "pr_auc_mean": 0.8232844548726369,
+    "pr_auc_std": 0.008605578308864308,
+    "f1_mean": 0.7315413044717513,
+    "f1_std": 0.007901986431525745,
+    "f2_mean": 0.832106196188866,
+    "f2_std": 0.005307323461027081,
+    "brier_mean": 0.16969684586053335,
+    "brier_std": 0.0037978951802330892,
+    "ece_mean": 0.025878958942768485,
+    "ece_std": 0.006412548189877902,
+    "fit_seconds_mean": 11.600036326666789,
+    "fit_seconds_std": 1.6765509735587858,
+    "label": "Gradient boosting"
+  },
+  "default_threshold": {
+    "cost_ratio": 2.0,
+    "threshold": 0.305,
+    "bayes_threshold": 0.3333333333333333,
+    "validation_expected_cost": 0.361
+  },
+  "tiers": {
+    "low": 0.095,
+    "critical": 0.81,
+    "low_max_rate": 0.1,
+    "critical_min_rate": 0.9
+  },
+  "conformal": {
+    "alpha": 0.1,
+    "qhat": 0.7055782009679823,
+    "n_calibration": 2000
+  },
+  "test": {
+    "auc": 0.8217593219353163,
+    "pr_auc": 0.8161443973697637,
+    "brier": 0.17103260507243306,
+    "ece": 0.023939391126315053,
+    "at_default_threshold": {
+      "threshold": 0.305,
+      "tp": 824,
+      "fp": 476,
+      "tn": 577,
+      "fn": 123,
+      "accuracy": 0.7005,
+      "precision": 0.6338461538461538,
+      "recall": 0.870116156282999,
+      "specificity": 0.5479582146248813,
+      "f1": 0.7334223408989764,
+      "f2": 0.809748427672956,
+      "flag_rate": 0.65
+    },
+    "uncalibrated": {
+      "auc": 0.8217593219353163,
+      "pr_auc": 0.8161443973697637,
+      "brier": 0.17103873938447012,
+      "ece": 0.02474807212110871
+    },
+    "conformal": {
+      "alpha": 0.1,
+      "target_coverage": 0.9,
+      "qhat": 0.7055782009679823,
+      "n": 2000,
+      "coverage": 0.901,
+      "coverage_delayed": 0.880675818373812,
+      "coverage_not_delayed": 0.9192782526115859,
+      "mean_set_size": 1.387,
+      "share_singleton": 0.613,
+      "share_uncertain_both": 0.387,
+      "share_empty": 0.0,
+      "singleton_accuracy": 0.8384991843393148
+    },
+    "tier_rates": [
+      {
+        "tier": "Low",
+        "n": 108,
+        "observed_delay_rate": 0.07407407407407407
+      },
+      {
+        "tier": "Medium",
+        "n": 592,
+        "observed_delay_rate": 0.19425675675675674
+      },
+      {
+        "tier": "High",
+        "n": 941,
+        "observed_delay_rate": 0.5324123273113709
+      },
+      {
+        "tier": "Critical",
+        "n": 359,
+        "observed_delay_rate": 0.8997214484679665
+      }
+    ]
+  },
+  "validation": {
+    "auc": 0.8171824655457178,
+    "pr_auc": 0.8169474408391435,
+    "brier": 0.17311762162875943,
+    "ece": 0.028045354651544403,
+    "at_default_threshold": {
+      "threshold": 0.305,
+      "tp": 815,
+      "fp": 458,
+      "tn": 595,
+      "fn": 132,
+      "accuracy": 0.705,
+      "precision": 0.6402199528672428,
+      "recall": 0.8606124604012672,
+      "specificity": 0.5650522317188984,
+      "f1": 0.7342342342342343,
+      "f2": 0.8051768425212409,
+      "flag_rate": 0.6365
+    }
+  }
+}

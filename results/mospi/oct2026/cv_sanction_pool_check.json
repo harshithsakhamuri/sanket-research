@@ -1,0 +1,79 @@
+{
+  "pool_reported": [
+    "majority",
+    "lr",
+    "rf",
+    "gb",
+    "hgb",
+    "lgbm",
+    "xgb"
+  ],
+  "pool_extra": [
+    "dt",
+    "svc"
+  ],
+  "not_applicable": {
+    "stage_lr": "the reports have no project-stage field"
+  },
+  "selection_rule": "highest mean ROC-AUC over repeated stratified 5x3 CV (majority baseline excluded)",
+  "selected_model_reported": "xgb",
+  "selected_model_full_pool": "xgb",
+  "selection_unchanged": true,
+  "rank_of_extra": {
+    "dt": 7,
+    "svc": 6
+  },
+  "n_ranked": 8,
+  "cv_auc": {
+    "xgb": {
+      "mean": 0.967970562744904,
+      "std": 0.006629294223353087
+    },
+    "gb": {
+      "mean": 0.9661595057421521,
+      "std": 0.0071576370850871575
+    },
+    "lr": {
+      "mean": 0.9660913470915582,
+      "std": 0.007183487810279342
+    },
+    "hgb": {
+      "mean": 0.9655721386501341,
+      "std": 0.006496102510107449
+    },
+    "lgbm": {
+      "mean": 0.9654359834446988,
+      "std": 0.007275349051931684
+    },
+    "svc": {
+      "mean": 0.9524741893221288,
+      "std": 0.01022053423025095
+    },
+    "dt": {
+      "mean": 0.9471136807240664,
+      "std": 0.009683893735287085
+    },
+    "rf": {
+      "mean": 0.9321630396320979,
+      "std": 0.018174011922411516
+    },
+    "majority": {
+      "mean": 0.5,
+      "std": 0.0
+    }
+  },
+  "nadeau_bengio_selected_vs_extra_auc": {
+    "dt": {
+      "mean_diff": 0.020856882020837634,
+      "t": 6.060408179966692,
+      "p_value": 2.934437641186511e-05,
+      "dof": 14
+    },
+    "svc": {
+      "mean_diff": 0.01549637342277516,
+      "t": 3.603698384602071,
+      "p_value": 0.00287729075141481,
+      "dof": 14
+    }
+  }
+}

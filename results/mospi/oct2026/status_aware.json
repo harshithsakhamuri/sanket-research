@@ -1,0 +1,38 @@
+{
+  "label": "STATUS-AWARE VARIANT (uses expenditure share and physical progress as of October 2026; not known at sanction)",
+  "model": "xgb",
+  "features": [
+    "agency",
+    "sector",
+    "state",
+    "log_original_cost",
+    "approval_year",
+    "planned_duration_months",
+    "is_north_east",
+    "expenditure_share",
+    "physical_progress_pct"
+  ],
+  "test_uncalibrated": {
+    "auc": {
+      "estimate": 0.9678182384064737,
+      "ci_low": 0.9505658160194448,
+      "ci_high": 0.9824036993581101,
+      "se": 0.008103662496475171,
+      "n_resamples": 1000
+    },
+    "pr_auc": {
+      "estimate": 0.9828470665118032,
+      "ci_low": 0.9728801869701015,
+      "ci_high": 0.9906093376420123,
+      "se": 0.004554790830253034,
+      "n_resamples": 1000
+    },
+    "brier": {
+      "estimate": 0.0666036605834961,
+      "ci_low": 0.04873607270419598,
+      "ci_high": 0.08616322614252567,
+      "se": 0.009648549289877191,
+      "n_resamples": 1000
+    }
+  }
+}

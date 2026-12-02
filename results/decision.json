@@ -1,0 +1,72 @@
+{
+  "default_cost_ratio": 2.0,
+  "default_threshold": {
+    "cost_ratio": 2.0,
+    "threshold": 0.305,
+    "bayes_threshold": 0.3333333333333333,
+    "validation_expected_cost": 0.361
+  },
+  "test_at_default": {
+    "threshold": 0.305,
+    "tp": 824,
+    "fp": 476,
+    "tn": 577,
+    "fn": 123,
+    "accuracy": 0.7005,
+    "precision": 0.6338461538461538,
+    "recall": 0.870116156282999,
+    "specificity": 0.5479582146248813,
+    "f1": 0.7334223408989764,
+    "f2": 0.809748427672956,
+    "flag_rate": 0.65
+  },
+  "tiers": {
+    "low": 0.095,
+    "critical": 0.81,
+    "low_max_rate": 0.1,
+    "critical_min_rate": 0.9
+  },
+  "tier_rates_test": [
+    {
+      "tier": "Low",
+      "n": 108,
+      "delayed": 8,
+      "observed_delay_rate": 0.07407407407407407,
+      "ci_low": 0.038010248502649,
+      "ci_high": 0.13939676209755175,
+      "mean_predicted": 0.07018338222185702
+    },
+    {
+      "tier": "Medium",
+      "n": 592,
+      "delayed": 115,
+      "observed_delay_rate": 0.19425675675675674,
+      "ci_low": 0.16440033745133298,
+      "ci_high": 0.22805550024807436,
+      "mean_predicted": 0.20051021725267287
+    },
+    {
+      "tier": "High",
+      "n": 941,
+      "delayed": 501,
+      "observed_delay_rate": 0.5324123273113709,
+      "ci_low": 0.5004658409945837,
+      "ci_high": 0.5640952548661173,
+      "mean_predicted": 0.5477438241770628
+    },
+    {
+      "tier": "Critical",
+      "n": 359,
+      "delayed": 323,
+      "observed_delay_rate": 0.8997214484679665,
+      "ci_low": 0.8642948002754507,
+      "ci_high": 0.9266842705420666,
+      "mean_predicted": 0.9014142434076197
+    }
+  ],
+  "net_benefit_at_default": 0.3096428571428571,
+  "model_beats_defaults_threshold_range": [
+    0.06,
+    0.95
+  ]
+}

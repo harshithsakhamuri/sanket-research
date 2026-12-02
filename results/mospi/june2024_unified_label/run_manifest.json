@@ -1,0 +1,33 @@
+{
+  "finished_at": "2026-12-02T05:26:45+00:00",
+  "seed": 42,
+  "python": "3.12.10",
+  "libraries": {
+    "pdfplumber": "0.11.11",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "step_seconds": {
+    "profile": 0.031964900030288845,
+    "cv": 10.502658299985342,
+    "pool_check": 1.0315203000209294,
+    "heldout": 78.28394059999846,
+    "snapshot": 18.08444629999576,
+    "elapsed_baseline": 11.702741499990225,
+    "loso": 11.955236200010404,
+    "shap": 0.2175083999754861,
+    "regression": 36.43750020000152,
+    "status_aware": 24.090028299950063,
+    "figures_tables_summary": 3.630532699986361
+  },
+  "total_seconds": 195.99632859998383,
+  "args": {
+    "skip_extract": true,
+    "figures_only": false,
+    "study": "june2024_unified"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "target": "time_overrun_months",
+  "features": [
+    "agency",
+    "sector",
+    "state",
+    "log_original_cost",
+    "approval_year",
+    "planned_duration_months",
+    "is_north_east"
+  ],
+  "cv": [
+    {
+      "model": "hgb",
+      "mae_mean": 7.191013034800505,
+      "mae_std": 1.2944217054641811,
+      "rmse_mean": 26.767706056888585,
+      "rmse_std": 26.05441736479292,
+      "r2_mean": 0.6245697236891888,
+      "r2_std": 0.26743607885181553,
+      "spearman_mean": 0.8790574761990516,
+      "spearman_std": 0.01722117619196244
+    },
+    {
+      "model": "ridge",
+      "mae_mean": 7.965853238883167,
+      "mae_std": 0.3996444195821851,
+      "rmse_mean": 12.893221437739815,
+      "rmse_std": 3.823351703628054,
+      "r2_mean": 0.86195959698863,
+      "r2_std": 0.0536511963941173,
+      "spearman_mean": 0.8944710871330221,
+      "spearman_std": 0.016140617005359067
+    },
+    {
+      "model": "mean",
+      "mae_mean": 20.515025686016,
+      "mae_std": 1.8874754195937,
+      "rmse_mean": 39.39387777869319,
+      "rmse_std": 22.683581740414933,
+      "r2_mean": -0.004054989606687457,
+      "r2_std": 0.004850996945233431,
+      "spearman_mean": null,
+      "spearman_std": null
+    }
+  ],
+  "best_by_cv_mae": "hgb",
+  "test_fit_on": "train+validation (no tuning)",
+  "test": {
+    "mae": {
+      "estimate": 7.876757207929759,
+      "ci_low": 6.163415461819082,
+      "ci_high": 10.083818258811721,
+      "se": 1.0056085103130188,
+      "n_resamples": 1000
+    },
+    "r2": {
+      "estimate": 0.5327912400366464,
+      "ci_low": 0.33670376770727656,
+      "ci_high": 0.8251176238176515,
+      "se": 0.14144746416860468,
+      "n_resamples": 1000
+    },
+    "spearman": {
+      "estimate": 0.8766309650483742,
+      "ci_low": 0.8310947695540429,
+      "ci_high": 0.9090695361150987,
+      "se": 0.019843210964690827,
+      "n_resamples": 1000
+    },
+    "mae_mean_baseline": {
+      "estimate": 20.022308366807888,
+      "ci_low": 17.66909246899065,
+      "ci_high": 22.39830459113031,
+      "se": 1.2464205979778986,
+      "n_resamples": 1000
+    }
+  }
+}

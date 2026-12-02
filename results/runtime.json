@@ -1,0 +1,121 @@
+{
+  "machine": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+    "logical_cores": 20,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "implementation": "CPython",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "dice-ml": "0.12"
+  },
+  "n_projects": 200,
+  "sample_seed": 42,
+  "sampled_from": 1300,
+  "execution": "single process, sequential, one warm-up call per method excluded",
+  "per_project_scope": {
+    "ours": "full recourse search (grid + tightening, model evaluations included)",
+    "rule_minimum/rule_full/maximal": "plan construction only (no model call needed)",
+    "shap_topk": "SHAP for the project + plan construction",
+    "nun": "nearest search over the precomputed candidate set",
+    "dice": "one DiCE random counterfactual (explainer reused)"
+  },
+  "setup_seconds": {
+    "shap_explainer": 0.007257499994011596,
+    "nun_candidate_set": 0.013749700010521337,
+    "dice_explainer": 0.01042899998719804
+  },
+  "methods": [
+    {
+      "method": "ours",
+      "n": 200,
+      "mean_seconds": 0.2800885430002381,
+      "median_seconds": 0.30044790000101784,
+      "p95_seconds": 0.32435635999572693,
+      "max_seconds": 0.7064187000069069,
+      "total_seconds": 56.01770860004763
+    },
+    {
+      "method": "ours_margin_0.05",
+      "n": 200,
+      "mean_seconds": 0.2917065914995328,
+      "median_seconds": 0.29932520000147633,
+      "p95_seconds": 0.4168992000013531,
+      "max_seconds": 0.5676763000083156,
+      "total_seconds": 58.34131829990656
+    },
+    {
+      "method": "rule_minimum",
+      "n": 200,
+      "mean_seconds": 0.0009495264994620811,
+      "median_seconds": 0.0009420499991392717,
+      "p95_seconds": 0.0010300549991370644,
+      "max_seconds": 0.0012136000004829839,
+      "total_seconds": 0.18990529989241622
+    },
+    {
+      "method": "rule_full",
+      "n": 200,
+      "mean_seconds": 0.0009411850002652499,
+      "median_seconds": 0.0009340500109829009,
+      "p95_seconds": 0.001017839994165115,
+      "max_seconds": 0.001341299997875467,
+      "total_seconds": 0.18823700005305
+    },
+    {
+      "method": "maximal",
+      "n": 200,
+      "mean_seconds": 0.0017240820001461544,
+      "median_seconds": 0.0016935500025283545,
+      "p95_seconds": 0.0018804449959134216,
+      "max_seconds": 0.003784900007303804,
+      "total_seconds": 0.34481640002923086
+    },
+    {
+      "method": "shap_top1",
+      "n": 200,
+      "mean_seconds": 0.005851826999351033,
+      "median_seconds": 0.0057085999942501076,
+      "p95_seconds": 0.006628520002414006,
+      "max_seconds": 0.007517099991673604,
+      "total_seconds": 1.1703653998702066
+    },
+    {
+      "method": "shap_top2",
+      "n": 200,
+      "mean_seconds": 0.0057725830002164,
+      "median_seconds": 0.0057268500022473745,
+      "p95_seconds": 0.006344520003040088,
+      "max_seconds": 0.007426900003338233,
+      "total_seconds": 1.15451660004328
+    },
+    {
+      "method": "shap_top3",
+      "n": 200,
+      "mean_seconds": 0.0057576075005636084,
+      "median_seconds": 0.005710500001441687,
+      "p95_seconds": 0.006202405000658473,
+      "max_seconds": 0.007956399989780039,
+      "total_seconds": 1.1515215001127217
+    },
+    {
+      "method": "nun",
+      "n": 200,
+      "mean_seconds": 0.0007430914999713423,
+      "median_seconds": 0.000744949997169897,
+      "p95_seconds": 0.0008281550028186756,
+      "max_seconds": 0.0009255000040866435,
+      "total_seconds": 0.14861829999426845
+    },
+    {
+      "method": "dice",
+      "n": 200,
+      "mean_seconds": 0.11083111949956219,
+      "median_seconds": 0.10295375000714557,
+      "p95_seconds": 0.15440047999800277,
+      "max_seconds": 0.2977303999941796,
+      "total_seconds": 22.16622389991244
+    }
+  ],
+  "dice_available": true
+}

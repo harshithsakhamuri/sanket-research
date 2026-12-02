@@ -1,0 +1,113 @@
+{
+  "pdf_sha256": "a20c782bb504f403028f5443d949cee041a066e61f9222d98659eeca55ddef3c",
+  "rows": 1862,
+  "serial_min": 1,
+  "serial_max": 1862,
+  "serials_contiguous": true,
+  "duplicate_project_codes": 0,
+  "duplicate_serials": 0,
+  "missing_values": {
+    "serial_no": 0,
+    "project_code": 0,
+    "project_name": 0,
+    "agency": 0,
+    "ministry": 0,
+    "sector": 0,
+    "state": 0,
+    "is_north_east": 0,
+    "date_of_approval": 7,
+    "start_date": 0,
+    "original_completion": 0,
+    "revised_completion": 368,
+    "original_cost_cr": 0,
+    "revised_cost_cr": 0,
+    "cumulative_expenditure_cr": 0,
+    "physical_progress_pct": 0,
+    "legacy_ocms_code": 1862,
+    "pmgid": 1862,
+    "pdf_page": 0,
+    "printed_page": 0
+  },
+  "parse_issue_count": 0,
+  "n_ministries": 17,
+  "n_sectors": 21,
+  "n_states": 111,
+  "n_agencies": 193,
+  "ministry_sector_cells": 30,
+  "ministry_sector_all_match_table1": true,
+  "sector_total_rows": 30,
+  "sector_totals_all_match": true,
+  "grand_total_vs_table1": {
+    "original_cost": {
+      "pdf": 3482840.04,
+      "extracted": 3482840.04,
+      "diff": 0.0
+    },
+    "revised_cost": {
+      "pdf": 3811291.87,
+      "extracted": 3811291.87,
+      "diff": 0.0
+    },
+    "cumulative_expenditure": {
+      "pdf": 1786757.01,
+      "extracted": 1786757.01,
+      "diff": 0.0
+    },
+    "projects": {
+      "pdf": 1862,
+      "extracted": 1862,
+      "diff": 0
+    }
+  },
+  "states_compared_with_table2": 35,
+  "state_rows_all_match_table2": true,
+  "state_mismatches": [],
+  "table2_pan_india_rows_sum": 191,
+  "table2_unnamed_pan_only_group_totals": [
+    4,
+    3
+  ],
+  "pan_india_projects_in_table6": 22,
+  "table5_projects": 219,
+  "table5_codes_in_table6": 219,
+  "table5_value_fields_differing": {
+    "date_of_approval": 0,
+    "start_date": 0,
+    "original_completion": 0,
+    "revised_completion": 0,
+    "original_cost_cr": 0,
+    "revised_cost_cr": 0,
+    "cumulative_expenditure_cr": 0,
+    "physical_progress_pct": 0,
+    "agency": 0
+  },
+  "is_north_east": 219,
+  "date_checks": {
+    "approval_after_original_completion": 5,
+    "approval_after_original_completion_serials": [
+      284,
+      575,
+      578,
+      613,
+      773
+    ],
+    "original_completion_before_1950_serials": [
+      578
+    ],
+    "revised_before_original": 40,
+    "revised_completion_printed": 1494,
+    "no_revised_completion": 368,
+    "no_revised_and_original_before_report_month": 49,
+    "expected_completion_before_report_month": 220,
+    "missing_approval_date_serials": [
+      623,
+      624,
+      666,
+      711,
+      742,
+      786,
+      1854
+    ]
+  },
+  "sum_tolerance_rs_crore_per_project": 0.015
+}

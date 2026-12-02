@@ -1,0 +1,134 @@
+{
+  "alpha": 0.1,
+  "calibration_set": "validation split",
+  "n_calibration": 161,
+  "split": {
+    "fit": {
+      "alpha": 0.1,
+      "qhat": 0.6740738058534445,
+      "n_calibration": 161
+    },
+    "point": {
+      "alpha": 0.1,
+      "target_coverage": 0.9,
+      "qhat": 0.6740738058534445,
+      "n": 162,
+      "coverage": 0.9074074074074074,
+      "coverage_delayed": 0.48148148148148145,
+      "coverage_not_delayed": 0.9925925925925926,
+      "mean_set_size": 1.1666666666666667,
+      "share_singleton": 0.8333333333333334,
+      "share_uncertain_both": 0.16666666666666666,
+      "share_empty": 0.0,
+      "singleton_accuracy": 0.8888888888888888
+    },
+    "coverage": {
+      "estimate": 0.9074074074074074,
+      "ci_low": 0.8580246913580247,
+      "ci_high": 0.9506172839506173,
+      "se": 0.022823807740737077,
+      "n_resamples": 1000
+    },
+    "coverage_delayed": {
+      "estimate": 0.48148148148148145,
+      "ci_low": 0.29990740740740746,
+      "ci_high": 0.6786071428571429,
+      "se": 0.09947636695615374,
+      "n_resamples": 1000
+    },
+    "coverage_not_delayed": {
+      "estimate": 0.9925925925925926,
+      "ci_low": 0.9767441860465116,
+      "ci_high": 1.0,
+      "se": 0.007249965901415622,
+      "n_resamples": 1000
+    },
+    "mean_set_size": {
+      "estimate": 1.1666666666666667,
+      "ci_low": 1.1111111111111112,
+      "ci_high": 1.2222222222222223,
+      "se": 0.02907247555345876,
+      "n_resamples": 1000
+    },
+    "share_singleton": {
+      "estimate": 0.8333333333333334,
+      "ci_low": 0.7777777777777778,
+      "ci_high": 0.8888888888888888,
+      "se": 0.029072475553458755,
+      "n_resamples": 1000
+    },
+    "share_uncertain_both": {
+      "estimate": 0.16666666666666666,
+      "ci_low": 0.1111111111111111,
+      "ci_high": 0.2222222222222222,
+      "se": 0.02907247555345876,
+      "n_resamples": 1000
+    }
+  },
+  "mondrian": {
+    "fit": {
+      "alpha": 0.1,
+      "qhat_no_delay": 0.44675399309745906,
+      "qhat_delay": 0.9754735190784328,
+      "n_calibration_no_delay": 134,
+      "n_calibration_delay": 27
+    },
+    "point": {
+      "alpha": 0.1,
+      "target_coverage": 0.9,
+      "qhat_no_delay": 0.44675399309745906,
+      "qhat_delay": 0.9754735190784328,
+      "n": 162,
+      "coverage": 0.9629629629629629,
+      "coverage_delayed": 1.0,
+      "coverage_not_delayed": 0.9555555555555556,
+      "mean_set_size": 1.7037037037037037,
+      "share_singleton": 0.2962962962962963,
+      "share_uncertain_both": 0.7037037037037037,
+      "share_empty": 0.0,
+      "singleton_accuracy": 0.875
+    },
+    "coverage": {
+      "estimate": 0.9629629629629629,
+      "ci_low": 0.9320987654320988,
+      "ci_high": 0.9876543209876543,
+      "se": 0.015515505150706786,
+      "n_resamples": 1000
+    },
+    "coverage_delayed": {
+      "estimate": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "se": 0.0,
+      "n_resamples": 1000
+    },
+    "coverage_not_delayed": {
+      "estimate": 0.9555555555555556,
+      "ci_low": 0.917910447761194,
+      "ci_high": 0.9858156028368794,
+      "se": 0.018488203431337665,
+      "n_resamples": 1000
+    },
+    "mean_set_size": {
+      "estimate": 1.7037037037037037,
+      "ci_low": 1.6296296296296295,
+      "ci_high": 1.771604938271605,
+      "se": 0.03571847658659609,
+      "n_resamples": 1000
+    },
+    "share_singleton": {
+      "estimate": 0.2962962962962963,
+      "ci_low": 0.22839506172839505,
+      "ci_high": 0.37037037037037035,
+      "se": 0.03571847658659609,
+      "n_resamples": 1000
+    },
+    "share_uncertain_both": {
+      "estimate": 0.7037037037037037,
+      "ci_low": 0.6296296296296297,
+      "ci_high": 0.7716049382716049,
+      "se": 0.03571847658659609,
+      "n_resamples": 1000
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "pdf_sha256": "2bb092008410082f9e77dcbb6dae1e7a18ed1a4b91a454c9c43ef2e5c735047f",
+  "rows": 1810,
+  "serial_min": 1,
+  "serial_max": 1810,
+  "serials_contiguous": true,
+  "duplicate_project_ids": 0,
+  "duplicate_serials": 0,
+  "duplicate_full_rows": 0,
+  "missing_values": {
+    "serial_no": 0,
+    "project_id": 0,
+    "project_name": 0,
+    "agency": 0,
+    "sector": 0,
+    "state": 0,
+    "is_north_east": 0,
+    "date_of_approval": 0,
+    "original_completion": 31,
+    "revised_completion": 1162,
+    "anticipated_completion": 3,
+    "original_cost_cr": 0,
+    "revised_cost_cr": 1366,
+    "anticipated_cost_cr": 0,
+    "cumulative_expenditure_cr": 0,
+    "physical_progress_pct": 2,
+    "pdf_page": 0,
+    "printed_page": 0
+  },
+  "parse_issue_count": 33,
+  "parse_issues_by_field": {
+    "commissioning:plain": 31,
+    "progress": 2
+  },
+  "sector_rows_all_match": true,
+  "sector_mismatches": [],
+  "state_rows_all_match": true,
+  "state_mismatches": [],
+  "n_sectors": 20,
+  "n_states": 33,
+  "n_agencies": 98,
+  "agencies_not_in_abbreviation_list": [],
+  "grand_total_vs_table1": {
+    "original_cost": {
+      "pdf": 2759410.82,
+      "extracted": 2759410.8200000003,
+      "diff": 4.656612873077393e-10
+    },
+    "cumulative_expenditure": {
+      "pdf": 1725824.89,
+      "extracted": 1725824.8900000001,
+      "diff": 2.3283064365386963e-10
+    },
+    "anticipated_cost": {
+      "pdf": 3334741.03,
+      "extracted": 3334741.03,
+      "diff": 0.0
+    },
+    "revised_or_original_cost": {
+      "pdf": 3055576.85,
+      "extracted": 3055576.85,
+      "diff": 0.0
+    },
+    "projects": {
+      "pdf": 1810,
+      "extracted": 1810,
+      "diff": 0
+    }
+  },
+  "table7_total_row": {
+    "original_cost": {
+      "pdf": 2759410.82,
+      "extracted": 2759410.8200000003,
+      "diff": 4.656612873077393e-10
+    },
+    "cumulative_expenditure": {
+      "pdf": 1725824.89,
+      "extracted": 1725824.8900000001,
+      "diff": 2.3283064365386963e-10
+    },
+    "anticipated_cost": {
+      "pdf": 3334741.03,
+      "extracted": 3334741.03,
+      "diff": 0.0
+    }
+  },
+  "table6_overlap": {
+    "codes_in_table6": 225,
+    "unique_codes_in_table6": 225,
+    "table6_codes_found_in_table7": 225,
+    "table6_codes_not_in_table7": [],
+    "rows_after_dedup_by_project_id": 1810,
+    "ne_states_of_matched_rows": {
+      "ASSAM": 66,
+      "MANIPUR": 34,
+      "NAGALAND": 32,
+      "ARUNACHAL PRADESH": 26,
+      "SIKKIM": 22,
+      "MIZORAM": 21,
+      "MEGHALAYA": 14,
+      "TRIPURA": 10
+    },
+    "totals": {
+      "original_cost": {
+        "pdf_table6": 179726.52,
+        "extracted_table7_rows": 179726.52000000002,
+        "diff": 2.9103830456733704e-11
+      },
+      "cumulative_expenditure": {
+        "pdf_table6": 129538.45,
+        "extracted_table7_rows": 129538.45000000001,
+        "diff": 1.4551915228366852e-11
+      },
+      "anticipated_cost": {
+        "pdf_table6": 248425.5,
+        "extracted_table7_rows": 248425.50000000003,
+        "diff": 2.9103830456733704e-11
+      }
+    }
+  },
+  "date_order_checks": {
+    "approval_after_original_completion": 0,
+    "anticipated_before_original_completion": 51
+  },
+  "sum_tolerance_rs_crore_per_project": 0.015
+}

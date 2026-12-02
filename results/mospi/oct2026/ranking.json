@@ -1,0 +1,222 @@
+{
+  "n_test": 373,
+  "n_delayed_test": 238,
+  "rows": [
+    {
+      "kind": "fraction",
+      "value": 0.05,
+      "top_n": 19,
+      "share_of_delayed_captured": 0.07983193277310924,
+      "random_expected_share": 0.05093833780160858,
+      "lift_vs_random": 1.5672268907563025,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.07983193277310924,
+        "ci_low": 0.07450252757352942,
+        "ci_high": 0.08636363636363636,
+        "se": 0.003113041302492371,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "fraction",
+      "value": 0.1,
+      "top_n": 37,
+      "share_of_delayed_captured": 0.15546218487394958,
+      "random_expected_share": 0.09919571045576407,
+      "lift_vs_random": 1.5672268907563025,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.15546218487394958,
+        "ci_low": 0.14508386948529414,
+        "ci_high": 0.16818181818181818,
+        "se": 0.006062238325906197,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "fraction",
+      "value": 0.2,
+      "top_n": 75,
+      "share_of_delayed_captured": 0.31512605042016806,
+      "random_expected_share": 0.20107238605898123,
+      "lift_vs_random": 1.5672268907563025,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.31512605042016806,
+        "ci_low": 0.294088924632353,
+        "ci_high": 0.3409090909090909,
+        "se": 0.012288320930890943,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "fraction",
+      "value": 0.3,
+      "top_n": 112,
+      "share_of_delayed_captured": 0.47058823529411764,
+      "random_expected_share": 0.3002680965147453,
+      "lift_vs_random": 1.5672268907563025,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.47058823529411764,
+        "ci_low": 0.4391727941176471,
+        "ci_high": 0.509090909090909,
+        "se": 0.018350559256797138,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "fraction",
+      "value": 0.5,
+      "top_n": 186,
+      "share_of_delayed_captured": 0.773109243697479,
+      "random_expected_share": 0.49865951742627346,
+      "lift_vs_random": 1.5503749887051594,
+      "precision_at_n": 0.989247311827957,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.773109243697479,
+        "ci_low": 0.7237354085603113,
+        "ci_high": 0.8264840182648402,
+        "se": 0.02626753590198768,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 0.989247311827957,
+        "ci_low": 0.9623655913978495,
+        "ci_high": 1.0,
+        "se": 0.010401422320026174,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "count",
+      "value": 10,
+      "top_n": 10,
+      "share_of_delayed_captured": 0.04201680672268908,
+      "random_expected_share": 0.02680965147453083,
+      "lift_vs_random": 1.5672268907563027,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.04201680672268908,
+        "ci_low": 0.03921185661764706,
+        "ci_high": 0.045454545454545456,
+        "se": 0.001638442790785459,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "count",
+      "value": 25,
+      "top_n": 25,
+      "share_of_delayed_captured": 0.10504201680672269,
+      "random_expected_share": 0.06702412868632708,
+      "lift_vs_random": 1.5672268907563025,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.10504201680672269,
+        "ci_low": 0.09802964154411765,
+        "ci_high": 0.11363636363636363,
+        "se": 0.004096106976963647,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "count",
+      "value": 50,
+      "top_n": 50,
+      "share_of_delayed_captured": 0.21008403361344538,
+      "random_expected_share": 0.13404825737265416,
+      "lift_vs_random": 1.5672268907563025,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.21008403361344538,
+        "ci_low": 0.1960592830882353,
+        "ci_high": 0.22727272727272727,
+        "se": 0.008192213953927293,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "kind": "count",
+      "value": 100,
+      "top_n": 100,
+      "share_of_delayed_captured": 0.42016806722689076,
+      "random_expected_share": 0.2680965147453083,
+      "lift_vs_random": 1.5672268907563025,
+      "precision_at_n": 1.0,
+      "base_rate": 0.6380697050938338,
+      "captured_ci": {
+        "estimate": 0.42016806722689076,
+        "ci_low": 0.3921185661764706,
+        "ci_high": 0.45454545454545453,
+        "se": 0.016384427907854587,
+        "n_resamples": 1000
+      },
+      "precision_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      }
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "n_rows": 10000,
+  "n_columns": 16,
+  "columns": [
+    "project_id",
+    "district",
+    "total_land_parcels",
+    "acquired_land_parcels",
+    "pending_land_parcels",
+    "total_landowners",
+    "compensation_pending",
+    "legal_cases",
+    "documents_pending",
+    "approval_pending_days",
+    "objections_count",
+    "survey_completed_percent",
+    "current_stage",
+    "previous_delay_days",
+    "land_pending_percent",
+    "delay_status"
+  ],
+  "missing_values": {
+    "project_id": 0,
+    "district": 0,
+    "total_land_parcels": 0,
+    "acquired_land_parcels": 0,
+    "pending_land_parcels": 0,
+    "total_landowners": 0,
+    "compensation_pending": 0,
+    "legal_cases": 0,
+    "documents_pending": 0,
+    "approval_pending_days": 0,
+    "objections_count": 0,
+    "survey_completed_percent": 0,
+    "current_stage": 0,
+    "previous_delay_days": 0,
+    "land_pending_percent": 0,
+    "delay_status": 0
+  },
+  "total_missing": 0,
+  "duplicate_rows": 0,
+  "duplicate_feature_rows": 0,
+  "duplicate_project_ids": 0,
+  "logical_violations": {
+    "acquired_gt_total": 0,
+    "pending_identity": 0,
+    "percent_identity": 0,
+    "survey_out_of_range": 0,
+    "land_percent_out_of_range": 0,
+    "negative_counts": 0,
+    "compensation_gt_landowners": 0
+  },
+  "class_balance": {
+    "delayed": 4735,
+    "not_delayed": 5265,
+    "delay_rate": 0.4735
+  },
+  "per_stage": [
+    {
+      "current_stage": "Acquisition",
+      "n": 3945,
+      "delayed": 1581,
+      "rate": 0.4007604562737643,
+      "ci_low": 0.3855720278141858,
+      "ci_high": 0.41614196649192564
+    },
+    {
+      "current_stage": "Compensation",
+      "n": 3184,
+      "delayed": 1800,
+      "rate": 0.5653266331658291,
+      "ci_low": 0.5480397093435969,
+      "ci_high": 0.5824561152969376
+    },
+    {
+      "current_stage": "Handover",
+      "n": 1628,
+      "delayed": 458,
+      "rate": 0.28132678132678135,
+      "ci_low": 0.2600192155793682,
+      "ci_high": 0.30366388848387255
+    },
+    {
+      "current_stage": "Notification",
+      "n": 146,
+      "delayed": 119,
+      "rate": 0.815068493150685,
+      "ci_low": 0.7443051811091901,
+      "ci_high": 0.86967709513708
+    },
+    {
+      "current_stage": "Objection",
+      "n": 1094,
+      "delayed": 775,
+      "rate": 0.7084095063985375,
+      "ci_low": 0.6807855506918694,
+      "ci_high": 0.7345749700017703
+    },
+    {
+      "current_stage": "Survey",
+      "n": 3,
+      "delayed": 2,
+      "rate": 0.6666666666666666,
+      "ci_low": 0.2076595988078242,
+      "ci_high": 0.9385080559790691
+    }
+  ],
+  "per_district": [
+    {
+      "district": "Ahmedabad",
+      "n": 522,
+      "delayed": 226,
+      "rate": 0.4329501915708812,
+      "ci_low": 0.3910874898478619,
+      "ci_high": 0.4757925386897853
+    },
+    {
+      "district": "Amreli",
+      "n": 530,
+      "delayed": 256,
+      "rate": 0.4830188679245283,
+      "ci_low": 0.4407510887152058,
+      "ci_high": 0.5255310354987502
+    },
+    {
+      "district": "Anand",
+      "n": 540,
+      "delayed": 252,
+      "rate": 0.4666666666666667,
+      "ci_low": 0.4249724395516189,
+      "ci_high": 0.508831798039878
+    },
+    {
+      "district": "Banaskantha",
+      "n": 504,
+      "delayed": 238,
+      "rate": 0.4722222222222222,
+      "ci_low": 0.4290125368144621,
+      "ci_high": 0.5158521458333861
+    },
+    {
+      "district": "Bharuch",
+      "n": 501,
+      "delayed": 238,
+      "rate": 0.4750499001996008,
+      "ci_low": 0.431678199943301,
+      "ci_high": 0.5188013029576716
+    },
+    {
+      "district": "Bhavnagar",
+      "n": 497,
+      "delayed": 225,
+      "rate": 0.45271629778672035,
+      "ci_low": 0.40948440316293194,
+      "ci_high": 0.4966735253260925
+    },
+    {
+      "district": "Gandhinagar",
+      "n": 492,
+      "delayed": 211,
+      "rate": 0.42886178861788615,
+      "ci_low": 0.385847620746397,
+      "ci_high": 0.4729782221794202
+    },
+    {
+      "district": "Jamnagar",
+      "n": 491,
+      "delayed": 255,
+      "rate": 0.5193482688391039,
+      "ci_low": 0.4751768370652548,
+      "ci_high": 0.5632192990284225
+    },
+    {
+      "district": "Junagadh",
+      "n": 472,
+      "delayed": 240,
+      "rate": 0.5084745762711864,
+      "ci_low": 0.4634876789088223,
+      "ci_high": 0.5533246434533527
+    },
+    {
+      "district": "Kheda",
+      "n": 465,
+      "delayed": 230,
+      "rate": 0.4946236559139785,
+      "ci_low": 0.4494112874889738,
+      "ci_high": 0.5399241266360261
+    },
+    {
+      "district": "Mehsana",
+      "n": 560,
+      "delayed": 271,
+      "rate": 0.48392857142857143,
+      "ci_low": 0.4427887588348638,
+      "ci_high": 0.5252873737082923
+    },
+    {
+      "district": "Morbi",
+      "n": 467,
+      "delayed": 193,
+      "rate": 0.4132762312633833,
+      "ci_low": 0.369499896600334,
+      "ci_high": 0.4584676740710055
+    },
+    {
+      "district": "Navsari",
+      "n": 492,
+      "delayed": 250,
+      "rate": 0.508130081300813,
+      "ci_low": 0.46406334297510465,
+      "ci_high": 0.5520708464048021
+    },
+    {
+      "district": "Panchmahal",
+      "n": 462,
+      "delayed": 209,
+      "rate": 0.4523809523809524,
+      "ci_low": 0.4075737979480292,
+      "ci_high": 0.4979734667680296
+    },
+    {
+      "district": "Patan",
+      "n": 539,
+      "delayed": 288,
+      "rate": 0.5343228200371057,
+      "ci_low": 0.49211725320251876,
+      "ci_high": 0.5760426107773818
+    },
+    {
+      "district": "Rajkot",
+      "n": 523,
+      "delayed": 243,
+      "rate": 0.4646271510516252,
+      "ci_low": 0.42229615932131337,
+      "ci_high": 0.5074739842840013
+    },
+    {
+      "district": "Sabarkantha",
+      "n": 497,
+      "delayed": 232,
+      "rate": 0.46680080482897385,
+      "ci_low": 0.42336203958062735,
+      "ci_high": 0.5107488463797515
+    },
+    {
+      "district": "Surat",
+      "n": 454,
+      "delayed": 207,
+      "rate": 0.45594713656387664,
+      "ci_low": 0.41069388805117174,
+      "ci_high": 0.5019396246548701
+    },
+    {
+      "district": "Vadodara",
+      "n": 509,
+      "delayed": 235,
+      "rate": 0.46168958742632615,
+      "ci_low": 0.4188288614118595,
+      "ci_high": 0.5051242447097206
+    },
+    {
+      "district": "Valsad",
+      "n": 483,
+      "delayed": 236,
+      "rate": 0.4886128364389234,
+      "ci_low": 0.4442996631615962,
+      "ci_high": 0.5331057122448519
+    }
+  ],
+  "stage_test": {
+    "chi2": 743.5255167449805,
+    "dof": 5,
+    "p_value": 1.9010748135852967e-158,
+    "cramers_v": 0.2726766430673849,
+    "min_expected_count": 1.4205,
+    "distinguishable_at_0_05": true
+  },
+  "district_test": {
+    "chi2": 35.59992785171991,
+    "dof": 19,
+    "p_value": 0.011814617871303489,
+    "cramers_v": 0.05966567510027848,
+    "min_expected_count": 214.969,
+    "distinguishable_at_0_05": true
+  },
+  "n_districts": 20,
+  "stage_warnings": [
+    "Stage 'Notification' has only 146 projects (1.46%); its delay rate (82%, 95% CI 74%-87%) is unreliable.",
+    "Stage 'Survey' has only 3 projects (0.03%); its delay rate (67%, 95% CI 21%-94%) is unreliable."
+  ],
+  "numeric_summary": [
+    {
+      "feature": "total_land_parcels",
+      "count": 10000.0,
+      "mean": 769.737,
+      "std": 416.911,
+      "min": 50.0,
+      "25%": 408.0,
+      "50%": 766.0,
+      "75%": 1132.0,
+      "max": 1500.0
+    },
+    {
+      "feature": "acquired_land_parcels",
+      "count": 10000.0,
+      "mean": 493.781,
+      "std": 299.73,
+      "min": 13.0,
+      "25%": 243.0,
+      "50%": 460.5,
+      "75%": 708.0,
+      "max": 1456.0
+    },
+    {
+      "feature": "pending_land_parcels",
+      "count": 10000.0,
+      "mean": 275.956,
+      "std": 201.188,
+      "min": 1.0,
+      "25%": 115.0,
+      "50%": 236.0,
+      "75%": 395.0,
+      "max": 1258.0
+    },
+    {
+      "feature": "total_landowners",
+      "count": 10000.0,
+      "mean": 769.976,
+      "std": 473.499,
+      "min": 33.0,
+      "25%": 376.0,
+      "50%": 721.0,
+      "75%": 1087.25,
+      "max": 2156.0
+    },
+    {
+      "feature": "compensation_pending",
+      "count": 10000.0,
+      "mean": 234.872,
+      "std": 203.455,
+      "min": 1.0,
+      "25%": 83.0,
+      "50%": 176.0,
+      "75%": 329.0,
+      "max": 1475.0
+    },
+    {
+      "feature": "legal_cases",
+      "count": 10000.0,
+      "mean": 4.546,
+      "std": 2.324,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 4.0,
+      "75%": 6.0,
+      "max": 16.0
+    },
+    {
+      "feature": "documents_pending",
+      "count": 10000.0,
+      "mean": 8.677,
+      "std": 3.168,
+      "min": 0.0,
+      "25%": 6.0,
+      "50%": 8.0,
+      "75%": 11.0,
+      "max": 28.0
+    },
+    {
+      "feature": "approval_pending_days",
+      "count": 10000.0,
+      "mean": 26.512,
+      "std": 25.237,
+      "min": 0.0,
+      "25%": 7.0,
+      "50%": 20.0,
+      "75%": 38.0,
+      "max": 240.0
+    },
+    {
+      "feature": "objections_count",
+      "count": 10000.0,
+      "mean": 13.246,
+      "std": 6.713,
+      "min": 0.0,
+      "25%": 8.0,
+      "50%": 12.0,
+      "75%": 17.0,
+      "max": 41.0
+    },
+    {
+      "feature": "survey_completed_percent",
+      "count": 10000.0,
+      "mean": 76.351,
+      "std": 10.472,
+      "min": 36.1,
+      "25%": 69.3,
+      "50%": 77.7,
+      "75%": 84.5,
+      "max": 95.0
+    },
+    {
+      "feature": "previous_delay_days",
+      "count": 10000.0,
+      "mean": 23.073,
+      "std": 23.31,
+      "min": 0.0,
+      "25%": 5.0,
+      "50%": 17.0,
+      "75%": 34.0,
+      "max": 192.0
+    },
+    {
+      "feature": "land_pending_percent",
+      "count": 10000.0,
+      "mean": 35.884,
+      "std": 15.351,
+      "min": 1.37,
+      "25%": 25.057,
+      "50%": 35.22,
+      "75%": 46.042,
+      "max": 90.48
+    }
+  ],
+  "data_origin_note": "",
+  "data_sha256": "8bf313535b947c9723cbadd5b555aa924d0e3d0962000cecfe0d0378e4388ac0",
+  "data_path": "Data\\land_acquisition_delay_dataset_10000.csv",
+  "split_sizes": {
+    "train": 6000,
+    "validation": 2000,
+    "test": 2000
+  },
+  "split_stage_counts": {
+    "train": {
+      "Acquisition": 2391,
+      "Compensation": 1910,
+      "Handover": 966,
+      "Notification": 86,
+      "Objection": 644,
+      "Survey": 3
+    },
+    "validation": {
+      "Acquisition": 806,
+      "Compensation": 632,
+      "Handover": 323,
+      "Notification": 30,
+      "Objection": 209
+    },
+    "test": {
+      "Acquisition": 748,
+      "Compensation": 642,
+      "Handover": 339,
+      "Notification": 30,
+      "Objection": 241
+    }
+  }
+}

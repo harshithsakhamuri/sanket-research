@@ -1,0 +1,275 @@
+{
+  "calibration_method": "sigmoid",
+  "cost_ratio": 2.0,
+  "cv_summary": [
+    {
+      "model": "lgbm_mono",
+      "auc_mean": 0.8252016581243379,
+      "auc_std": 0.009143433844793209,
+      "pr_auc_mean": 0.8241326951605309,
+      "pr_auc_std": 0.009726150934344433,
+      "f1_mean": 0.7341458794525203,
+      "f1_std": 0.009086468415456064,
+      "f2_mean": 0.8337020940136635,
+      "f2_std": 0.004833863157073317,
+      "brier_mean": 0.1699648618250847,
+      "brier_std": 0.004922810156527183,
+      "ece_mean": 0.03445235213121053,
+      "ece_std": 0.006517301525614553,
+      "fit_seconds_mean": 1.0517658266670575,
+      "fit_seconds_std": 0.2640883068688266,
+      "label": "LightGBM (monotone)"
+    },
+    {
+      "model": "lgbm",
+      "auc_mean": 0.8213196201463244,
+      "auc_std": 0.0088163590994192,
+      "pr_auc_mean": 0.8196824822574524,
+      "pr_auc_std": 0.009381643934606339,
+      "f1_mean": 0.7338613689166515,
+      "f1_std": 0.009245714593053823,
+      "f2_mean": 0.8315795174340267,
+      "f2_std": 0.004941855026755578,
+      "brier_mean": 0.17154378112330634,
+      "brier_std": 0.00468798952981057,
+      "ece_mean": 0.030907387364694804,
+      "ece_std": 0.007252081497945137,
+      "fit_seconds_mean": 1.1296573533341872,
+      "fit_seconds_std": 0.04380238842240332,
+      "label": "LightGBM"
+    }
+  ],
+  "nadeau_bengio_mono_vs_unconstrained": [
+    {
+      "reference": "lgbm_mono",
+      "other": "lgbm",
+      "metric": "auc",
+      "mean_diff": 0.0038820379780135418,
+      "t": 2.839400892409431,
+      "p_value": 0.013121331299860458,
+      "dof": 14
+    },
+    {
+      "reference": "lgbm_mono",
+      "other": "lgbm",
+      "metric": "pr_auc",
+      "mean_diff": 0.004450212903078247,
+      "t": 4.01794308588965,
+      "p_value": 0.0012705639159061722,
+      "dof": 14
+    },
+    {
+      "reference": "lgbm_mono",
+      "other": "lgbm",
+      "metric": "brier",
+      "mean_diff": -0.0015789192982217112,
+      "t": -2.2313768345269356,
+      "p_value": 0.0425195372421213,
+      "dof": 14
+    },
+    {
+      "reference": "lgbm_mono",
+      "other": "lgbm",
+      "metric": "ece",
+      "mean_diff": 0.003544964766515722,
+      "t": 1.445848439671232,
+      "p_value": 0.17023319703629403,
+      "dof": 14
+    },
+    {
+      "reference": "lgbm_mono",
+      "other": "lgbm",
+      "metric": "f1",
+      "mean_diff": 0.00028451053586870946,
+      "t": 0.0823269886840441,
+      "p_value": 0.9355521716389799,
+      "dof": 14
+    },
+    {
+      "reference": "lgbm_mono",
+      "other": "lgbm",
+      "metric": "f2",
+      "mean_diff": 0.0021225765796370143,
+      "t": 1.217081886220492,
+      "p_value": 0.24369214686219426,
+      "dof": 14
+    }
+  ],
+  "models": {
+    "lgbm": {
+      "threshold": 0.27,
+      "test": {
+        "auc": 0.8182384317547992,
+        "pr_auc": 0.8158646063195261,
+        "brier": 0.17327231706404395,
+        "ece": 0.03408626238270856
+      },
+      "monotonicity": {
+        "overall_rate": 0.1407252734621942,
+        "violations": 7346,
+        "moves": 52201,
+        "per_feature": {
+          "acquired_land_parcels": {
+            "violations": 679,
+            "moves": 7994,
+            "rate": 0.08493870402802102
+          },
+          "compensation_pending": {
+            "violations": 632,
+            "moves": 7987,
+            "rate": 0.07912858394891699
+          },
+          "legal_cases": {
+            "violations": 890,
+            "moves": 6039,
+            "rate": 0.1473753932770326
+          },
+          "documents_pending": {
+            "violations": 2278,
+            "moves": 7721,
+            "rate": 0.2950395026550965
+          },
+          "objections_count": {
+            "violations": 667,
+            "moves": 7725,
+            "rate": 0.08634304207119742
+          },
+          "survey_completed_percent": {
+            "violations": 1341,
+            "moves": 8000,
+            "rate": 0.167625
+          },
+          "approval_pending_days": {
+            "violations": 859,
+            "moves": 6735,
+            "rate": 0.1275426874536006
+          }
+        },
+        "fractions": [
+          0.1,
+          0.25,
+          0.5,
+          1.0
+        ]
+      },
+      "n_flagged": 1325,
+      "recourse_found_rate": 1.0,
+      "median_effort_found": 0.7155963302752294,
+      "mean_features_changed_found": 1.5947169811320754,
+      "bootstrap_validity_found": 0.632377358490566,
+      "share_stable_found": 0.16905660377358492
+    },
+    "lgbm_mono": {
+      "threshold": 0.31,
+      "test": {
+        "auc": 0.8217904092596102,
+        "pr_auc": 0.8179170932674424,
+        "brier": 0.17217581708953344,
+        "ece": 0.033241248305511444
+      },
+      "monotonicity": {
+        "overall_rate": 0.0,
+        "violations": 0,
+        "moves": 52201,
+        "per_feature": {
+          "acquired_land_parcels": {
+            "violations": 0,
+            "moves": 7994,
+            "rate": 0.0
+          },
+          "compensation_pending": {
+            "violations": 0,
+            "moves": 7987,
+            "rate": 0.0
+          },
+          "legal_cases": {
+            "violations": 0,
+            "moves": 6039,
+            "rate": 0.0
+          },
+          "documents_pending": {
+            "violations": 0,
+            "moves": 7721,
+            "rate": 0.0
+          },
+          "objections_count": {
+            "violations": 0,
+            "moves": 7725,
+            "rate": 0.0
+          },
+          "survey_completed_percent": {
+            "violations": 0,
+            "moves": 8000,
+            "rate": 0.0
+          },
+          "approval_pending_days": {
+            "violations": 0,
+            "moves": 6735,
+            "rate": 0.0
+          }
+        },
+        "fractions": [
+          0.1,
+          0.25,
+          0.5,
+          1.0
+        ]
+      },
+      "n_flagged": 1247,
+      "recourse_found_rate": 1.0,
+      "median_effort_found": 0.7701903620611752,
+      "mean_features_changed_found": 1.5445068163592621,
+      "bootstrap_validity_found": 0.6086607858861267,
+      "share_stable_found": 0.1347233360064154
+    }
+  },
+  "production_model_monotonicity": {
+    "model": "gb",
+    "overall_rate": 0.07578398881247486,
+    "violations": 3956,
+    "moves": 52201,
+    "per_feature": {
+      "acquired_land_parcels": {
+        "violations": 308,
+        "moves": 7994,
+        "rate": 0.03852889667250438
+      },
+      "compensation_pending": {
+        "violations": 148,
+        "moves": 7987,
+        "rate": 0.018530111431075497
+      },
+      "legal_cases": {
+        "violations": 86,
+        "moves": 6039,
+        "rate": 0.014240768339128995
+      },
+      "documents_pending": {
+        "violations": 931,
+        "moves": 7721,
+        "rate": 0.12058023572076156
+      },
+      "objections_count": {
+        "violations": 197,
+        "moves": 7725,
+        "rate": 0.025501618122977347
+      },
+      "survey_completed_percent": {
+        "violations": 2085,
+        "moves": 8000,
+        "rate": 0.260625
+      },
+      "approval_pending_days": {
+        "violations": 201,
+        "moves": 6735,
+        "rate": 0.029844097995545656
+      }
+    },
+    "fractions": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ]
+  }
+}

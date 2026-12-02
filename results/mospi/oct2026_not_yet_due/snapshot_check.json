@@ -1,0 +1,62 @@
+{
+  "report_month": "2026-10",
+  "definition": "due_by_report_date = original_completion <= report month (diagnostic only, not a feature)",
+  "groups": [
+    {
+      "group": "not_yet_due",
+      "n": 806,
+      "delayed": 135,
+      "delay_rate": 0.1674937965260546,
+      "ci_low": 0.14330447439135788,
+      "ci_high": 0.19483758524038394
+    }
+  ],
+  "rule_auc_test": {
+    "estimate": 0.5,
+    "ci_low": 0.5,
+    "ci_high": 0.5,
+    "se": 0.0,
+    "n_resamples": 1000
+  },
+  "model_vs_rule_paired": {
+    "note": "rule is constant on the test split (no past-deadline project): comparison undefined"
+  },
+  "rule_auc_all_rows": 0.5,
+  "model": "lr",
+  "model_auc_test_by_group": {
+    "due_by_report_date": {
+      "n": 0,
+      "delayed": 0,
+      "auc": null,
+      "note": "AUC undefined: fewer than two classes in this group"
+    },
+    "not_yet_due": {
+      "n": 162,
+      "delayed": 27,
+      "auc": {
+        "estimate": 0.8310013717421125,
+        "ci_low": 0.7564912683823529,
+        "ci_high": 0.8992807223836887,
+        "se": 0.037457982921269645,
+        "n_resamples": 1000
+      }
+    }
+  },
+  "cv_within_group": {
+    "due_by_report_date": {
+      "note": "CV skipped: n=0, delayed=0 (each class needs >= 5 rows)"
+    },
+    "not_yet_due": {
+      "lr": {
+        "auc_mean": 0.7974456933439796,
+        "auc_std": 0.0335226469475309,
+        "brier_mean": 0.11507977150963279
+      },
+      "majority": {
+        "auc_mean": 0.5,
+        "auc_std": 0.0,
+        "brier_mean": 0.13944101473539564
+      }
+    }
+  }
+}

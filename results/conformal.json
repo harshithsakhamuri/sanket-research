@@ -1,0 +1,67 @@
+{
+  "main": {
+    "alpha": 0.1,
+    "target_coverage": 0.9,
+    "qhat": 0.7055782009679823,
+    "n": 2000,
+    "coverage": 0.901,
+    "coverage_delayed": 0.880675818373812,
+    "coverage_not_delayed": 0.9192782526115859,
+    "mean_set_size": 1.387,
+    "share_singleton": 0.613,
+    "share_uncertain_both": 0.387,
+    "share_empty": 0.0,
+    "singleton_accuracy": 0.8384991843393148
+  },
+  "n_calibration": 2000,
+  "calibration_split": "validation",
+  "by_stage": [
+    {
+      "stage": "Acquisition",
+      "n": 748,
+      "coverage": 0.9077540106951871,
+      "share_uncertain": 0.4090909090909091
+    },
+    {
+      "stage": "Compensation",
+      "n": 642,
+      "coverage": 0.8925233644859814,
+      "share_uncertain": 0.4221183800623053
+    },
+    {
+      "stage": "Handover",
+      "n": 339,
+      "coverage": 0.8849557522123894,
+      "share_uncertain": 0.3008849557522124
+    },
+    {
+      "stage": "Notification",
+      "n": 30,
+      "coverage": 0.8666666666666667,
+      "share_uncertain": 0.3333333333333333
+    },
+    {
+      "stage": "Objection",
+      "n": 241,
+      "coverage": 0.9294605809128631,
+      "share_uncertain": 0.35269709543568467
+    }
+  ],
+  "by_label": {
+    "delay": {
+      "n": 558,
+      "share": 0.279,
+      "observed_delay_rate": 0.8476702508960573
+    },
+    "no delay": {
+      "n": 668,
+      "share": 0.334,
+      "observed_delay_rate": 0.1691616766467066
+    },
+    "uncertain": {
+      "n": 774,
+      "share": 0.387,
+      "observed_delay_rate": 0.4664082687338501
+    }
+  }
+}

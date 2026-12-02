@@ -1,0 +1,116 @@
+{
+  "model": "xgb",
+  "explainer": "tree",
+  "scale": "log-odds margin of the base model inside the calibrated wrapper (calibration is monotone in the margin)",
+  "n_test": 373,
+  "importance": [
+    {
+      "rank": 1,
+      "feature": "approval_year",
+      "label": "Approval year",
+      "mean_abs_shap": 2.5115060806274414,
+      "spearman_value_vs_shap": null
+    },
+    {
+      "rank": 2,
+      "feature": "planned_duration_months",
+      "label": "Planned duration (months)",
+      "mean_abs_shap": 2.0585522651672363,
+      "spearman_value_vs_shap": null
+    },
+    {
+      "rank": 3,
+      "feature": "log_original_cost",
+      "label": "log original cost",
+      "mean_abs_shap": 0.2524087131023407,
+      "spearman_value_vs_shap": 0.10224695152461824
+    },
+    {
+      "rank": 4,
+      "feature": "sector",
+      "label": "Sector",
+      "mean_abs_shap": 0.23998317122459412
+    },
+    {
+      "rank": 5,
+      "feature": "state",
+      "label": "State",
+      "mean_abs_shap": 0.21565203368663788
+    },
+    {
+      "rank": 6,
+      "feature": "agency",
+      "label": "Implementing agency",
+      "mean_abs_shap": 0.18455378711223602
+    },
+    {
+      "rank": 7,
+      "feature": "is_north_east",
+      "label": "North-East region",
+      "mean_abs_shap": 0.12571334838867188,
+      "spearman_value_vs_shap": 0.5999398983624072
+    }
+  ],
+  "top_one_hot_columns": [
+    {
+      "column": "num__approval_year",
+      "mean_abs_shap": 2.5115063190460205
+    },
+    {
+      "column": "num__planned_duration_months",
+      "mean_abs_shap": 2.0585520267486572
+    },
+    {
+      "column": "num__log_original_cost",
+      "mean_abs_shap": 0.2524087131023407
+    },
+    {
+      "column": "cat__sector_Roads & Highways",
+      "mean_abs_shap": 0.2249109447002411
+    },
+    {
+      "column": "cat__agency_NHAI",
+      "mean_abs_shap": 0.1516989916563034
+    },
+    {
+      "column": "num__is_north_east",
+      "mean_abs_shap": 0.12571333348751068
+    },
+    {
+      "column": "cat__state_infrequent_sklearn",
+      "mean_abs_shap": 0.07780854403972626
+    },
+    {
+      "column": "cat__state_Maharashtra",
+      "mean_abs_shap": 0.05743741616606712
+    },
+    {
+      "column": "cat__agency_infrequent_sklearn",
+      "mean_abs_shap": 0.05533625930547714
+    },
+    {
+      "column": "cat__state_Karnataka",
+      "mean_abs_shap": 0.05518693849444389
+    },
+    {
+      "column": "cat__sector_Coal",
+      "mean_abs_shap": 0.05414092540740967
+    },
+    {
+      "column": "cat__sector_Railways",
+      "mean_abs_shap": 0.04586255922913551
+    },
+    {
+      "column": "cat__state_Uttar Pradesh",
+      "mean_abs_shap": 0.04224701598286629
+    },
+    {
+      "column": "cat__state_Chhattisgarh",
+      "mean_abs_shap": 0.039652012288570404
+    },
+    {
+      "column": "cat__state_Gujarat",
+      "mean_abs_shap": 0.03918429836630821
+    }
+  ]
+}

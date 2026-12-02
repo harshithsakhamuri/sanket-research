@@ -1,0 +1,660 @@
+{
+  "main_alpha": 0.1,
+  "n_test": 2000,
+  "n_calibration": 2000,
+  "n_calibration_delayed": 947,
+  "n_calibration_not_delayed": 1053,
+  "calibration_split": "validation",
+  "score": "1 - p(label)",
+  "uncertain_definition": "both labels in the prediction set, or the empty set (as labelled in the app)",
+  "ci": {
+    "method": "percentile bootstrap",
+    "n_resamples": 1000,
+    "level": 0.95,
+    "seed": 42
+  },
+  "by_alpha": {
+    "0.05": {
+      "standard": {
+        "qhat": 0.8003638248806438,
+        "coverage": {
+          "estimate": 0.957,
+          "ci_low": 0.9475,
+          "ci_high": 0.9655,
+          "se": 0.004567417766643982,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.9493136219640972,
+          "ci_low": 0.9342665102404435,
+          "ci_high": 0.9616214909024027,
+          "se": 0.007033065779909842,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.9639126305792972,
+          "ci_low": 0.9520541626649144,
+          "ci_high": 0.9743852122888574,
+          "se": 0.0058387465695494386,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.611,
+          "ci_low": 0.589,
+          "ci_high": 0.6315124999999999,
+          "se": 0.010719766293599381,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.611,
+          "ci_low": 0.589,
+          "ci_high": 0.6315124999999999,
+          "se": 0.010719766293599381,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.611,
+          "ci_low": 1.589,
+          "ci_high": 1.6315125,
+          "se": 0.010719766293599376,
+          "n_resamples": 1000
+        }
+      },
+      "mondrian": {
+        "qhat_no_delay": 0.7717792111969151,
+        "qhat_delay": 0.8313626283410845,
+        "coverage": {
+          "estimate": 0.9585,
+          "ci_low": 0.949,
+          "ci_high": 0.9675,
+          "se": 0.004559452418477068,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.9640971488912354,
+          "ci_low": 0.9516798077255593,
+          "ci_high": 0.9746300211416491,
+          "se": 0.006089151932630856,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.9534662867996201,
+          "ci_low": 0.9405726234920567,
+          "ci_high": 0.9651015965166908,
+          "se": 0.006506700310082587,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.6285,
+          "ci_low": 0.605,
+          "ci_high": 0.6485,
+          "se": 0.010937185287907568,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.6285,
+          "ci_low": 0.605,
+          "ci_high": 0.6485,
+          "se": 0.010937185287907568,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.6285,
+          "ci_low": 1.605,
+          "ci_high": 1.6485,
+          "se": 0.010937185287907571,
+          "n_resamples": 1000
+        }
+      }
+    },
+    "0.10": {
+      "standard": {
+        "qhat": 0.7055782009679823,
+        "coverage": {
+          "estimate": 0.901,
+          "ci_low": 0.887,
+          "ci_high": 0.914,
+          "se": 0.006738534473225386,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.880675818373812,
+          "ci_low": 0.8586495004188947,
+          "ci_high": 0.9010906468062265,
+          "se": 0.010625664700656245,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.9192782526115859,
+          "ci_low": 0.9017317350516441,
+          "ci_high": 0.9343826801525819,
+          "se": 0.008193070442846876,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.387,
+          "ci_low": 0.366,
+          "ci_high": 0.407,
+          "se": 0.010944433488051106,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.387,
+          "ci_low": 0.366,
+          "ci_high": 0.407,
+          "se": 0.010944433488051106,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.387,
+          "ci_low": 1.366,
+          "ci_high": 1.407,
+          "se": 0.0109444334880511,
+          "n_resamples": 1000
+        }
+      },
+      "mondrian": {
+        "qhat_no_delay": 0.6512749465365804,
+        "qhat_delay": 0.7496438161171692,
+        "coverage": {
+          "estimate": 0.902,
+          "ci_low": 0.888,
+          "ci_high": 0.9145,
+          "se": 0.006547752978623213,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.9091869060190074,
+          "ci_low": 0.8900919400562225,
+          "ci_high": 0.9260901379862468,
+          "se": 0.009227456788861079,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.8955365622032289,
+          "ci_low": 0.8772587384444208,
+          "ci_high": 0.9122141168676694,
+          "se": 0.009022310007444183,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.401,
+          "ci_low": 0.378,
+          "ci_high": 0.422,
+          "se": 0.01113079621475365,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.401,
+          "ci_low": 0.378,
+          "ci_high": 0.422,
+          "se": 0.01113079621475365,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.401,
+          "ci_low": 1.378,
+          "ci_high": 1.422,
+          "se": 0.011130796214753668,
+          "n_resamples": 1000
+        }
+      }
+    },
+    "0.15": {
+      "standard": {
+        "qhat": 0.6375286722222255,
+        "coverage": {
+          "estimate": 0.855,
+          "ci_low": 0.839,
+          "ci_high": 0.8695125,
+          "se": 0.008014891280125535,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.8204857444561774,
+          "ci_low": 0.7947902960526316,
+          "ci_high": 0.8452408941633079,
+          "se": 0.012918844180440757,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.886039886039886,
+          "ci_low": 0.8668540201472212,
+          "ci_high": 0.9043495903085428,
+          "se": 0.00941823114428704,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.251,
+          "ci_low": 0.232,
+          "ci_high": 0.2705,
+          "se": 0.010002511396356136,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.251,
+          "ci_low": 0.232,
+          "ci_high": 0.2705,
+          "se": 0.010002511396356136,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.251,
+          "ci_low": 1.232,
+          "ci_high": 1.2705,
+          "se": 0.010002511396356118,
+          "n_resamples": 1000
+        }
+      },
+      "mondrian": {
+        "qhat_no_delay": 0.5808220596860206,
+        "qhat_delay": 0.684220573727954,
+        "coverage": {
+          "estimate": 0.8535,
+          "ci_low": 0.838,
+          "ci_high": 0.8685,
+          "se": 0.007926651219118303,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.8627243928194298,
+          "ci_low": 0.8403774257171612,
+          "ci_high": 0.8837545271721069,
+          "se": 0.011376829151638191,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.8452041785375118,
+          "ci_low": 0.8231438323917137,
+          "ci_high": 0.8666072965041466,
+          "se": 0.01097316167714713,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.2465,
+          "ci_low": 0.2265,
+          "ci_high": 0.2655,
+          "se": 0.009726670338089285,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.2465,
+          "ci_low": 0.2265,
+          "ci_high": 0.2655,
+          "se": 0.009726670338089285,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.2465,
+          "ci_low": 1.2265,
+          "ci_high": 1.2655,
+          "se": 0.009726670338089272,
+          "n_resamples": 1000
+        }
+      }
+    },
+    "0.20": {
+      "standard": {
+        "qhat": 0.5769050714784699,
+        "coverage": {
+          "estimate": 0.807,
+          "ci_low": 0.7899875000000001,
+          "ci_high": 0.824,
+          "se": 0.008918129458189808,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.7676874340021119,
+          "ci_low": 0.7395023923117623,
+          "ci_high": 0.7943752751485803,
+          "se": 0.013932162025670138,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.842355175688509,
+          "ci_low": 0.8202528540695836,
+          "ci_high": 0.8641192764481859,
+          "se": 0.01109101166965255,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.128,
+          "ci_low": 0.11348750000000002,
+          "ci_high": 0.143,
+          "se": 0.007679679500293437,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.128,
+          "ci_low": 0.11348750000000002,
+          "ci_high": 0.143,
+          "se": 0.007679679500293437,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.128,
+          "ci_low": 1.1134875,
+          "ci_high": 1.143,
+          "se": 0.007679679500293423,
+          "n_resamples": 1000
+        }
+      },
+      "mondrian": {
+        "qhat_no_delay": 0.5143236907971991,
+        "qhat_delay": 0.63173320476315,
+        "coverage": {
+          "estimate": 0.805,
+          "ci_low": 0.787,
+          "ci_high": 0.8225,
+          "se": 0.008850125180793521,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.8152059134107709,
+          "ci_low": 0.7887462356421395,
+          "ci_high": 0.8405647693297157,
+          "se": 0.013038539929060285,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.7958214624881291,
+          "ci_low": 0.7717565996504271,
+          "ci_high": 0.81878800093597,
+          "se": 0.011943770839947592,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.14,
+          "ci_low": 0.1245,
+          "ci_high": 0.1555,
+          "se": 0.007827253982394134,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.14,
+          "ci_low": 0.1245,
+          "ci_high": 0.1555,
+          "se": 0.007827253982394134,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.14,
+          "ci_low": 1.1245,
+          "ci_high": 1.1555,
+          "se": 0.00782725398239414,
+          "n_resamples": 1000
+        }
+      }
+    },
+    "0.25": {
+      "standard": {
+        "qhat": 0.5116711417873696,
+        "coverage": {
+          "estimate": 0.758,
+          "ci_low": 0.7395,
+          "ci_high": 0.7765,
+          "se": 0.009345065971303138,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.7191129883843717,
+          "ci_low": 0.6904655946148093,
+          "ci_high": 0.7476114367639393,
+          "se": 0.014486986211488695,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.7929724596391263,
+          "ci_low": 0.768345621564993,
+          "ci_high": 0.8162075922266139,
+          "se": 0.011994858092681158,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.0195,
+          "ci_low": 0.013987500000000012,
+          "ci_high": 0.026,
+          "se": 0.003122137327455583,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.0195,
+          "ci_low": 0.013987500000000012,
+          "ci_high": 0.026,
+          "se": 0.003122137327455583,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.0195,
+          "ci_low": 1.0139875,
+          "ci_high": 1.026,
+          "se": 0.0031221373274555875,
+          "n_resamples": 1000
+        }
+      },
+      "mondrian": {
+        "qhat_no_delay": 0.4598652816309462,
+        "qhat_delay": 0.5794555209293222,
+        "coverage": {
+          "estimate": 0.757,
+          "ci_low": 0.739,
+          "ci_high": 0.7750125,
+          "se": 0.009323365494505938,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.7676874340021119,
+          "ci_low": 0.7395023923117623,
+          "ci_high": 0.7943752751485803,
+          "se": 0.013932162025670138,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.7473884140550807,
+          "ci_low": 0.7212762857559127,
+          "ci_high": 0.7708945274701645,
+          "se": 0.012885922139960608,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.037,
+          "ci_low": 0.0295,
+          "ci_high": 0.045,
+          "se": 0.004080203924323398,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.037,
+          "ci_low": 0.0295,
+          "ci_high": 0.045,
+          "se": 0.004080203924323398,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 1.037,
+          "ci_low": 1.0295,
+          "ci_high": 1.045,
+          "se": 0.004080203924323404,
+          "n_resamples": 1000
+        }
+      }
+    },
+    "0.30": {
+      "standard": {
+        "qhat": 0.45708960433924206,
+        "coverage": {
+          "estimate": 0.7145,
+          "ci_low": 0.6954875,
+          "ci_high": 0.7340125,
+          "se": 0.009836768868473627,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.6821541710665259,
+          "ci_low": 0.6511850112095655,
+          "ci_high": 0.7115542328042328,
+          "se": 0.015353485748093622,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.7435897435897436,
+          "ci_low": 0.7182419409209289,
+          "ci_high": 0.7670454545454546,
+          "se": 0.012902090200572222,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.0675,
+          "ci_low": 0.0565,
+          "ci_high": 0.079,
+          "se": 0.005894324563685143,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0675,
+          "ci_low": 0.0565,
+          "ci_high": 0.079,
+          "se": 0.005894324563685143,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 0.9325,
+          "ci_low": 0.921,
+          "ci_high": 0.9435,
+          "se": 0.005894324563685134,
+          "n_resamples": 1000
+        }
+      },
+      "mondrian": {
+        "qhat_no_delay": 0.42156378858693305,
+        "qhat_delay": 0.5131100487601543,
+        "coverage": {
+          "estimate": 0.7105,
+          "ci_low": 0.692,
+          "ci_high": 0.7290125,
+          "se": 0.0097285106218228,
+          "n_resamples": 1000
+        },
+        "coverage_delayed": {
+          "estimate": 0.7222808870116156,
+          "ci_low": 0.6949049521625399,
+          "ci_high": 0.7508080191714559,
+          "se": 0.014418999741823998,
+          "n_resamples": 1000
+        },
+        "coverage_not_delayed": {
+          "estimate": 0.6999050332383666,
+          "ci_low": 0.6722701090597782,
+          "ci_high": 0.7251926729289951,
+          "se": 0.013669708778911832,
+          "n_resamples": 1000
+        },
+        "share_labelled_uncertain": {
+          "estimate": 0.0595,
+          "ci_low": 0.04998750000000001,
+          "ci_high": 0.07,
+          "se": 0.005165643970273952,
+          "n_resamples": 1000
+        },
+        "share_uncertain_both": {
+          "estimate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "share_empty": {
+          "estimate": 0.0595,
+          "ci_low": 0.04998750000000001,
+          "ci_high": 0.07,
+          "se": 0.005165643970273952,
+          "n_resamples": 1000
+        },
+        "mean_set_size": {
+          "estimate": 0.9405,
+          "ci_low": 0.93,
+          "ci_high": 0.9500124999999999,
+          "se": 0.005165643970273937,
+          "n_resamples": 1000
+        }
+      }
+    }
+  }
+}

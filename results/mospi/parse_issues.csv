@@ -1,0 +1,34 @@
+serial_no,field,issue
+112,progress,"expected 1 token, got []"
+223,commissioning:plain,token missing
+224,commissioning:plain,token missing
+226,commissioning:plain,token missing
+227,commissioning:plain,token missing
+228,commissioning:plain,token missing
+230,commissioning:plain,token missing
+235,commissioning:plain,token missing
+367,commissioning:plain,token missing
+377,commissioning:plain,token missing
+392,commissioning:plain,token missing
+393,commissioning:plain,token missing
+429,commissioning:plain,token missing
+632,commissioning:plain,token missing
+675,commissioning:plain,token missing
+752,commissioning:plain,token missing
+753,commissioning:plain,token missing
+911,commissioning:plain,token missing
+950,commissioning:plain,token missing
+954,commissioning:plain,token missing
+955,commissioning:plain,token missing
+972,commissioning:plain,token missing
+996,commissioning:plain,token missing
+1054,progress,"expected 1 token, got []"
+1159,commissioning:plain,token missing
+1162,commissioning:plain,token missing
+1167,commissioning:plain,token missing
+1168,commissioning:plain,token missing
+1471,commissioning:plain,token missing
+1566,commissioning:plain,token missing
+1601,commissioning:plain,token missing
+1742,commissioning:plain,token missing
+1744,commissioning:plain,token missing

@@ -1,0 +1,792 @@
+{
+  "method": "ours (constraint-aware recourse, margin 0)",
+  "n_projects": 1300,
+  "min_n_reliable": 30,
+  "n_resamples": 1000,
+  "seed": 42,
+  "district": {
+    "groups": [
+      {
+        "district": "Ahmedabad",
+        "n": 66,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.6964422529124021,
+          "ci_low": 0.3936904504646095,
+          "ci_high": 1.1632226980728047,
+          "se": 0.19099799312324575,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5909090909090908,
+          "ci_low": 1.4090909090909092,
+          "ci_high": 1.7727272727272727,
+          "se": 0.09291257015792725,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Amreli",
+        "n": 73,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.9635974304068523,
+          "ci_low": 0.5212070015519714,
+          "ci_high": 1.1734475374732334,
+          "se": 0.18923940087287194,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6849315068493151,
+          "ci_low": 1.5068493150684932,
+          "ci_high": 1.8904109589041096,
+          "se": 0.09809169190573261,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Anand",
+        "n": 67,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.6680942184154176,
+          "ci_low": 0.47537473233404715,
+          "ci_high": 1.0278372591006424,
+          "se": 0.16486131886225638,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.537313432835821,
+          "ci_low": 1.373134328358209,
+          "ci_high": 1.7014925373134329,
+          "se": 0.08274086654379782,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Banaskantha",
+        "n": 65,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.955032119914347,
+          "ci_low": 0.5824411134903641,
+          "ci_high": 1.538042944423708,
+          "se": 0.25459463183431147,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.7846153846153847,
+          "ci_low": 1.5538461538461539,
+          "ci_high": 2.046153846153846,
+          "se": 0.12428160712886382,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Bharuch",
+        "n": 62,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.5832963348591111,
+          "ci_low": 0.36557815845824465,
+          "ci_high": 1.0044299943028898,
+          "se": 0.1645054256782496,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5,
+          "ci_low": 1.3225806451612903,
+          "ci_high": 1.6935483870967742,
+          "se": 0.0946873217167361,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Bhavnagar",
+        "n": 55,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.7431192660550459,
+          "ci_low": 0.5738168673752039,
+          "ci_high": 1.0449678800856532,
+          "se": 0.15242904594620688,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.490909090909091,
+          "ci_low": 1.290909090909091,
+          "ci_high": 1.7272727272727273,
+          "se": 0.11135868231991997,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Gandhinagar",
+        "n": 52,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 1.0571282635601045,
+          "ci_low": 0.7830383277999333,
+          "ci_high": 1.6147096765743998,
+          "se": 0.22038315286420426,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6923076923076923,
+          "ci_low": 1.5,
+          "ci_high": 1.9038461538461537,
+          "se": 0.1052585479012749,
+          "n_resamples": 1000
+        },
+        "median_actions": 2.0
+      },
+      {
+        "district": "Jamnagar",
+        "n": 62,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.9381372414199556,
+          "ci_low": 0.6628800086651291,
+          "ci_high": 1.2225225225225222,
+          "se": 0.1374340649047749,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6129032258064515,
+          "ci_low": 1.4193548387096775,
+          "ci_high": 1.8064516129032258,
+          "se": 0.09991958551641238,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Junagadh",
+        "n": 58,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.7102783725910065,
+          "ci_low": 0.29336188436830835,
+          "ci_high": 1.1905781584582442,
+          "se": 0.25926114652917254,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.4827586206896552,
+          "ci_low": 1.3275862068965518,
+          "ci_high": 1.6551724137931034,
+          "se": 0.08670870483076781,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Kheda",
+        "n": 58,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.5824411134903641,
+          "ci_low": 0.37687366167023556,
+          "ci_high": 1.0568879371877231,
+          "se": 0.1707010313471208,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5344827586206897,
+          "ci_low": 1.3448275862068966,
+          "ci_high": 1.7586206896551724,
+          "se": 0.11186698222797842,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Mehsana",
+        "n": 85,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 1.246252676659529,
+          "ci_low": 0.8008565310492506,
+          "ci_high": 1.5728346069976231,
+          "se": 0.1710836792294906,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6588235294117648,
+          "ci_low": 1.5058823529411764,
+          "ci_high": 1.811764705882353,
+          "se": 0.07772689712242618,
+          "n_resamples": 1000
+        },
+        "median_actions": 2.0
+      },
+      {
+        "district": "Morbi",
+        "n": 59,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.5267665952890792,
+          "ci_low": 0.40256959314775165,
+          "ci_high": 0.8565310492505354,
+          "se": 0.1299395698365149,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.4915254237288136,
+          "ci_low": 1.2881355932203389,
+          "ci_high": 1.7118644067796611,
+          "se": 0.106769654577634,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Navsari",
+        "n": 72,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.7848679514632406,
+          "ci_low": 0.423982869379015,
+          "ci_high": 1.4375544335959243,
+          "se": 0.2643028067651444,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6666666666666667,
+          "ci_low": 1.5,
+          "ci_high": 1.8611111111111112,
+          "se": 0.09333490814222417,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Panchmahal",
+        "n": 71,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.46555212855823824,
+          "ci_low": 0.32847965738758034,
+          "ci_high": 0.8008565310492506,
+          "se": 0.15430795285107665,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.4647887323943662,
+          "ci_low": 1.323943661971831,
+          "ci_high": 1.6056338028169015,
+          "se": 0.07300169394699194,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Patan",
+        "n": 82,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.9990007137758743,
+          "ci_low": 0.6465203426124199,
+          "ci_high": 1.5142799785867234,
+          "se": 0.29296169619034124,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6341463414634145,
+          "ci_low": 1.475609756097561,
+          "ci_high": 1.8170731707317074,
+          "se": 0.08518409794275585,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Rajkot",
+        "n": 68,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.918486795146324,
+          "ci_low": 0.5738758029978587,
+          "ci_high": 1.4963597430406854,
+          "se": 0.24184208359699955,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6764705882352942,
+          "ci_low": 1.4852941176470589,
+          "ci_high": 1.9121323529411762,
+          "se": 0.10788053180903148,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Sabarkantha",
+        "n": 63,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.5824411134903641,
+          "ci_low": 0.3897216274089936,
+          "ci_high": 0.9421841541755889,
+          "se": 0.1303836232126352,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5555555555555556,
+          "ci_low": 1.3650793650793651,
+          "ci_high": 1.7619047619047619,
+          "se": 0.10086648636566707,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Surat",
+        "n": 59,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 1.0,
+          "ci_low": 0.7537473233404711,
+          "ci_high": 1.408592077087794,
+          "se": 0.17354518604462518,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5423728813559323,
+          "ci_low": 1.3559322033898304,
+          "ci_high": 1.7457627118644068,
+          "se": 0.09662637524040853,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Vadodara",
+        "n": 63,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 1.006423982869379,
+          "ci_low": 0.6531049250535352,
+          "ci_high": 1.2376873661670236,
+          "se": 0.18157928818269126,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6031746031746033,
+          "ci_low": 1.3968253968253967,
+          "ci_high": 1.8253968253968254,
+          "se": 0.11235121442573051,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "district": "Valsad",
+        "n": 60,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.5182012847965739,
+          "ci_low": 0.4195764493251873,
+          "ci_high": 0.922269807280514,
+          "se": 0.12971890213340612,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5666666666666667,
+          "ci_low": 1.3662500000000004,
+          "ci_high": 1.8,
+          "se": 0.11226621676019849,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      }
+    ],
+    "tests": {
+      "effort": {
+        "all_groups": {
+          "k": 20,
+          "n": 1300,
+          "H": 25.812214100728077,
+          "p_value": 0.13550708978030987,
+          "epsilon_squared": 0.019870834565610528,
+          "eta_squared_h": 0.005322042266193811,
+          "note": "",
+          "magnitude": "small"
+        },
+        "reliable_groups_only": {
+          "k": 20,
+          "n": 1300,
+          "H": 25.812214100728077,
+          "p_value": 0.13550708978030987,
+          "epsilon_squared": 0.019870834565610528,
+          "eta_squared_h": 0.005322042266193811,
+          "note": "",
+          "magnitude": "small"
+        }
+      },
+      "n_changed": {
+        "all_groups": {
+          "k": 20,
+          "n": 1300,
+          "H": 15.889567901685451,
+          "p_value": 0.664633000557554,
+          "epsilon_squared": 0.01223215388890335,
+          "eta_squared_h": -0.0024300250768082413,
+          "note": "",
+          "magnitude": "small"
+        },
+        "reliable_groups_only": {
+          "k": 20,
+          "n": 1300,
+          "H": 15.889567901685451,
+          "p_value": 0.664633000557554,
+          "epsilon_squared": 0.01223215388890335,
+          "eta_squared_h": -0.0024300250768082413,
+          "note": "",
+          "magnitude": "small"
+        }
+      },
+      "validity": {
+        "test": null,
+        "note": "validity is constant (True) across all projects"
+      }
+    },
+    "unreliable_groups": []
+  },
+  "stage": {
+    "groups": [
+      {
+        "stage": "Acquisition",
+        "n": 416,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.5931477516059958,
+          "ci_low": 0.4967880085653105,
+          "ci_high": 0.7023554603854391,
+          "se": 0.055044017371463395,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5288461538461537,
+          "ci_low": 1.4543269230769231,
+          "ci_high": 1.5961538461538463,
+          "se": 0.036471410503504054,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "stage": "Compensation",
+        "n": 507,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.8779443254817988,
+          "ci_low": 0.7494646680942184,
+          "ci_high": 1.0089940671473192,
+          "se": 0.08006156232775544,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.5917159763313609,
+          "ci_low": 1.5187376725838264,
+          "ci_high": 1.6627218934911243,
+          "se": 0.03709971001845801,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      },
+      {
+        "stage": "Handover",
+        "n": 119,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 0.668585348604208,
+          "ci_low": 0.41692227559465217,
+          "ci_high": 1.0,
+          "se": 0.15850522786440513,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.7142857142857142,
+          "ci_low": 1.5798319327731092,
+          "ci_high": 1.8739495798319328,
+          "se": 0.07267514551751617,
+          "n_resamples": 1000
+        },
+        "median_actions": 2.0
+      },
+      {
+        "stage": "Notification",
+        "n": 30,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 1.0,
+          "ci_low": 0.6445396145610278,
+          "ci_high": 1.9654047895016014,
+          "se": 0.40058804741167164,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.7333333333333334,
+          "ci_low": 1.4666666666666666,
+          "ci_high": 2.066666666666667,
+          "se": 0.14706228303977417,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.5
+      },
+      {
+        "stage": "Objection",
+        "n": 228,
+        "reliable": true,
+        "median_effort": {
+          "estimate": 1.1627408993576018,
+          "ci_low": 0.9892398286937902,
+          "ci_high": 1.4228468852523428,
+          "se": 0.10095395968512204,
+          "n_resamples": 1000
+        },
+        "validity": {
+          "estimate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "se": 0.0,
+          "n_resamples": 1000
+        },
+        "mean_actions": {
+          "estimate": 1.6271929824561404,
+          "ci_low": 1.5263157894736843,
+          "ci_high": 1.7280701754385965,
+          "se": 0.05096441645529352,
+          "n_resamples": 1000
+        },
+        "median_actions": 1.0
+      }
+    ],
+    "tests": {
+      "effort": {
+        "all_groups": {
+          "k": 5,
+          "n": 1300,
+          "H": 38.65465789855052,
+          "p_value": 8.209713521419547e-08,
+          "epsilon_squared": 0.02975724241612819,
+          "eta_squared_h": 0.0267603535896143,
+          "note": "",
+          "magnitude": "small"
+        },
+        "reliable_groups_only": {
+          "k": 5,
+          "n": 1300,
+          "H": 38.65465789855052,
+          "p_value": 8.209713521419547e-08,
+          "epsilon_squared": 0.02975724241612819,
+          "eta_squared_h": 0.0267603535896143,
+          "note": "",
+          "magnitude": "small"
+        }
+      },
+      "n_changed": {
+        "all_groups": {
+          "k": 5,
+          "n": 1300,
+          "H": 7.315185236411023,
+          "p_value": 0.12014043736689216,
+          "epsilon_squared": 0.005631397410632042,
+          "eta_squared_h": 0.0025599885995451913,
+          "note": "",
+          "magnitude": "negligible"
+        },
+        "reliable_groups_only": {
+          "k": 5,
+          "n": 1300,
+          "H": 7.315185236411023,
+          "p_value": 0.12014043736689216,
+          "epsilon_squared": 0.005631397410632042,
+          "eta_squared_h": 0.0025599885995451913,
+          "note": "",
+          "magnitude": "negligible"
+        }
+      },
+      "validity": {
+        "test": null,
+        "note": "validity is constant (True) across all projects"
+      }
+    },
+    "unreliable_groups": []
+  }
+}

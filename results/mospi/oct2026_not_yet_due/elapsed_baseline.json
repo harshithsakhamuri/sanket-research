@@ -1,0 +1,110 @@
+{
+  "report_month": "2026-10",
+  "group": "not yet due at the report date (original completion after the report month), test split",
+  "model": "lr",
+  "probability": "p_sigmoid",
+  "n_test": 162,
+  "n_delayed_test": 27,
+  "top10_n": 16,
+  "random_top10_share": 0.09876543209876543,
+  "direction_rule": "sign fixed on the training split's not-yet-due projects (AUC >= 0.5 -> more elapsed time = higher risk); missing values filled with the training median",
+  "results": {
+    "model": {
+      "auc": {
+        "estimate": 0.8310013717421125,
+        "ci_low": 0.7564912683823529,
+        "ci_high": 0.8992807223836887,
+        "se": 0.037457982921269645,
+        "n_resamples": 1000
+      },
+      "pr_auc": {
+        "estimate": 0.4972579925576065,
+        "ci_low": 0.34170840970977523,
+        "ci_high": 0.7230336612791025,
+        "se": 0.09879083745177436,
+        "n_resamples": 1000
+      },
+      "top10_captured": {
+        "estimate": 0.37037037037037035,
+        "ci_low": 0.2222222222222222,
+        "ci_high": 0.5217391304347826,
+        "se": 0.0752615221366669,
+        "n_resamples": 1000
+      }
+    },
+    "elapsed_months": {
+      "auc": {
+        "estimate": 0.5943758573388203,
+        "ci_low": 0.48954269255050503,
+        "ci_high": 0.6948961953539419,
+        "se": 0.05116481478881699,
+        "n_resamples": 1000
+      },
+      "pr_auc": {
+        "estimate": 0.22773499347206122,
+        "ci_low": 0.14977620802862143,
+        "ci_high": 0.38562221164146143,
+        "se": 0.062315940647601036,
+        "n_resamples": 1000
+      },
+      "top10_captured": {
+        "estimate": 0.14814814814814814,
+        "ci_low": 0.03225806451612903,
+        "ci_high": 0.2857142857142857,
+        "se": 0.0676205202880797,
+        "n_resamples": 1000
+      },
+      "model_minus_baseline_auc": {
+        "estimate": 0.23662551440329227,
+        "ci_low": 0.12506414192317636,
+        "ci_high": 0.34731143390191893,
+        "se": 0.05690076018702714,
+        "n_resamples": 1000
+      },
+      "definition": "months from the approval month to the report month",
+      "fill_value_train_median": 34.0,
+      "n_missing_train": 0,
+      "n_missing_test": 0,
+      "sign": 1.0,
+      "train_auc": 0.6448160432405872,
+      "n_train": 483
+    },
+    "elapsed_share": {
+      "auc": {
+        "estimate": 0.8318244170096023,
+        "ci_low": 0.7317026386565908,
+        "ci_high": 0.917785310608065,
+        "se": 0.048085040540064954,
+        "n_resamples": 1000
+      },
+      "pr_auc": {
+        "estimate": 0.5406774067754385,
+        "ci_low": 0.37110032658237563,
+        "ci_high": 0.7378760158381923,
+        "se": 0.09580935045964127,
+        "n_resamples": 1000
+      },
+      "top10_captured": {
+        "estimate": 0.3333333333333333,
+        "ci_low": 0.20689655172413793,
+        "ci_high": 0.5,
+        "se": 0.07604343844195306,
+        "n_resamples": 1000
+      },
+      "model_minus_baseline_auc": {
+        "estimate": -0.0008230452674897748,
+        "ci_low": -0.10521212216229782,
+        "ci_high": 0.10078016460283898,
+        "se": 0.054146973648352234,
+        "n_resamples": 1000
+      },
+      "definition": "months from approval to the report month / planned duration (approval to original completion)",
+      "fill_value_train_median": 0.703125,
+      "n_missing_train": 0,
+      "n_missing_test": 0,
+      "sign": 1.0,
+      "train_auc": 0.8174405749032614,
+      "n_train": 483
+    }
+  }
+}

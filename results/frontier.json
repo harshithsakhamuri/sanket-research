@@ -1,0 +1,503 @@
+{
+  "n_projects": 1300,
+  "threshold": 0.305,
+  "margins": [
+    0.0,
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "alternative_models": [
+    "boot_0",
+    "boot_1",
+    "boot_2",
+    "boot_3",
+    "boot_4",
+    "boot_5",
+    "boot_6",
+    "boot_7",
+    "boot_8",
+    "boot_9",
+    "lr",
+    "rf"
+  ],
+  "ci": {
+    "method": "percentile bootstrap",
+    "n_resamples": 1000,
+    "level": 0.95,
+    "seed": 42
+  },
+  "effort_definition": "MAD-scaled L1 over actionable features (as in the advice audit)",
+  "robustness_definition": "share of the 12 alternative models under which the advised project is below the threshold",
+  "ours": [
+    {
+      "margin": 0.0,
+      "median_effort": {
+        "estimate": 0.7842759758756852,
+        "ci_low": 0.7145158438598904,
+        "ci_high": 0.8942753969172594,
+        "se": 0.04967540589338419,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.5133974358974359,
+        "ci_low": 0.5010881410256411,
+        "ci_high": 0.5246794871794871,
+        "se": 0.005939905056832262,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0,
+      "mean_features_changed": 1.5923076923076922,
+      "bootstrap_validity": 0.5554615384615385,
+      "robustness_minus_dice": {
+        "estimate": -0.40673076923076923,
+        "ci_low": -0.4184038461538461,
+        "ci_high": -0.3953189102564102,
+        "se": 0.005909937173888782,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "margin": 0.025,
+      "median_effort": {
+        "estimate": 0.903880432895422,
+        "ci_low": 0.792258805964285,
+        "ci_high": 1.0,
+        "se": 0.058472264562073585,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.6196153846153846,
+        "ci_low": 0.6079455128205127,
+        "ci_high": 0.6302596153846155,
+        "se": 0.0058163341723755195,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0,
+      "mean_features_changed": 1.6538461538461537,
+      "bootstrap_validity": 0.6661538461538462,
+      "robustness_minus_dice": {
+        "estimate": -0.30051282051282047,
+        "ci_low": -0.311411858974359,
+        "ci_high": -0.28935897435897434,
+        "se": 0.005684633640918225,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "margin": 0.05,
+      "median_effort": {
+        "estimate": 1.0149892933618843,
+        "ci_low": 0.9340747107243187,
+        "ci_high": 1.0942827534722903,
+        "se": 0.0408284982678712,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.7156410256410256,
+        "ci_low": 0.7036490384615385,
+        "ci_high": 0.7260913461538462,
+        "se": 0.005706149447648756,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0,
+      "mean_features_changed": 1.7284615384615385,
+      "bootstrap_validity": 0.7646153846153846,
+      "robustness_minus_dice": {
+        "estimate": -0.20448717948717948,
+        "ci_low": -0.21519230769230768,
+        "ci_high": -0.1941025641025641,
+        "se": 0.005536320724205186,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "margin": 0.1,
+      "median_effort": {
+        "estimate": 1.3484372237392688,
+        "ci_low": 1.2291220556745182,
+        "ci_high": 1.4325481798715203,
+        "se": 0.053324320118484106,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.8591666666666665,
+        "ci_low": 0.8504455128205127,
+        "ci_high": 0.8678846153846154,
+        "se": 0.0044216172661960184,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0,
+      "mean_features_changed": 1.9561538461538461,
+      "bootstrap_validity": 0.8996153846153846,
+      "robustness_minus_dice": {
+        "estimate": -0.06096153846153846,
+        "ci_low": -0.06999999999999999,
+        "ci_high": -0.05243589743589744,
+        "se": 0.004624954579914622,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "margin": 0.15,
+      "median_effort": {
+        "estimate": 1.8370822937744338,
+        "ci_low": 1.7101337347504075,
+        "ci_high": 1.9603866667976346,
+        "se": 0.06228240286577654,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.9447435897435896,
+        "ci_low": 0.9392307692307692,
+        "ci_high": 0.9501298076923077,
+        "se": 0.002819433618384984,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0,
+      "mean_features_changed": 2.203076923076923,
+      "bootstrap_validity": 0.9707692307692307,
+      "robustness_minus_dice": {
+        "estimate": 0.024615384615384615,
+        "ci_low": 0.017048076923076923,
+        "ci_high": 0.032116987179487175,
+        "se": 0.003778718206538706,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "margin": 0.2,
+      "median_effort": {
+        "estimate": 2.7102410466966584,
+        "ci_low": 2.5772305496074237,
+        "ci_high": 2.873481081665128,
+        "se": 0.07539908613981681,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.9830769230769231,
+        "ci_low": 0.9803205128205127,
+        "ci_high": 0.9855769230769231,
+        "se": 0.0013389807002838312,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0,
+      "mean_features_changed": 2.5676923076923077,
+      "bootstrap_validity": 0.9946923076923077,
+      "robustness_minus_dice": {
+        "estimate": 0.06294871794871795,
+        "ci_low": 0.0562147435897436,
+        "ci_high": 0.06916987179487177,
+        "se": 0.003290991876828609,
+        "n_resamples": 1000
+      }
+    }
+  ],
+  "baselines": [
+    {
+      "method": "dice",
+      "label": "DiCE (random)",
+      "median_effort": {
+        "estimate": 3.134186590181325,
+        "ci_low": 2.885321100917431,
+        "ci_high": 3.3085457781121574,
+        "se": 0.11371760026904672,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.920128205128205,
+        "ci_low": 0.9130769230769231,
+        "ci_high": 0.9267964743589745,
+        "se": 0.0034219143218854153,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    },
+    {
+      "method": "nun",
+      "label": "Nearest unlike neighbour",
+      "median_effort": {
+        "estimate": 4.529456342773828,
+        "ci_low": 4.3780504803961175,
+        "ci_high": 4.68149232075916,
+        "se": 0.07488931152603924,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.7407692307692307,
+        "ci_low": 0.7273076923076923,
+        "ci_high": 0.7541682692307693,
+        "se": 0.0069423638050871705,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 0.0,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    },
+    {
+      "method": "shap_top1",
+      "label": "SHAP top-1",
+      "median_effort": {
+        "estimate": 3.2,
+        "ci_low": 3.0091743119266057,
+        "ci_high": 3.3491346286073513,
+        "se": 0.07787680803394696,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.7473717948717948,
+        "ci_low": 0.7280064102564103,
+        "ci_high": 0.7651971153846154,
+        "se": 0.00991702713984956,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 0.7315384615384616,
+        "ci_low": 0.7061538461538461,
+        "ci_high": 0.7538461538461538,
+        "se": 0.012855180086772314,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    },
+    {
+      "method": "shap_top2",
+      "label": "SHAP top-2",
+      "median_effort": {
+        "estimate": 6.668045990315795,
+        "ci_low": 6.517006266821209,
+        "ci_high": 6.871147083668939,
+        "se": 0.10015245619981307,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.9459615384615384,
+        "ci_low": 0.937429487179487,
+        "ci_high": 0.9530144230769231,
+        "se": 0.004056417726331572,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 0.943076923076923,
+        "ci_low": 0.93,
+        "ci_high": 0.9553846153846154,
+        "se": 0.00637723516109431,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    },
+    {
+      "method": "shap_top3",
+      "label": "SHAP top-3",
+      "median_effort": {
+        "estimate": 10.137001960804092,
+        "ci_low": 10.001150071377587,
+        "ci_high": 10.403058103975535,
+        "se": 0.10926311532867253,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.9807692307692307,
+        "ci_low": 0.9771794871794871,
+        "ci_high": 0.984294871794872,
+        "se": 0.0018596635766120891,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 0.9753846153846154,
+        "ci_low": 0.9669230769230769,
+        "ci_high": 0.9830769230769231,
+        "se": 0.004361986919795652,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    },
+    {
+      "method": "rule_minimum",
+      "label": "Rule-minimum",
+      "median_effort": {
+        "estimate": 2.2119856473175528,
+        "ci_low": 2.0723224723652987,
+        "ci_high": 2.330010346918436,
+        "se": 0.07050873916683165,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.22346153846153846,
+        "ci_low": 0.20595833333333335,
+        "ci_high": 0.24102724358974356,
+        "se": 0.009131085904041545,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 0.14923076923076922,
+        "ci_low": 0.13,
+        "ci_high": 0.1676923076923077,
+        "se": 0.009731055998569578,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    },
+    {
+      "method": "rule_full",
+      "label": "Rule-full",
+      "median_effort": {
+        "estimate": 9.5,
+        "ci_low": 8.919215416868647,
+        "ci_high": 9.986238532110093,
+        "se": 0.24572518215224398,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.7997435897435896,
+        "ci_low": 0.7826282051282051,
+        "ci_high": 0.8176923076923077,
+        "se": 0.008856794009732551,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 0.7653846153846153,
+        "ci_low": 0.7415384615384616,
+        "ci_high": 0.7884615384615384,
+        "se": 0.011690669274230639,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    },
+    {
+      "method": "maximal",
+      "label": "Maximal action",
+      "median_effort": {
+        "estimate": 19.531812466848706,
+        "ci_low": 19.175554076044296,
+        "ci_high": 19.85827205864784,
+        "se": 0.16473469256683615,
+        "n_resamples": 1000
+      },
+      "robustness": {
+        "estimate": 0.9937820512820513,
+        "ci_low": 0.9924358974358973,
+        "ci_high": 0.9950641025641025,
+        "se": 0.000684742857262123,
+        "n_resamples": 1000
+      },
+      "validity": {
+        "estimate": 0.9976923076923077,
+        "ci_low": 0.9946153846153846,
+        "ci_high": 1.0,
+        "se": 0.0013189153735606808,
+        "n_resamples": 1000
+      },
+      "found_rate": 1.0
+    }
+  ],
+  "reference": "dice",
+  "smallest_margin_matching_reference": {
+    "rule": "smallest margin whose mean robustness point estimate >= dice's",
+    "margin": 0.15,
+    "robustness": {
+      "estimate": 0.9447435897435896,
+      "ci_low": 0.9392307692307692,
+      "ci_high": 0.9501298076923077,
+      "se": 0.002819433618384984,
+      "n_resamples": 1000
+    },
+    "median_effort": {
+      "estimate": 1.8370822937744338,
+      "ci_low": 1.7101337347504075,
+      "ci_high": 1.9603866667976346,
+      "se": 0.06228240286577654,
+      "n_resamples": 1000
+    },
+    "dice_robustness": {
+      "estimate": 0.920128205128205,
+      "ci_low": 0.9130769230769231,
+      "ci_high": 0.9267964743589745,
+      "se": 0.0034219143218854153,
+      "n_resamples": 1000
+    },
+    "dice_median_effort": {
+      "estimate": 3.134186590181325,
+      "ci_low": 2.885321100917431,
+      "ci_high": 3.3085457781121574,
+      "se": 0.11371760026904672,
+      "n_resamples": 1000
+    },
+    "robustness_minus_dice": {
+      "estimate": 0.024615384615384615,
+      "ci_low": 0.017048076923076923,
+      "ci_high": 0.032116987179487175,
+      "se": 0.003778718206538706,
+      "n_resamples": 1000
+    }
+  },
+  "reproduces_advice_audit": {
+    "ours": {
+      "margin": 0.0,
+      "max_abs_robustness_diff": 0.0,
+      "max_abs_effort_diff": 0.0
+    },
+    "ours_margin_0.05": {
+      "margin": 0.05,
+      "max_abs_robustness_diff": 0.0,
+      "max_abs_effort_diff": 0.0
+    }
+  },
+  "runtime_seconds": 208.19449399999576
+}

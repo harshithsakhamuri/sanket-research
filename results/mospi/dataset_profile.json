@@ -1,0 +1,106 @@
+{
+  "n_projects_extracted": 1810,
+  "n_with_target": 1779,
+  "n_excluded_no_target": 31,
+  "excluded_missing_original_completion": 31,
+  "excluded_missing_anticipated_completion": 3,
+  "excluded_missing_both": 3,
+  "target_definition": "time_overrun_months = anticipated_completion - original_completion (whole months, MM/YYYY); delayed = 1 if time_overrun_months > 0 else 0",
+  "label_date": "status as reported at 30 June 2024 (ongoing projects; not a final outcome)",
+  "n_delayed": 1105,
+  "n_not_delayed": 674,
+  "delay_rate": 0.6211354693648117,
+  "delay_rate_wilson_ci": {
+    "ci_low": 0.5983551007532653,
+    "ci_high": 0.6433938208084116
+  },
+  "delay_rate_bootstrap": {
+    "estimate": 0.6211354693648117,
+    "ci_low": 0.5997751545812254,
+    "ci_high": 0.6458825182686903,
+    "se": 0.01174111145466444,
+    "n_resamples": 1000
+  },
+  "n_overrun_negative": 51,
+  "n_overrun_zero": 623,
+  "overrun_months": {
+    "mean": 21.444631815626757,
+    "median": 10.0,
+    "std": 31.90159306643655,
+    "q25": 0.0,
+    "q75": 34.0,
+    "min": -61.0,
+    "max": 261.0
+  },
+  "overrun_months_delayed_only": {
+    "mean": 35.43710407239819,
+    "median": 26.0
+  },
+  "n_sectors": 20,
+  "n_states": 33,
+  "n_agencies": 98,
+  "state_labels_listed": {
+    "labels": 33,
+    "single_place_labels": 32,
+    "states_and_uts": 32,
+    "pan_india_or_offshore_labels": 0,
+    "multi_state_labels": 1,
+    "multi_state_projects": 63
+  },
+  "n_north_east": 225,
+  "features_sanction": [
+    "agency",
+    "sector",
+    "state",
+    "log_original_cost",
+    "approval_year",
+    "planned_duration_months",
+    "is_north_east"
+  ],
+  "features_status_aware": [
+    "agency",
+    "sector",
+    "state",
+    "log_original_cost",
+    "approval_year",
+    "planned_duration_months",
+    "is_north_east",
+    "expenditure_share",
+    "physical_progress_pct"
+  ],
+  "forbidden_features": [
+    "anticipated_completion",
+    "anticipated_cost_cr",
+    "cost_overrun_cr",
+    "cost_overrun_pct",
+    "cumulative_expenditure_cr",
+    "delayed",
+    "due_by_report_date",
+    "expenditure_share",
+    "pdf_page",
+    "physical_progress_pct",
+    "printed_page",
+    "project_id",
+    "project_name",
+    "revised_completion",
+    "revised_cost_cr",
+    "serial_no",
+    "time_overrun_months"
+  ],
+  "feature_missing": {
+    "agency": 0,
+    "sector": 0,
+    "state": 0,
+    "log_original_cost": 0,
+    "approval_year": 0,
+    "planned_duration_months": 0,
+    "is_north_east": 0,
+    "expenditure_share": 0,
+    "physical_progress_pct": 2
+  },
+  "min_category_frequency": 5,
+  "recourse": {
+    "run": false,
+    "reason": "The recourse / 'what to fix' advice method was not run on the MoSPI data: the report contains no actionable project fields, only sanction-time descriptors (agency, sector, state, cost, dates) and status fields reported as of 30 June 2024."
+  }
+}

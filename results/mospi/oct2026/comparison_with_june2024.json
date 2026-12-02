@@ -1,0 +1,1028 @@
+{
+  "columns": [
+    "june2024",
+    "june2024:nyd",
+    "june2024_unified",
+    "oct2026",
+    "oct2026_nyd"
+  ],
+  "column_labels": {
+    "june2024": "June 2024, all",
+    "june2024:nyd": "June 2024, not yet due (CV only)",
+    "june2024_unified": "June 2024, all, October 2026 label rule",
+    "oct2026": "Oct 2026, all",
+    "oct2026_nyd": "Oct 2026, not yet due"
+  },
+  "rows": [
+    {
+      "metric": "Projects modelled",
+      "june2024": {
+        "value": 1779,
+        "source": "june2024/dataset_profile.json:n_with_target"
+      },
+      "june2024:nyd": {
+        "value": 723,
+        "source": "june2024/snapshot_check.json:groups|1|n"
+      },
+      "june2024_unified": {
+        "value": 1779,
+        "source": "june2024_unified/dataset_profile.json:n_with_target"
+      },
+      "oct2026": {
+        "value": 1862,
+        "source": "oct2026/dataset_profile.json:n_with_target"
+      },
+      "oct2026_nyd": {
+        "value": 806,
+        "source": "oct2026_nyd/dataset_profile.json:n_with_target"
+      }
+    },
+    {
+      "metric": "Delay rate",
+      "june2024": {
+        "value": 0.6211354693648117,
+        "source": "june2024/dataset_profile.json:delay_rate"
+      },
+      "june2024:nyd": {
+        "value": 0.17565698478561548,
+        "source": "june2024/snapshot_check.json:groups|1|delay_rate"
+      },
+      "june2024_unified": {
+        "value": 0.6599213041034289,
+        "source": "june2024_unified/dataset_profile.json:delay_rate"
+      },
+      "oct2026": {
+        "value": 0.6380236305048335,
+        "source": "oct2026/dataset_profile.json:delay_rate"
+      },
+      "oct2026_nyd": {
+        "value": 0.1674937965260546,
+        "source": "oct2026_nyd/dataset_profile.json:delay_rate"
+      }
+    },
+    {
+      "metric": "Selected model (CV AUC)",
+      "june2024": {
+        "value": "xgb",
+        "source": "june2024/cv_sanction.json:selected_model"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": "xgb",
+        "source": "june2024_unified/cv_sanction.json:selected_model"
+      },
+      "oct2026": {
+        "value": "xgb",
+        "source": "oct2026/cv_sanction.json:selected_model"
+      },
+      "oct2026_nyd": {
+        "value": "lr",
+        "source": "oct2026_nyd/cv_sanction.json:selected_model"
+      }
+    },
+    {
+      "metric": "CV AUC of selected, mean",
+      "june2024": {
+        "value": 0.9273787089356301,
+        "source": "june2024/cv_sanction.json:summary|0|auc_mean"
+      },
+      "june2024:nyd": {
+        "value": 0.77272151116857,
+        "source": "june2024/snapshot_check.json:cv_within_group|not_yet_due|xgb|auc_mean"
+      },
+      "june2024_unified": {
+        "value": 0.968562929297939,
+        "source": "june2024_unified/cv_sanction.json:summary|0|auc_mean"
+      },
+      "oct2026": {
+        "value": 0.967970562744904,
+        "source": "oct2026/cv_sanction.json:summary|0|auc_mean"
+      },
+      "oct2026_nyd": {
+        "value": 0.7974456933439796,
+        "source": "oct2026_nyd/cv_sanction.json:summary|0|auc_mean"
+      }
+    },
+    {
+      "metric": "CV AUC of selected, s.d.",
+      "june2024": {
+        "value": 0.012561854541365838,
+        "source": "june2024/cv_sanction.json:summary|0|auc_std"
+      },
+      "june2024:nyd": {
+        "value": 0.04387179380853808,
+        "source": "june2024/snapshot_check.json:cv_within_group|not_yet_due|xgb|auc_std"
+      },
+      "june2024_unified": {
+        "value": 0.0045046907988280545,
+        "source": "june2024_unified/cv_sanction.json:summary|0|auc_std"
+      },
+      "oct2026": {
+        "value": 0.006629294223353087,
+        "source": "oct2026/cv_sanction.json:summary|0|auc_std"
+      },
+      "oct2026_nyd": {
+        "value": 0.033522646947530925,
+        "source": "oct2026_nyd/cv_sanction.json:summary|0|auc_std"
+      }
+    },
+    {
+      "metric": "Test AUC",
+      "june2024": {
+        "value": {
+          "estimate": 0.9214010390480978,
+          "ci_low": 0.8899022688533773,
+          "ci_high": 0.949109003007749,
+          "se": 0.01516823041160273,
+          "n_resamples": 1000
+        },
+        "source": "june2024/test_metrics.json:ci|auc"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.9708809565676103,
+          "ci_low": 0.9543065093342314,
+          "ci_high": 0.9840162313606594,
+          "se": 0.007646850609605348,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/test_metrics.json:ci|auc"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.9721755368814192,
+          "ci_low": 0.9554238759264969,
+          "ci_high": 0.9852770669328696,
+          "se": 0.007527994643251779,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/test_metrics.json:ci|auc"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.8310013717421125,
+          "ci_low": 0.7564912683823529,
+          "ci_high": 0.8992807223836887,
+          "se": 0.037457982921269645,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/test_metrics.json:ci|auc"
+      }
+    },
+    {
+      "metric": "Test Brier",
+      "june2024": {
+        "value": {
+          "estimate": 0.10986133522811578,
+          "ci_low": 0.08561170181344957,
+          "ci_high": 0.13587094483711612,
+          "se": 0.013172911756605848,
+          "n_resamples": 1000
+        },
+        "source": "june2024/test_metrics.json:ci|brier"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.06147541806717899,
+          "ci_low": 0.04666286716705285,
+          "ci_high": 0.07797515801752194,
+          "se": 0.008093761446497469,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/test_metrics.json:ci|brier"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.06459253625549115,
+          "ci_low": 0.04617202941332437,
+          "ci_high": 0.08554235615622126,
+          "se": 0.010122556441608293,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/test_metrics.json:ci|brier"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.11018705679938046,
+          "ci_low": 0.08022903251777384,
+          "ci_high": 0.1424605436812897,
+          "se": 0.016072310826872358,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/test_metrics.json:ci|brier"
+      }
+    },
+    {
+      "metric": "Majority-baseline Brier",
+      "june2024": {
+        "value": {
+          "estimate": 0.23541095584398722,
+          "ci_low": 0.22245591019462904,
+          "ci_high": 0.247701203098181,
+          "se": 0.0063603356985491855,
+          "n_resamples": 1000
+        },
+        "source": "june2024/test_metrics.json:majority_baseline|brier_ci"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.22436413379014358,
+          "ci_low": 0.20910292679373443,
+          "ci_high": 0.240523058845165,
+          "se": 0.008259775592756034,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/test_metrics.json:majority_baseline|brier_ci"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.230936817650671,
+          "ci_low": 0.21831029985717493,
+          "ci_high": 0.24428643998740693,
+          "se": 0.00680718415002837,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/test_metrics.json:majority_baseline|brier_ci"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.13888996052107044,
+          "ci_low": 0.10196794533818568,
+          "ci_high": 0.17991442183538683,
+          "se": 0.019547031642081762,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/test_metrics.json:majority_baseline|brier_ci"
+      }
+    },
+    {
+      "metric": "Test ECE",
+      "june2024": {
+        "value": {
+          "estimate": 0.04981419667092284,
+          "ci_low": 0.03543874188875041,
+          "ci_high": 0.09217892899813201,
+          "se": 0.014537156916076113,
+          "n_resamples": 1000
+        },
+        "source": "june2024/test_metrics.json:ci|ece"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.020938549190759676,
+          "ci_low": 0.020741628060180154,
+          "ci_high": 0.054792479898001005,
+          "se": 0.008795874922302039,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/test_metrics.json:ci|ece"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.03888279534278027,
+          "ci_low": 0.029087180155052024,
+          "ci_high": 0.07060887014000801,
+          "se": 0.010814077904283752,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/test_metrics.json:ci|ece"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.048597015619124995,
+          "ci_low": 0.03885836527313913,
+          "ci_high": 0.11340540809881225,
+          "se": 0.018598430713510847,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/test_metrics.json:ci|ece"
+      }
+    },
+    {
+      "metric": "Test F1 (cost-ratio threshold)",
+      "june2024": {
+        "value": {
+          "estimate": 0.8931623931623932,
+          "ci_low": 0.8620671352221978,
+          "ci_high": 0.921161825726141,
+          "se": 0.015058063549565506,
+          "n_resamples": 1000
+        },
+        "source": "june2024/test_metrics.json:ci|f1"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.9355509355509356,
+          "ci_low": 0.9111559672793338,
+          "ci_high": 0.9565217391304348,
+          "se": 0.011640663476633499,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/test_metrics.json:ci|f1"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.9325153374233128,
+          "ci_low": 0.9079229122055674,
+          "ci_high": 0.9548133595284872,
+          "se": 0.01199492135946738,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/test_metrics.json:ci|f1"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.34285714285714286,
+          "ci_low": 0.133225806451613,
+          "ci_high": 0.5454545454545454,
+          "se": 0.1023951716130173,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/test_metrics.json:ci|f1"
+      }
+    },
+    {
+      "metric": "Split conformal coverage (target 0.90)",
+      "june2024": {
+        "value": {
+          "estimate": 0.8792134831460674,
+          "ci_low": 0.8455056179775281,
+          "ci_high": 0.9101825842696628,
+          "se": 0.017614190018329857,
+          "n_resamples": 1000
+        },
+        "source": "june2024/conformal.json:split|coverage"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.9213483146067416,
+          "ci_low": 0.8932584269662921,
+          "ci_high": 0.9466994382022471,
+          "se": 0.013896961970636557,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/conformal.json:split|coverage"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.9142091152815014,
+          "ci_low": 0.8820375335120644,
+          "ci_high": 0.9410187667560321,
+          "se": 0.014961728493003985,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/conformal.json:split|coverage"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.9074074074074074,
+          "ci_low": 0.8580246913580247,
+          "ci_high": 0.9506172839506173,
+          "se": 0.022823807740737077,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/conformal.json:split|coverage"
+      }
+    },
+    {
+      "metric": "Mondrian conformal coverage (target 0.90)",
+      "june2024": {
+        "value": {
+          "estimate": 0.8932584269662921,
+          "ci_low": 0.8595505617977528,
+          "ci_high": 0.9241573033707865,
+          "se": 0.016677511633524513,
+          "n_resamples": 1000
+        },
+        "source": "june2024/conformal.json:mondrian|coverage"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.9325842696629213,
+          "ci_low": 0.9072331460674159,
+          "ci_high": 0.9550561797752809,
+          "se": 0.012823860660079903,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/conformal.json:mondrian|coverage"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.9276139410187667,
+          "ci_low": 0.8981233243967829,
+          "ci_high": 0.9517426273458445,
+          "se": 0.013610335764763937,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/conformal.json:mondrian|coverage"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.9629629629629629,
+          "ci_low": 0.9320987654320988,
+          "ci_high": 0.9876543209876543,
+          "se": 0.015515505150706786,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/conformal.json:mondrian|coverage"
+      }
+    },
+    {
+      "metric": "Leave-one-sector-out weighted AUC",
+      "june2024": {
+        "value": 0.8934403970909324,
+        "source": "june2024/loso.json:weighted_mean_auc"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": 0.9488243745887112,
+        "source": "june2024_unified/loso.json:weighted_mean_auc"
+      },
+      "oct2026": {
+        "value": 0.9468384804436701,
+        "source": "oct2026/loso.json:weighted_mean_auc"
+      },
+      "oct2026_nyd": {
+        "value": 0.7444501504490417,
+        "source": "oct2026_nyd/loso.json:weighted_mean_auc"
+      }
+    },
+    {
+      "metric": "Top 10% captures (share of delayed)",
+      "june2024": {
+        "value": {
+          "estimate": 0.16289592760180996,
+          "ci_low": 0.1493665577822901,
+          "ci_high": 0.17678198238543064,
+          "se": 0.006908280872672999,
+          "n_resamples": 1000
+        },
+        "source": "june2024/ranking.json:rows|1|captured_ci"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.15319148936170213,
+          "ci_low": 0.14285714285714285,
+          "ci_high": 0.16589861751152074,
+          "se": 0.006056319427049157,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/ranking.json:rows|1|captured_ci"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.15546218487394958,
+          "ci_low": 0.14508386948529414,
+          "ci_high": 0.16818181818181818,
+          "se": 0.006062238325906197,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/ranking.json:rows|1|captured_ci"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.37037037037037035,
+          "ci_low": 0.2222222222222222,
+          "ci_high": 0.5217391304347826,
+          "se": 0.0752615221366669,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/ranking.json:rows|1|captured_ci"
+      }
+    },
+    {
+      "metric": "Top 10% random expectation",
+      "june2024": {
+        "value": 0.10112359550561797,
+        "source": "june2024/ranking.json:rows|1|random_expected_share"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": 0.10112359550561797,
+        "source": "june2024_unified/ranking.json:rows|1|random_expected_share"
+      },
+      "oct2026": {
+        "value": 0.09919571045576407,
+        "source": "oct2026/ranking.json:rows|1|random_expected_share"
+      },
+      "oct2026_nyd": {
+        "value": 0.09876543209876543,
+        "source": "oct2026_nyd/ranking.json:rows|1|random_expected_share"
+      }
+    },
+    {
+      "metric": "Rule 'original date passed', test AUC",
+      "june2024": {
+        "value": {
+          "estimate": 0.8633986928104574,
+          "ci_low": 0.8242164379721956,
+          "ci_high": 0.8990332874499066,
+          "se": 0.019400671947377053,
+          "n_resamples": 1000
+        },
+        "source": "june2024/snapshot_check.json:rule_auc_test"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.9427993669773167,
+          "ci_low": 0.9190591684002275,
+          "ci_high": 0.963135386119257,
+          "se": 0.011275491513732064,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/snapshot_check.json:rule_auc_test"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.9437752878929349,
+          "ci_low": 0.9214486175645059,
+          "ci_high": 0.9638590361445784,
+          "se": 0.011009553202779491,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/snapshot_check.json:rule_auc_test"
+      },
+      "oct2026_nyd": {
+        "value": null,
+        "source": null
+      }
+    },
+    {
+      "metric": "Model minus rule, test AUC (paired)",
+      "june2024": {
+        "value": {
+          "estimate": 0.058002346237640334,
+          "ci_low": 0.03401140356661096,
+          "ci_high": 0.08316706813767302,
+          "se": 0.012446068619305988,
+          "n_resamples": 1000
+        },
+        "source": "june2024/snapshot_check.json:model_vs_rule_paired|model_minus_rule_auc_test"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.02808158959029361,
+          "ci_low": 0.008676340700644585,
+          "ci_high": 0.04990243256555997,
+          "se": 0.010668633819795032,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/snapshot_check.json:model_vs_rule_paired|model_minus_rule_auc_test"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.028400248988484367,
+          "ci_low": 0.010117464539007153,
+          "ci_high": 0.048564376158812365,
+          "se": 0.009603481552057131,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/snapshot_check.json:model_vs_rule_paired|model_minus_rule_auc_test"
+      },
+      "oct2026_nyd": {
+        "value": null,
+        "source": null
+      }
+    },
+    {
+      "metric": "Delay rate, original date passed",
+      "june2024": {
+        "value": 0.9261363636363636,
+        "source": "june2024/snapshot_check.json:groups|0|delay_rate"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": 0.9914772727272727,
+        "source": "june2024_unified/snapshot_check.json:groups|0|delay_rate"
+      },
+      "oct2026": {
+        "value": 0.9971590909090909,
+        "source": "oct2026/snapshot_check.json:groups|0|delay_rate"
+      },
+      "oct2026_nyd": {
+        "value": null,
+        "source": null
+      }
+    },
+    {
+      "metric": "Not-yet-due test projects",
+      "june2024": {
+        "value": 140,
+        "source": "june2024/elapsed_baseline.json:n_test"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": 142,
+        "source": "june2024_unified/elapsed_baseline.json:n_test"
+      },
+      "oct2026": {
+        "value": 159,
+        "source": "oct2026/elapsed_baseline.json:n_test"
+      },
+      "oct2026_nyd": {
+        "value": 162,
+        "source": "oct2026_nyd/elapsed_baseline.json:n_test"
+      }
+    },
+    {
+      "metric": "Not-yet-due test: model AUC",
+      "june2024": {
+        "value": {
+          "estimate": 0.8228744939271255,
+          "ci_low": 0.7396902878340931,
+          "ci_high": 0.8943792829849802,
+          "se": 0.040522813428376554,
+          "n_resamples": 1000
+        },
+        "source": "june2024/elapsed_baseline.json:results|model|auc"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.7840701497990501,
+          "ci_low": 0.6688903544372294,
+          "ci_high": 0.8878716356107661,
+          "se": 0.056318786416837144,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/elapsed_baseline.json:results|model|auc"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.8023880597014925,
+          "ci_low": 0.7090725000908068,
+          "ci_high": 0.8887562497032027,
+          "se": 0.04672584859359467,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/elapsed_baseline.json:results|model|auc"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.8310013717421125,
+          "ci_low": 0.7564912683823529,
+          "ci_high": 0.8992807223836887,
+          "se": 0.037457982921269645,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/elapsed_baseline.json:results|model|auc"
+      }
+    },
+    {
+      "metric": "Not-yet-due test: months-since-approval AUC",
+      "june2024": {
+        "value": {
+          "estimate": 0.6772941970310392,
+          "ci_low": 0.573714017210145,
+          "ci_high": 0.7748120659722222,
+          "se": 0.051698343816740516,
+          "n_resamples": 1000
+        },
+        "source": "june2024/elapsed_baseline.json:results|elapsed_months|auc"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.6320789185239314,
+          "ci_low": 0.5171731951871659,
+          "ci_high": 0.7356729778074218,
+          "se": 0.0562988931554122,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/elapsed_baseline.json:results|elapsed_months|auc"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.7247761194029851,
+          "ci_low": 0.5966365115776694,
+          "ci_high": 0.8325908917375151,
+          "se": 0.05999365362300814,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/elapsed_baseline.json:results|elapsed_months|auc"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.5943758573388203,
+          "ci_low": 0.48954269255050503,
+          "ci_high": 0.6948961953539419,
+          "se": 0.05116481478881699,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/elapsed_baseline.json:results|elapsed_months|auc"
+      }
+    },
+    {
+      "metric": "Not-yet-due test: elapsed-share AUC",
+      "june2024": {
+        "value": {
+          "estimate": 0.7984143049932525,
+          "ci_low": 0.6941322334854995,
+          "ci_high": 0.886442610898526,
+          "se": 0.04962306520045147,
+          "n_resamples": 1000
+        },
+        "source": "june2024/elapsed_baseline.json:results|elapsed_share|auc"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.7405918889294848,
+          "ci_low": 0.6223075453299599,
+          "ci_high": 0.8593948985042735,
+          "se": 0.06117047176144423,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/elapsed_baseline.json:results|elapsed_share|auc"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.8483582089552238,
+          "ci_low": 0.7603883156101383,
+          "ci_high": 0.9201268679559444,
+          "se": 0.04075620277700975,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/elapsed_baseline.json:results|elapsed_share|auc"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.8318244170096023,
+          "ci_low": 0.7317026386565908,
+          "ci_high": 0.917785310608065,
+          "se": 0.048085040540064954,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/elapsed_baseline.json:results|elapsed_share|auc"
+      }
+    },
+    {
+      "metric": "Not-yet-due test: model minus elapsed-share AUC (paired)",
+      "june2024": {
+        "value": {
+          "estimate": 0.02446018893387303,
+          "ci_low": -0.07670629117259563,
+          "ci_high": 0.13748993018259933,
+          "se": 0.05503061472002663,
+          "n_resamples": 1000
+        },
+        "source": "june2024/elapsed_baseline.json:results|elapsed_share|model_minus_baseline_auc"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.0434782608695653,
+          "ci_low": -0.09189382124335903,
+          "ci_high": 0.1822046359304591,
+          "se": 0.06881631951777901,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/elapsed_baseline.json:results|elapsed_share|model_minus_baseline_auc"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": -0.04597014925373133,
+          "ci_low": -0.13468395555830262,
+          "ci_high": 0.03644287186113925,
+          "se": 0.04417224236783926,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/elapsed_baseline.json:results|elapsed_share|model_minus_baseline_auc"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": -0.0008230452674897748,
+          "ci_low": -0.10521212216229782,
+          "ci_high": 0.10078016460283898,
+          "se": 0.054146973648352234,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/elapsed_baseline.json:results|elapsed_share|model_minus_baseline_auc"
+      }
+    },
+    {
+      "metric": "STATUS-AWARE test AUC (not sanction-time)",
+      "june2024": {
+        "value": {
+          "estimate": 0.9188872130048601,
+          "ci_low": 0.8849042965247126,
+          "ci_high": 0.9481989233621795,
+          "se": 0.01603209842776401,
+          "n_resamples": 1000
+        },
+        "source": "june2024/status_aware.json:test_uncalibrated|auc"
+      },
+      "june2024:nyd": {
+        "value": null,
+        "source": null
+      },
+      "june2024_unified": {
+        "value": {
+          "estimate": 0.9676455072973449,
+          "ci_low": 0.9508688110824267,
+          "ci_high": 0.9814719529656767,
+          "se": 0.007813975720240613,
+          "n_resamples": 1000
+        },
+        "source": "june2024_unified/status_aware.json:test_uncalibrated|auc"
+      },
+      "oct2026": {
+        "value": {
+          "estimate": 0.9678182384064737,
+          "ci_low": 0.9505658160194448,
+          "ci_high": 0.9824036993581101,
+          "se": 0.008103662496475171,
+          "n_resamples": 1000
+        },
+        "source": "oct2026/status_aware.json:test_uncalibrated|auc"
+      },
+      "oct2026_nyd": {
+        "value": {
+          "estimate": 0.8362139917695472,
+          "ci_low": 0.7653925307150952,
+          "ci_high": 0.9003743744135128,
+          "se": 0.035847581979439005,
+          "n_resamples": 1000
+        },
+        "source": "oct2026_nyd/status_aware.json:test_uncalibrated|auc"
+      }
+    }
+  ],
+  "june2024_label_diagnostic": {
+    "report_month": "2024-06",
+    "n_due": 1056,
+    "n_due_labelled_not_delayed": 78,
+    "of_which_anticipated_before_report_month": 69,
+    "of_which_anticipated_equals_report_month": 9,
+    "serials_due_labelled_not_delayed": [
+      7,
+      8,
+      14,
+      28,
+      37,
+      185,
+      193,
+      206,
+      213,
+      221,
+      277,
+      284,
+      297,
+      298,
+      299,
+      300,
+      320,
+      364,
+      388,
+      412,
+      413,
+      537,
+      543,
+      544,
+      545,
+      623,
+      661,
+      731,
+      805,
+      814,
+      845,
+      852,
+      856,
+      919,
+      927,
+      941,
+      943,
+      944,
+      964,
+      986,
+      987,
+      997,
+      1001,
+      1003,
+      1012,
+      1021,
+      1028,
+      1038,
+      1073,
+      1090,
+      1091,
+      1173,
+      1212,
+      1249,
+      1305,
+      1321,
+      1328,
+      1354,
+      1355,
+      1357,
+      1401,
+      1429,
+      1468,
+      1520,
+      1535,
+      1556,
+      1693,
+      1724,
+      1729,
+      1734,
+      1735,
+      1736,
+      1738,
+      1739,
+      1740,
+      1746,
+      1777,
+      1807
+    ],
+    "note": "Read from Data/mospi/mospi_projects_june2024.csv with the June 2024 target. These projects were still ongoing after their original completion month but have anticipated == original, so the June label is 0. Under the October 2026 rule (overrun measured to max(expected, report month)) those with an anticipated month before the report month would be 1. June results are unchanged."
+  },
+  "cross_edition_linkage": {
+    "n_june": 1810,
+    "n_oct": 1862,
+    "oct_codes_matching_june_ids": 0,
+    "oct_legacy_codes_printed": 0,
+    "june_uniquely_named": 1774,
+    "oct_uniquely_named": 1862,
+    "exact_name_matches": 117,
+    "name_matches_same_original_cost": 61,
+    "name_matches_same_original_completion": 87,
+    "name_matches_same_approval_month": 87,
+    "name_matches_same_cost_completion_and_approval": 36,
+    "note": "Project codes changed with the move to the PAIMANA portal (no October 2026 code equals a June 2024 code and no legacy code is printed). Exact names link only a small share of projects, and many linked pairs disagree on original cost or dates, so no project-level follow-up is made."
+  },
+  "notes": [
+    "June 2024: target = anticipated - original completion (results/mospi).",
+    "October 2026: target = max(expected, 2026-10) - original completion, expected = revised if printed else original (results/mospi/oct2026).",
+    "June 2024, October 2026 label rule: target = max(anticipated, 2024-06) - original completion (sensitivity analysis, results/mospi/june2024_unified_label; the June 2024 results are unchanged).",
+    "Not-yet-due test rows: the not-yet-due projects of each study's test split, scored by its model and by calendar-only elapsed-time baselines (elapsed_baseline.json).",
+    "'Not yet due' = original completion after the report month. For June 2024 only the 5x3 CV inside that group exists (snapshot_check.json); for October 2026 the whole pipeline was run on that group (results/mospi/oct2026_not_yet_due).",
+    "Both reports list ongoing projects only; labels are status at the report date, not final outcomes. Risks are model-estimated."
+  ]
+}

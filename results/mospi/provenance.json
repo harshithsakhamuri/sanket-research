@@ -1,0 +1,15 @@
+{
+  "file": "Data/mospi/Flashreport_June_2024.pdf",
+  "sha256": "2bb092008410082f9e77dcbb6dae1e7a18ed1a4b91a454c9c43ef2e5c735047f",
+  "size_bytes": 4408798,
+  "pdf_pages": 309,
+  "source_url": "https://mospi.gov.in/sites/default/files/publication_reports/Flashreport_June_2024.pdf",
+  "title": "MoSPI Flash Report, June 2024: Central Sector Infrastructure Projects Rs.150 crore & above",
+  "recorded_at": "2026-12-02T05:14:36+00:00",
+  "tables_used": {
+    "table1": "PDF pages 3-4",
+    "table2": "PDF pages 5-6",
+    "table6": "PDF pages 14-34 (printed 12-32), codes only",
+    "table7": "PDF pages 35-304 (printed 33-302)"
+  }
+}

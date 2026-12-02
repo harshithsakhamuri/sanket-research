@@ -1,0 +1,8 @@
+rank,feature,label,mean_abs_shap,spearman_value_vs_shap
+1,approval_year,Approval year,1.6448404871213247,-1.0
+2,planned_duration_months,Planned duration (months),1.6029325055391457,-1.0
+3,state,State,0.6377058644203742,
+4,agency,Implementing agency,0.44039665491589736,
+5,sector,Sector,0.3440736224289413,
+6,log_original_cost,log original cost,0.12847079065981645,1.0
+7,is_north_east,North-East region,0.09275803322928275,1.0

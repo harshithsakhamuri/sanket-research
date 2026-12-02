@@ -1,0 +1,116 @@
+{
+  "model": "xgb",
+  "explainer": "tree",
+  "scale": "log-odds margin of the base model inside the calibrated wrapper (calibration is monotone in the margin)",
+  "n_test": 356,
+  "importance": [
+    {
+      "rank": 1,
+      "feature": "approval_year",
+      "label": "Approval year",
+      "mean_abs_shap": 2.476733446121216,
+      "spearman_value_vs_shap": -0.9738382600501767
+    },
+    {
+      "rank": 2,
+      "feature": "planned_duration_months",
+      "label": "Planned duration (months)",
+      "mean_abs_shap": 1.7581428289413452,
+      "spearman_value_vs_shap": -0.9256797839208386
+    },
+    {
+      "rank": 3,
+      "feature": "state",
+      "label": "State",
+      "mean_abs_shap": 0.41320645809173584
+    },
+    {
+      "rank": 4,
+      "feature": "log_original_cost",
+      "label": "log original cost",
+      "mean_abs_shap": 0.3220423460006714,
+      "spearman_value_vs_shap": 0.6268016479847336
+    },
+    {
+      "rank": 5,
+      "feature": "agency",
+      "label": "Implementing agency",
+      "mean_abs_shap": 0.19153545796871185
+    },
+    {
+      "rank": 6,
+      "feature": "sector",
+      "label": "Sector (ministry)",
+      "mean_abs_shap": 0.1648734211921692
+    },
+    {
+      "rank": 7,
+      "feature": "is_north_east",
+      "label": "North-East region",
+      "mean_abs_shap": 0.01719268038868904,
+      "spearman_value_vs_shap": 0.6213595245779109
+    }
+  ],
+  "top_one_hot_columns": [
+    {
+      "column": "num__approval_year",
+      "mean_abs_shap": 2.476733684539795
+    },
+    {
+      "column": "num__planned_duration_months",
+      "mean_abs_shap": 1.758143424987793
+    },
+    {
+      "column": "num__log_original_cost",
+      "mean_abs_shap": 0.3220422863960266
+    },
+    {
+      "column": "cat__agency_IOCL",
+      "mean_abs_shap": 0.15322421491146088
+    },
+    {
+      "column": "cat__sector_RAILWAYS",
+      "mean_abs_shap": 0.12008263915777206
+    },
+    {
+      "column": "cat__state_ANDHRA PRADESH",
+      "mean_abs_shap": 0.11604052037000656
+    },
+    {
+      "column": "cat__state_UTTAR PRADESH",
+      "mean_abs_shap": 0.11307749897241592
+    },
+    {
+      "column": "cat__state_JHARKHAND",
+      "mean_abs_shap": 0.1008891612291336
+    },
+    {
+      "column": "cat__state_MAHARASHTRA",
+      "mean_abs_shap": 0.08072667568922043
+    },
+    {
+      "column": "cat__agency_NHAI",
+      "mean_abs_shap": 0.06582721322774887
+    },
+    {
+      "column": "cat__state_KARNATAKA",
+      "mean_abs_shap": 0.05861251428723335
+    },
+    {
+      "column": "cat__state_HIMACHAL PRADESH",
+      "mean_abs_shap": 0.052365854382514954
+    },
+    {
+      "column": "cat__sector_COAL",
+      "mean_abs_shap": 0.04948083311319351
+    },
+    {
+      "column": "cat__state_BIHAR",
+      "mean_abs_shap": 0.041876420378685
+    },
+    {
+      "column": "cat__state_CHHATTISGARH",
+      "mean_abs_shap": 0.04109654948115349
+    }
+  ]
+}

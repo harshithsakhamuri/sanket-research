@@ -1,0 +1,183 @@
+{
+  "model": "xgb",
+  "rule": "sectors with >= 30 projects and >= 5 of each class; train on all other sectors (uncalibrated pipeline), score the held-out sector",
+  "n_sectors_evaluated": 10,
+  "sectors_excluded": [
+    "Aviation & Aviation Infrastructure",
+    "Construction",
+    "Energy Storage",
+    "Logistics Infrastructure",
+    "Metals & Mining",
+    "Real Estate",
+    "Shipping",
+    "Steel",
+    "Tourism; Hospitality & Wellness",
+    "Waste & Water",
+    "Water Resources"
+  ],
+  "weighted_mean_auc": 0.9468384804436701,
+  "min_auc": 0.8011204481792715,
+  "max_auc": 1.0,
+  "per_sector": [
+    {
+      "sector": "Roads & Highways",
+      "n": 972,
+      "delay_rate": 0.7191358024691358,
+      "auc": 0.9478113684122269,
+      "auc_ci_low": 0.9347754444993823,
+      "auc_ci_high": 0.9603072051179989,
+      "brier": 0.08348254859447479,
+      "auc_ci": {
+        "estimate": 0.9478113684122269,
+        "ci_low": 0.9347754444993823,
+        "ci_high": 0.9603072051179989,
+        "se": 0.006501069991560328,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Railways",
+      "n": 290,
+      "delay_rate": 0.6068965517241379,
+      "auc": 0.9232456140350878,
+      "auc_ci_low": 0.8921328706783067,
+      "auc_ci_high": 0.9525989311759449,
+      "brier": 0.11060205847024918,
+      "auc_ci": {
+        "estimate": 0.9232456140350878,
+        "ci_low": 0.8921328706783067,
+        "ci_high": 0.9525989311759449,
+        "se": 0.015472094438509373,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Coal",
+      "n": 115,
+      "delay_rate": 0.33043478260869563,
+      "auc": 0.9979494190020506,
+      "auc_ci_low": 0.9923175416133163,
+      "auc_ci_high": 1.0,
+      "brier": 0.03415052965283394,
+      "auc_ci": {
+        "estimate": 0.9979494190020506,
+        "ci_low": 0.9923175416133163,
+        "ci_high": 1.0,
+        "se": 0.0023423839631830884,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Oil & Gas",
+      "n": 104,
+      "delay_rate": 0.49038461538461536,
+      "auc": 0.9615242323344432,
+      "auc_ci_low": 0.9230525278293136,
+      "auc_ci_high": 0.9889189500843218,
+      "brier": 0.09177616238594055,
+      "auc_ci": {
+        "estimate": 0.9615242323344432,
+        "ci_low": 0.9230525278293136,
+        "ci_high": 0.9889189500843218,
+        "se": 0.017372572526831408,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Transmission & Distribution",
+      "n": 74,
+      "delay_rate": 0.5135135135135135,
+      "auc": 0.9758771929824561,
+      "auc_ci_low": 0.9452267248797493,
+      "auc_ci_high": 0.9956195175438597,
+      "brier": 0.06687353551387787,
+      "auc_ci": {
+        "estimate": 0.9758771929824561,
+        "ci_low": 0.9452267248797493,
+        "ci_high": 0.9956195175438597,
+        "se": 0.013273747732739854,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Electricity Generation",
+      "n": 38,
+      "delay_rate": 0.5526315789473685,
+      "auc": 0.8011204481792715,
+      "auc_ci_low": 0.6357913165266107,
+      "auc_ci_high": 0.934698410737813,
+      "brier": 0.1853090077638626,
+      "auc_ci": {
+        "estimate": 0.8011204481792715,
+        "ci_low": 0.6357913165266107,
+        "ci_high": 0.934698410737813,
+        "se": 0.07759637095251613,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Education",
+      "n": 33,
+      "delay_rate": 0.6363636363636364,
+      "auc": 0.9642857142857142,
+      "auc_ci_low": 0.8962638888888889,
+      "auc_ci_high": 1.0,
+      "brier": 0.09467258304357529,
+      "auc_ci": {
+        "estimate": 0.9642857142857142,
+        "ci_low": 0.8962638888888889,
+        "ci_high": 1.0,
+        "se": 0.028719236903495017,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Healthcare",
+      "n": 31,
+      "delay_rate": 0.6451612903225806,
+      "auc": 0.9409090909090909,
+      "auc_ci_low": 0.8150603991596639,
+      "auc_ci_high": 1.0,
+      "brier": 0.11102502793073654,
+      "auc_ci": {
+        "estimate": 0.9409090909090909,
+        "ci_low": 0.8150603991596639,
+        "ci_high": 1.0,
+        "se": 0.05277505323010907,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Telecommunication",
+      "n": 31,
+      "delay_rate": 0.41935483870967744,
+      "auc": 1.0,
+      "auc_ci_low": 1.0,
+      "auc_ci_high": 1.0,
+      "brier": 0.014779139310121536,
+      "auc_ci": {
+        "estimate": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "se": 1.3142909079658601e-17,
+        "n_resamples": 1000
+      }
+    },
+    {
+      "sector": "Urban Public Transport",
+      "n": 31,
+      "delay_rate": 0.5161290322580645,
+      "auc": 0.9416666666666667,
+      "auc_ci_low": 0.8457345085470087,
+      "auc_ci_high": 1.0,
+      "brier": 0.10016053169965744,
+      "auc_ci": {
+        "estimate": 0.9416666666666667,
+        "ci_low": 0.8457345085470087,
+        "ci_high": 1.0,
+        "se": 0.042110307171145396,
+        "n_resamples": 1000
+      }
+    }
+  ]
+}

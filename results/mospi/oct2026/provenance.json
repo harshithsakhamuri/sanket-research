@@ -1,0 +1,16 @@
+{
+  "file": "Data/mospi/FlashReport_October_2026.pdf",
+  "sha256": "a20c782bb504f403028f5443d949cee041a066e61f9222d98659eeca55ddef3c",
+  "size_bytes": 6528182,
+  "pdf_pages": 158,
+  "source": "PAIMANA portal (https://paimana-proj.mospi.gov.in), Flash Report October 2026 (492nd), as supplied by the user",
+  "title": "PAIMANA Flash Report, October 2026: Central Sector Infrastructure Projects Rs.150 crore & above",
+  "report_month": "2026-10",
+  "recorded_at": "2026-12-02T05:18:08+00:00",
+  "tables_used": {
+    "table1": "PDF pages 24-25",
+    "table2": "PDF pages 27-35",
+    "table5": "PDF pages 43-54 (North-East)",
+    "table6": "PDF pages 56-157 (all ongoing)"
+  }
+}

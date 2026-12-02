@@ -1,0 +1,26 @@
+services:
+  backend:
+    build: .
+    env_file:
+      - path: backend/.env
+        required: false
+    environment:
+      DATABASE_URL: sqlite:////data/bhoomiguard.db
+      MODELS_DIR: /data/models_store
+      CORS_ORIGINS: http://localhost:5173,http://localhost:8080
+    volumes:
+      - bhoomiguard-data:/data
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  bhoomiguard-data:

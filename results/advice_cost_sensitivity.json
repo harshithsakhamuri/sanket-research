@@ -1,0 +1,566 @@
+{
+  "uniform": {
+    "validity": 1.0,
+    "median_effort": 0.7842759758756852,
+    "feature_usage": {
+      "acquired_land_parcels": 0.9276923076923077,
+      "compensation_pending": 0.27615384615384614,
+      "legal_cases": 0.12076923076923077,
+      "documents_pending": 0.0,
+      "objections_count": 0.026923076923076925,
+      "survey_completed_percent": 0.07461538461538461,
+      "approval_pending_days": 0.16615384615384615
+    }
+  },
+  "schemes": {
+    "parcels_x5": {
+      "weights": {
+        "acquired_land_parcels": 5.0
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.32170512820512825,
+      "share_identical_action_set": 0.1723076923076923,
+      "median_effort_uniform_units": 1.5796043455199107,
+      "feature_usage": {
+        "acquired_land_parcels": 0.21923076923076923,
+        "compensation_pending": 0.7776923076923077,
+        "legal_cases": 0.12076923076923077,
+        "documents_pending": 0.007692307692307693,
+        "objections_count": 0.2823076923076923,
+        "survey_completed_percent": 0.13615384615384615,
+        "approval_pending_days": 0.4076923076923077
+      }
+    },
+    "legal_x3_objections_x2": {
+      "weights": {
+        "legal_cases": 3.0,
+        "objections_count": 2.0
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.9201794871794872,
+      "share_identical_action_set": 0.8715384615384615,
+      "median_effort_uniform_units": 0.7842759758756852,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9246153846153846,
+        "compensation_pending": 0.33692307692307694,
+        "legal_cases": 0.005384615384615384,
+        "documents_pending": 0.0015384615384615385,
+        "objections_count": 0.003076923076923077,
+        "survey_completed_percent": 0.07153846153846154,
+        "approval_pending_days": 0.1753846153846154
+      }
+    },
+    "admin_half": {
+      "weights": {
+        "documents_pending": 0.5,
+        "approval_pending_days": 0.5
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8638846153846154,
+      "share_identical_action_set": 0.7707692307692308,
+      "median_effort_uniform_units": 0.8190578158458245,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9107692307692308,
+        "compensation_pending": 0.20307692307692307,
+        "legal_cases": 0.09923076923076923,
+        "documents_pending": 0.003076923076923077,
+        "objections_count": 0.025384615384615384,
+        "survey_completed_percent": 0.04692307692307692,
+        "approval_pending_days": 0.3707692307692308
+      }
+    }
+  },
+  "random_weights_summary": {
+    "n_draws": 20,
+    "weight_range": [
+      0.5,
+      2.0
+    ],
+    "mean_jaccard_mean": 0.8445904761904762,
+    "mean_jaccard_min": 0.6810384615384615,
+    "share_identical_mean": 0.752,
+    "validity_mean": 1.0
+  },
+  "random_draws": {
+    "random_00": {
+      "weights": {
+        "acquired_land_parcels": 1.462,
+        "compensation_pending": 0.9188,
+        "legal_cases": 1.644,
+        "documents_pending": 1.3147,
+        "objections_count": 0.5697,
+        "survey_completed_percent": 1.9335,
+        "approval_pending_days": 1.4362
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.7924102564102565,
+      "share_identical_action_set": 0.6807692307692308,
+      "median_effort_uniform_units": 0.8721823861069093,
+      "feature_usage": {
+        "acquired_land_parcels": 0.8469230769230769,
+        "compensation_pending": 0.43615384615384617,
+        "legal_cases": 0.04384615384615385,
+        "documents_pending": 0.0007692307692307692,
+        "objections_count": 0.14076923076923076,
+        "survey_completed_percent": 0.02846153846153846,
+        "approval_pending_days": 0.12846153846153846
+      }
+    },
+    "random_01": {
+      "weights": {
+        "acquired_land_parcels": 1.4867,
+        "compensation_pending": 0.5972,
+        "legal_cases": 0.9335,
+        "documents_pending": 0.836,
+        "objections_count": 1.8069,
+        "survey_completed_percent": 1.2207,
+        "approval_pending_days": 1.5643
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.6810384615384615,
+      "share_identical_action_set": 0.5446153846153846,
+      "median_effort_uniform_units": 0.9737048896921596,
+      "feature_usage": {
+        "acquired_land_parcels": 0.7446153846153846,
+        "compensation_pending": 0.6392307692307693,
+        "legal_cases": 0.06230769230769231,
+        "documents_pending": 0.003076923076923077,
+        "objections_count": 0.008461538461538461,
+        "survey_completed_percent": 0.04692307692307692,
+        "approval_pending_days": 0.08
+      }
+    },
+    "random_02": {
+      "weights": {
+        "acquired_land_parcels": 0.9246,
+        "compensation_pending": 0.6851,
+        "legal_cases": 1.0786,
+        "documents_pending": 0.5463,
+        "objections_count": 1.5749,
+        "survey_completed_percent": 1.2002,
+        "approval_pending_days": 1.4302
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8551282051282052,
+      "share_identical_action_set": 0.77,
+      "median_effort_uniform_units": 0.8008565310492506,
+      "feature_usage": {
+        "acquired_land_parcels": 0.8976923076923077,
+        "compensation_pending": 0.42923076923076925,
+        "legal_cases": 0.052307692307692305,
+        "documents_pending": 0.006153846153846154,
+        "objections_count": 0.006153846153846154,
+        "survey_completed_percent": 0.045384615384615384,
+        "approval_pending_days": 0.08461538461538462
+      }
+    },
+    "random_03": {
+      "weights": {
+        "acquired_land_parcels": 0.8174,
+        "compensation_pending": 1.9204,
+        "legal_cases": 1.7246,
+        "documents_pending": 1.471,
+        "objections_count": 0.6549,
+        "survey_completed_percent": 0.9549,
+        "approval_pending_days": 0.5313
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.7899358974358975,
+      "share_identical_action_set": 0.6661538461538462,
+      "median_effort_uniform_units": 0.8533094121959217,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9392307692307692,
+        "compensation_pending": 0.06615384615384616,
+        "legal_cases": 0.09769230769230769,
+        "documents_pending": 0.0007692307692307692,
+        "objections_count": 0.09923076923076923,
+        "survey_completed_percent": 0.07307692307692308,
+        "approval_pending_days": 0.3569230769230769
+      }
+    },
+    "random_04": {
+      "weights": {
+        "acquired_land_parcels": 0.6192,
+        "compensation_pending": 1.2889,
+        "legal_cases": 1.404,
+        "documents_pending": 1.9119,
+        "objections_count": 0.7855,
+        "survey_completed_percent": 0.8356,
+        "approval_pending_days": 0.9587
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8806538461538461,
+      "share_identical_action_set": 0.8046153846153846,
+      "median_effort_uniform_units": 0.7932047227078954,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9607692307692308,
+        "compensation_pending": 0.16615384615384615,
+        "legal_cases": 0.1,
+        "documents_pending": 0.0,
+        "objections_count": 0.05153846153846154,
+        "survey_completed_percent": 0.11307692307692307,
+        "approval_pending_days": 0.18307692307692308
+      }
+    },
+    "random_05": {
+      "weights": {
+        "acquired_land_parcels": 0.6502,
+        "compensation_pending": 0.5987,
+        "legal_cases": 0.9669,
+        "documents_pending": 0.6848,
+        "objections_count": 1.2654,
+        "survey_completed_percent": 0.9166,
+        "approval_pending_days": 1.586
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8717051282051282,
+      "share_identical_action_set": 0.7930769230769231,
+      "median_effort_uniform_units": 0.8008565310492506,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9223076923076923,
+        "compensation_pending": 0.37538461538461537,
+        "legal_cases": 0.05384615384615385,
+        "documents_pending": 0.0038461538461538464,
+        "objections_count": 0.006153846153846154,
+        "survey_completed_percent": 0.06538461538461539,
+        "approval_pending_days": 0.05
+      }
+    },
+    "random_06": {
+      "weights": {
+        "acquired_land_parcels": 1.32,
+        "compensation_pending": 0.771,
+        "legal_cases": 1.585,
+        "documents_pending": 1.5258,
+        "objections_count": 0.8556,
+        "survey_completed_percent": 0.7457,
+        "approval_pending_days": 1.2879
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.7939358974358973,
+      "share_identical_action_set": 0.6892307692307692,
+      "median_effort_uniform_units": 0.8486238532110092,
+      "feature_usage": {
+        "acquired_land_parcels": 0.84,
+        "compensation_pending": 0.47,
+        "legal_cases": 0.026923076923076925,
+        "documents_pending": 0.0,
+        "objections_count": 0.046153846153846156,
+        "survey_completed_percent": 0.10538461538461538,
+        "approval_pending_days": 0.10538461538461538
+      }
+    },
+    "random_07": {
+      "weights": {
+        "acquired_land_parcels": 0.6069,
+        "compensation_pending": 0.6597,
+        "legal_cases": 0.5051,
+        "documents_pending": 1.4885,
+        "objections_count": 1.2568,
+        "survey_completed_percent": 1.329,
+        "approval_pending_days": 1.4758
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8946025641025639,
+      "share_identical_action_set": 0.8192307692307692,
+      "median_effort_uniform_units": 0.8074898415693651,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9407692307692308,
+        "compensation_pending": 0.2969230769230769,
+        "legal_cases": 0.17846153846153845,
+        "documents_pending": 0.0,
+        "objections_count": 0.008461538461538461,
+        "survey_completed_percent": 0.03769230769230769,
+        "approval_pending_days": 0.06538461538461539
+      }
+    },
+    "random_08": {
+      "weights": {
+        "acquired_land_parcels": 0.9446,
+        "compensation_pending": 1.1,
+        "legal_cases": 0.6069,
+        "documents_pending": 0.586,
+        "objections_count": 1.263,
+        "survey_completed_percent": 0.9607,
+        "approval_pending_days": 1.0947
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.9170769230769229,
+      "share_identical_action_set": 0.8584615384615385,
+      "median_effort_uniform_units": 0.8074898415693651,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9361538461538461,
+        "compensation_pending": 0.21384615384615385,
+        "legal_cases": 0.21846153846153846,
+        "documents_pending": 0.005384615384615384,
+        "objections_count": 0.02,
+        "survey_completed_percent": 0.08692307692307692,
+        "approval_pending_days": 0.14153846153846153
+      }
+    },
+    "random_09": {
+      "weights": {
+        "acquired_land_parcels": 1.4439,
+        "compensation_pending": 1.2053,
+        "legal_cases": 1.0771,
+        "documents_pending": 1.0855,
+        "objections_count": 0.762,
+        "survey_completed_percent": 0.5218,
+        "approval_pending_days": 0.916
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8141923076923078,
+      "share_identical_action_set": 0.7007692307692308,
+      "median_effort_uniform_units": 0.8726106516315346,
+      "feature_usage": {
+        "acquired_land_parcels": 0.8676923076923077,
+        "compensation_pending": 0.2246153846153846,
+        "legal_cases": 0.1276923076923077,
+        "documents_pending": 0.0007692307692307692,
+        "objections_count": 0.08384615384615385,
+        "survey_completed_percent": 0.2353846153846154,
+        "approval_pending_days": 0.22230769230769232
+      }
+    },
+    "random_10": {
+      "weights": {
+        "acquired_land_parcels": 0.6732,
+        "compensation_pending": 0.8809,
+        "legal_cases": 1.6322,
+        "documents_pending": 0.6915,
+        "objections_count": 0.5421,
+        "survey_completed_percent": 0.7386,
+        "approval_pending_days": 0.7512
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8928333333333334,
+      "share_identical_action_set": 0.823076923076923,
+      "median_effort_uniform_units": 0.7882796691747048,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9423076923076923,
+        "compensation_pending": 0.24461538461538462,
+        "legal_cases": 0.036153846153846154,
+        "documents_pending": 0.002307692307692308,
+        "objections_count": 0.06846153846153846,
+        "survey_completed_percent": 0.08461538461538462,
+        "approval_pending_days": 0.19153846153846155
+      }
+    },
+    "random_11": {
+      "weights": {
+        "acquired_land_parcels": 1.2517,
+        "compensation_pending": 1.0823,
+        "legal_cases": 1.4823,
+        "documents_pending": 1.2558,
+        "objections_count": 0.8783,
+        "survey_completed_percent": 1.5455,
+        "approval_pending_days": 0.6302
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8337564102564103,
+      "share_identical_action_set": 0.7269230769230769,
+      "median_effort_uniform_units": 0.846395431834404,
+      "feature_usage": {
+        "acquired_land_parcels": 0.8923076923076924,
+        "compensation_pending": 0.26153846153846155,
+        "legal_cases": 0.06307692307692307,
+        "documents_pending": 0.0,
+        "objections_count": 0.05692307692307692,
+        "survey_completed_percent": 0.026153846153846153,
+        "approval_pending_days": 0.3576923076923077
+      }
+    },
+    "random_12": {
+      "weights": {
+        "acquired_land_parcels": 0.516,
+        "compensation_pending": 0.5665,
+        "legal_cases": 1.361,
+        "documents_pending": 0.9485,
+        "objections_count": 0.6253,
+        "survey_completed_percent": 1.0014,
+        "approval_pending_days": 0.6175
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8972948717948717,
+      "share_identical_action_set": 0.8376923076923077,
+      "median_effort_uniform_units": 0.7857749052118735,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9361538461538461,
+        "compensation_pending": 0.33153846153846156,
+        "legal_cases": 0.012307692307692308,
+        "documents_pending": 0.0,
+        "objections_count": 0.023076923076923078,
+        "survey_completed_percent": 0.03076923076923077,
+        "approval_pending_days": 0.1753846153846154
+      }
+    },
+    "random_13": {
+      "weights": {
+        "acquired_land_parcels": 1.3128,
+        "compensation_pending": 0.9281,
+        "legal_cases": 0.8479,
+        "documents_pending": 0.7594,
+        "objections_count": 1.1979,
+        "survey_completed_percent": 0.8257,
+        "approval_pending_days": 0.5646
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8129102564102564,
+      "share_identical_action_set": 0.6961538461538461,
+      "median_effort_uniform_units": 0.8842969307637402,
+      "feature_usage": {
+        "acquired_land_parcels": 0.8576923076923076,
+        "compensation_pending": 0.2976923076923077,
+        "legal_cases": 0.12384615384615384,
+        "documents_pending": 0.0007692307692307692,
+        "objections_count": 0.016923076923076923,
+        "survey_completed_percent": 0.07230769230769231,
+        "approval_pending_days": 0.3576923076923077
+      }
+    },
+    "random_14": {
+      "weights": {
+        "acquired_land_parcels": 0.5889,
+        "compensation_pending": 1.8971,
+        "legal_cases": 1.7619,
+        "documents_pending": 1.319,
+        "objections_count": 0.7228,
+        "survey_completed_percent": 1.9163,
+        "approval_pending_days": 1.4717
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8486794871794872,
+      "share_identical_action_set": 0.7553846153846154,
+      "median_effort_uniform_units": 0.8008565310492506,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9692307692307692,
+        "compensation_pending": 0.13384615384615384,
+        "legal_cases": 0.12461538461538461,
+        "documents_pending": 0.003076923076923077,
+        "objections_count": 0.10692307692307693,
+        "survey_completed_percent": 0.04923076923076923,
+        "approval_pending_days": 0.17076923076923076
+      }
+    },
+    "random_15": {
+      "weights": {
+        "acquired_land_parcels": 1.3508,
+        "compensation_pending": 0.9322,
+        "legal_cases": 0.7292,
+        "documents_pending": 0.5715,
+        "objections_count": 1.7474,
+        "survey_completed_percent": 0.9405,
+        "approval_pending_days": 0.6619
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8248717948717949,
+      "share_identical_action_set": 0.7138461538461538,
+      "median_effort_uniform_units": 0.880085653104925,
+      "feature_usage": {
+        "acquired_land_parcels": 0.8661538461538462,
+        "compensation_pending": 0.3123076923076923,
+        "legal_cases": 0.16076923076923078,
+        "documents_pending": 0.0038461538461538464,
+        "objections_count": 0.004615384615384616,
+        "survey_completed_percent": 0.06,
+        "approval_pending_days": 0.3153846153846154
+      }
+    },
+    "random_16": {
+      "weights": {
+        "acquired_land_parcels": 0.7641,
+        "compensation_pending": 1.1161,
+        "legal_cases": 0.6388,
+        "documents_pending": 1.6395,
+        "objections_count": 1.431,
+        "survey_completed_percent": 1.3556,
+        "approval_pending_days": 0.9102
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8924102564102565,
+      "share_identical_action_set": 0.8207692307692308,
+      "median_effort_uniform_units": 0.8063111291162681,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9492307692307692,
+        "compensation_pending": 0.1946153846153846,
+        "legal_cases": 0.20615384615384616,
+        "documents_pending": 0.0,
+        "objections_count": 0.016153846153846154,
+        "survey_completed_percent": 0.04,
+        "approval_pending_days": 0.18615384615384614
+      }
+    },
+    "random_17": {
+      "weights": {
+        "acquired_land_parcels": 1.193,
+        "compensation_pending": 1.1237,
+        "legal_cases": 1.2309,
+        "documents_pending": 0.5621,
+        "objections_count": 0.8898,
+        "survey_completed_percent": 0.5297,
+        "approval_pending_days": 0.9917
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8766684981684982,
+      "share_identical_action_set": 0.796923076923077,
+      "median_effort_uniform_units": 0.8084524567393944,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9053846153846153,
+        "compensation_pending": 0.22692307692307692,
+        "legal_cases": 0.09923076923076923,
+        "documents_pending": 0.007692307692307693,
+        "objections_count": 0.04461538461538461,
+        "survey_completed_percent": 0.21461538461538462,
+        "approval_pending_days": 0.17923076923076922
+      }
+    },
+    "random_18": {
+      "weights": {
+        "acquired_land_parcels": 0.7899,
+        "compensation_pending": 0.6109,
+        "legal_cases": 0.5771,
+        "documents_pending": 1.1292,
+        "objections_count": 0.6334,
+        "survey_completed_percent": 1.8028,
+        "approval_pending_days": 1.1189
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8777564102564104,
+      "share_identical_action_set": 0.8015384615384615,
+      "median_effort_uniform_units": 0.8029978586723769,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9023076923076923,
+        "compensation_pending": 0.38,
+        "legal_cases": 0.13923076923076924,
+        "documents_pending": 0.0,
+        "objections_count": 0.036923076923076927,
+        "survey_completed_percent": 0.016153846153846154,
+        "approval_pending_days": 0.10692307692307693
+      }
+    },
+    "random_19": {
+      "weights": {
+        "acquired_land_parcels": 0.8087,
+        "compensation_pending": 1.1343,
+        "legal_cases": 0.5161,
+        "documents_pending": 1.8883,
+        "objections_count": 0.9758,
+        "survey_completed_percent": 1.4799,
+        "approval_pending_days": 0.5608
+      },
+      "validity": 1.0,
+      "mean_jaccard_vs_uniform": 0.8439487179487178,
+      "share_identical_action_set": 0.7407692307692307,
+      "median_effort_uniform_units": 0.8540328336902213,
+      "feature_usage": {
+        "acquired_land_parcels": 0.9338461538461539,
+        "compensation_pending": 0.15,
+        "legal_cases": 0.22153846153846155,
+        "documents_pending": 0.0,
+        "objections_count": 0.02846153846153846,
+        "survey_completed_percent": 0.024615384615384615,
+        "approval_pending_days": 0.29384615384615387
+      }
+    }
+  }
+}

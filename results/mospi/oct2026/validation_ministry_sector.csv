@@ -1,0 +1,31 @@
+page,projects,sector,original_cost,revised_cost,cumulative_expenditure,ministry,n,oc,rc,ex,n_diff,n_match,oc_diff,oc_match,rc_diff,rc_match,ex_diff,ex_match
+24,1,Logistics Infrastructure,763.0,763.0,430.0,Department for Promotion of Industry & Internal Trade,1,763.0,763.0,430.0,0,True,0.0,True,0.0,True,0.0,True
+24,11,Real Estate,20480.02,20480.02,3069.62,Department for Promotion of Industry & Internal Trade,11,20480.02,20480.02,3069.62,0,True,0.0,True,0.0,True,0.0,True
+24,32,Education,15765.74,15658.54,8170.99,Department of Higher Education,32,15765.74,15658.54,8170.99,0,True,0.0,True,0.0,True,0.0,True
+24,1,Education,906.47,611.74,674.72,Department of Sports,1,906.47,611.74,674.72,0,True,0.0,True,0.0,True,0.0,True
+24,31,Telecommunication,158794.71,133707.52,65227.39,Department of Telecommunications,31,158794.71,133707.52,65227.39,0,True,0.0,True,0.0,True,0.0,True
+24,8,Waste & Water,4039.12,4060.05,1660.39,"Department of Water Resources, River Development & GR",8,4039.12,4060.05,1660.3899999999999,0,True,0.0,True,0.0,True,-2.2737367544323206e-13,True
+24,25,Water Resources,93446.16,188749.34,132941.59,"Department of Water Resources, River Development & GR",25,93446.16,188749.34,132941.59,0,True,0.0,True,0.0,True,0.0,True
+24,25,Aviation & Aviation Infrastructure,21345.13,23140.61,12508.51,Ministry of Civil Aviation,25,21345.13,23140.61,12508.51,0,True,0.0,True,0.0,True,0.0,True
+24,113,Coal,182723.68,180415.34,49478.23,Ministry of Coal,113,182723.68,180415.34,49478.23,0,True,0.0,True,0.0,True,0.0,True
+24,6,Electricity Generation,36781.81,36781.81,6710.49,Ministry of Coal,6,36781.81,36781.81,6710.49,0,True,0.0,True,0.0,True,0.0,True
+24,2,Railways,3485.86,5002.87,2577.5,Ministry of Coal,2,3485.86,5002.870000000001,2577.5,0,True,0.0,True,9.094947017729282e-13,True,0.0,True
+24,22,Healthcare,17744.26,21543.32,8894.14,Ministry of Health & Family Welfare,22,17744.260000000002,21543.32,8894.14,0,True,3.637978807091713e-12,True,0.0,True,0.0,True
+24,1,Construction,644.0,644.0,245.81,Ministry of Housing & Urban Affairs,1,644.0,644.0,245.81,0,True,0.0,True,0.0,True,0.0,True
+24,3,Real Estate,33210.85,33277.0,15750.12,Ministry of Housing & Urban Affairs,3,33210.85,33277.0,15750.12,0,True,0.0,True,0.0,True,0.0,True
+24,31,Urban Public Transport,300972.76,305984.77,150135.21,Ministry of Housing & Urban Affairs,31,300972.76,305984.77,150135.21,0,True,0.0,True,0.0,True,0.0,True
+24,15,Waste & Water,3750.55,3849.83,2958.54,Ministry of Housing & Urban Affairs,15,3750.5499999999997,3849.83,2958.54,0,True,-4.547473508864641e-13,True,0.0,True,0.0,True
+24,9,Healthcare,2299.24,2496.24,1280.49,Ministry of Labour and Employment,9,2299.24,2496.24,1280.49,0,True,0.0,True,0.0,True,0.0,True
+24,1,Construction,255.37,255.37,107.32,Ministry of Mines,1,255.37,255.37,107.32,0,True,0.0,True,0.0,True,0.0,True
+24,5,Metals & Mining,7989.36,12087.17,7604.51,Ministry of Mines,5,7989.36,12087.17,7604.51,0,True,0.0,True,0.0,True,0.0,True
+24,13,Energy Storage,25585.08,28543.49,23905.73,Ministry of Petroleum & Natural Gas,13,25585.08,28543.49,23905.73,0,True,0.0,True,0.0,True,0.0,True
+24,104,Oil & Gas,378266.59,413513.68,207444.55,Ministry of Petroleum & Natural Gas,104,378266.58999999997,413513.68,207444.55,0,True,-5.820766091346741e-11,True,0.0,True,0.0,True
+24,5,Shipping,8662.44,8703.05,5756.23,"Ministry of Ports, Shipping and Waterways",5,8662.44,8703.05,5756.23,0,True,0.0,True,0.0,True,0.0,True
+24,1,"Tourism, Hospitality & Wellness",573.0,1238.05,721.72,"Ministry of Ports, Shipping and Waterways",1,573.0,1238.05,721.72,0,True,0.0,True,0.0,True,0.0,True
+24,2,Coal,2083.0,2365.0,1083.11,Ministry of Power,2,2083.0,2365.0,1083.1100000000001,0,True,0.0,True,0.0,True,2.2737367544323206e-13,True
+24,32,Electricity Generation,341992.96,390467.35,136444.79,Ministry of Power,32,341992.96,390467.35,136444.79,0,True,0.0,True,0.0,True,0.0,True
+24,74,Transmission & Distribution,255953.2,261916.77,72180.69,Ministry of Power,74,255953.19999999998,261916.77,72180.69,0,True,-2.9103830456733704e-11,True,0.0,True,0.0,True
+24,288,Railways,602243.29,737665.4,372520.92,Ministry of Railways,288,602243.29,737665.4,372520.92,0,True,0.0,True,0.0,True,0.0,True
+25,972,Roads & Highways,940730.85,955244.51,487363.99,Ministry of Road Transport & Highways,972,940730.85,955244.51,487363.99,0,True,0.0,True,0.0,True,0.0,True
+25,3,Metals & Mining,2114.35,2170.55,353.17,Ministry of Steel,3,2114.35,2170.55,353.17,0,True,0.0,True,0.0,True,0.0,True
+25,26,Steel,19237.19,19955.48,8556.54,Ministry of Steel,26,19237.190000000002,19955.48,8556.54,0,True,3.637978807091713e-12,True,0.0,True,0.0,True

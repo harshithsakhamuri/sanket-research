@@ -1,0 +1,98 @@
+{
+  "report_month": "2024-06",
+  "definition": "due_by_report_date = original_completion <= report month (diagnostic only, not a feature)",
+  "groups": [
+    {
+      "group": "due_by_report_date",
+      "n": 1056,
+      "delayed": 978,
+      "delay_rate": 0.9261363636363636,
+      "ci_low": 0.9087698656036266,
+      "ci_high": 0.9404137480945817
+    },
+    {
+      "group": "not_yet_due",
+      "n": 723,
+      "delayed": 127,
+      "delay_rate": 0.17565698478561548,
+      "ci_low": 0.14965412598811606,
+      "ci_high": 0.20508824008184878
+    }
+  ],
+  "rule_auc_test": {
+    "estimate": 0.8633986928104574,
+    "ci_low": 0.8242164379721956,
+    "ci_high": 0.8990332874499066,
+    "se": 0.019400671947377053,
+    "n_resamples": 1000
+  },
+  "model_vs_rule_paired": {
+    "model_auc_test": {
+      "estimate": 0.9214010390480978,
+      "ci_low": 0.8899022688533773,
+      "ci_high": 0.949109003007749,
+      "se": 0.01516823041160273,
+      "n_resamples": 1000
+    },
+    "model_minus_rule_auc_test": {
+      "estimate": 0.058002346237640334,
+      "ci_low": 0.03401140356661096,
+      "ci_high": 0.08316706813767302,
+      "se": 0.012446068619305988,
+      "n_resamples": 1000
+    },
+    "probability": "p_sigmoid"
+  },
+  "rule_auc_all_rows": 0.8846704351679042,
+  "model": "xgb",
+  "model_auc_test_by_group": {
+    "due_by_report_date": {
+      "n": 216,
+      "delayed": 195,
+      "auc": {
+        "estimate": 0.7167277167277167,
+        "ci_low": 0.614912671751869,
+        "ci_high": 0.8223481178421321,
+        "se": 0.052603127780648865,
+        "n_resamples": 1000
+      }
+    },
+    "not_yet_due": {
+      "n": 140,
+      "delayed": 26,
+      "auc": {
+        "estimate": 0.8228744939271255,
+        "ci_low": 0.7396902878340931,
+        "ci_high": 0.8943792829849802,
+        "se": 0.040522813428376554,
+        "n_resamples": 1000
+      }
+    }
+  },
+  "cv_within_group": {
+    "due_by_report_date": {
+      "majority": {
+        "auc_mean": 0.5,
+        "auc_std": 0.0,
+        "brier_mean": 0.06840644734776788
+      },
+      "xgb": {
+        "auc_mean": 0.706053331589046,
+        "auc_std": 0.05151865207201229,
+        "brier_mean": 0.06801189333200455
+      }
+    },
+    "not_yet_due": {
+      "majority": {
+        "auc_mean": 0.5,
+        "auc_std": 0.0,
+        "brier_mean": 0.14480522207855526
+      },
+      "xgb": {
+        "auc_mean": 0.77272151116857,
+        "auc_std": 0.04387179380853808,
+        "brier_mean": 0.12400439580281576
+      }
+    }
+  }
+}

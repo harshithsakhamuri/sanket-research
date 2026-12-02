@@ -1,0 +1,16 @@
+column,mean_abs_shap
+num__approval_year,1.8578006
+num__planned_duration_months,1.1995316
+num__log_original_cost,0.28473672
+cat__agency_IOCL,0.13457893
+cat__agency_NHIDCL,0.11421642
+cat__state_ANDHRA PRADESH,0.088554725
+cat__agency_MoRTH,0.057935543
+cat__state_UTTARAKHAND,0.05642973
+cat__sector_RAILWAYS,0.053695325
+cat__state_HIMACHAL PRADESH,0.05223366
+cat__agency_NHAI,0.043465648
+cat__state_MADHYA PRADESH,0.039969906
+cat__state_KARNATAKA,0.037204575
+cat__sector_COAL,0.035116363
+cat__state_MAHARASHTRA,0.03315833
