@@ -145,3 +145,31 @@ def test_preprocessing_inside_pipeline():
     assert [n for n, _ in pipe.steps] == ["prep", "clf"]
     cols = {c for _, _, cs in pipe.named_steps["prep"].transformers for c in cs}
     assert cols == set(D.SANCTION_FEATURES)
+
+
+# ---------------------------------------------------------------- unit: finite-sample coverage check
+def test_coverage_null_matches_simulated_split_conformal():
+    """The beta-binomial reference used by conformal_check.json matches SplitConformal on exchangeable data."""
+    from bhoomiguard.conformal import SplitConformal
+    from research.mospi.experiments import _null_summary, conformal_rank, coverage_null
+
+    n_cal, n_test, alpha = 40, 30, 0.1
+    pmf = coverage_null(n_cal, alpha, n_test)
+    assert pmf.sum() == pytest.approx(1.0)
+    r = conformal_rank(n_cal, alpha)
+    assert r >= np.ceil((n_cal + 1) * (1 - alpha))          # never below the finite-sample rank: valid
+    mean = (np.arange(n_test + 1) * pmf).sum() / n_test
+    assert mean == pytest.approx(r / (n_cal + 1))
+    assert mean >= 1 - alpha
+    rng = np.random.default_rng(42)
+    covered = []
+    for _ in range(4000):
+        p = rng.uniform(size=n_cal + n_test)
+        y = (rng.uniform(size=p.size) < p).astype(int)
+        sc = SplitConformal.fit(p[:n_cal], y[:n_cal], alpha)
+        covered.append(round(sc.evaluate(p[n_cal:], y[n_cal:])["coverage"] * n_test))
+    sim = np.bincount(covered, minlength=n_test + 1) / len(covered)
+    assert np.abs(np.cumsum(sim) - np.cumsum(pmf)).max() < 0.03
+    s = _null_summary(pmf, int(round(mean * n_test)))
+    assert s["range95_low"] <= mean <= s["range95_high"]
+    assert 0 < s["p_at_most_observed"] < 1

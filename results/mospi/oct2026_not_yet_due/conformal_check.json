@@ -1,0 +1,57 @@
+{
+  "alpha": 0.1,
+  "target_coverage": 0.9,
+  "assumption": "calibration (validation) and test projects exchangeable: random splits of one report",
+  "not_covered": "other report dates or data sources (no exchangeability between editions)",
+  "method": "beta-binomial reference distribution of the covered count, Beta(rank, n_cal + 1 - rank) coverage, rank = order statistic that SplitConformal selects",
+  "split": {
+    "n_calibration": 161,
+    "rank": 147,
+    "n_test": 162,
+    "covered": 147,
+    "coverage": 0.9074074074074074,
+    "expected_coverage": 0.9074074074074961,
+    "range95_low": 0.8395061728395061,
+    "range95_high": 0.9629629629629629,
+    "p_at_most_observed": 0.5070205619738858,
+    "p_at_least_observed": 0.5688015073434701
+  },
+  "mondrian": {
+    "classes": {
+      "delayed": {
+        "n_calibration": 27,
+        "rank": 27,
+        "n_test": 27,
+        "covered": 27,
+        "coverage": 1.0,
+        "expected_coverage": 0.964285714285714,
+        "range95_low": 0.8148148148148148,
+        "range95_high": 1.0,
+        "p_at_most_observed": 0.9999999999999996,
+        "p_at_least_observed": 0.5000000000000003
+      },
+      "not_delayed": {
+        "n_calibration": 134,
+        "rank": 123,
+        "n_test": 135,
+        "covered": 129,
+        "coverage": 0.9555555555555556,
+        "expected_coverage": 0.9111111111110811,
+        "range95_low": 0.837037037037037,
+        "range95_high": 0.9703703703703703,
+        "p_at_most_observed": 0.9366656511903956,
+        "p_at_least_observed": 0.10775927103568361
+      }
+    },
+    "overall": {
+      "n_test": 162,
+      "covered": 156,
+      "coverage": 0.9629629629629629,
+      "expected_coverage": 0.9199735449735144,
+      "range95_low": 0.8518518518518519,
+      "range95_high": 0.9691358024691358,
+      "p_at_most_observed": 0.9577176500971325,
+      "p_at_least_observed": 0.07529354486190076
+    }
+  }
+}

@@ -24,7 +24,7 @@ from .figures import FIGURE_NAMES
 from .summary import value_ci
 
 REQUIRED = ["provenance.json", "validation.json", "validation_report.md", "dataset_profile.json", "cv_sanction.json",
-            "cv_status_aware.json", "calibration.json", "test_metrics.json", "conformal.json", "loso.json", "shap.json",
+            "cv_status_aware.json", "calibration.json", "test_metrics.json", "conformal.json", "conformal_check.json", "loso.json", "shap.json",
             "ranking.json", "regression.json", "status_aware.json", "snapshot_check.json", "elapsed_baseline.json",
             "tables.tex", "summary.md", "spot_check_rows.csv", "reliability_test.csv", "ranking_curve.csv"]
 

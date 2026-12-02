@@ -107,3 +107,31 @@
 2026-12-02 10:56:45,339 INFO research.mospi: wrote results/mospi/paper_tables.json
 2026-12-02 10:56:45,339 INFO research.mospi: wrote results/mospi/paper_tables.md
 2026-12-02 10:56:45,339 INFO research.mospi: wrote results/mospi/paper_tables.tex
+2026-12-02 13:18:39,228 INFO research.mospi: wrote results/mospi/june2024_unified_label/conformal_check.json
+2026-12-02 13:18:39,545 INFO research.mospi: figure mospi/cv_benchmark
+2026-12-02 13:18:39,730 INFO research.mospi: figure mospi/reliability
+2026-12-02 13:18:39,912 INFO research.mospi: figure mospi/conformal_coverage
+2026-12-02 13:18:40,054 INFO research.mospi: figure mospi/loso_auc
+2026-12-02 13:18:40,238 INFO research.mospi: figure mospi/shap_summary
+2026-12-02 13:18:41,075 INFO research.mospi: figure mospi/shap_beeswarm
+2026-12-02 13:18:41,391 INFO research.mospi: figure mospi/risk_ranking
+2026-12-02 13:18:41,791 INFO research.mospi: figure mospi/snapshot_check
+2026-12-02 13:18:42,173 INFO research.mospi: figure mospi/cv_status_aware
+2026-12-02 13:18:42,194 INFO research.mospi: wrote results/mospi/june2024_unified_label/tables.tex
+2026-12-02 13:18:42,269 INFO research.mospi: wrote results/mospi/june2024_unified_label/summary.md
+2026-12-02 13:18:42,285 INFO research.mospi: wrote results/mospi/june2024_unified_label/run_manifest.json
+2026-12-02 13:18:42,285 INFO research.mospi: MoSPI study june2024_unified done in 3.1s
+2026-12-02 13:24:00,311 INFO research.mospi: wrote results/mospi/june2024_unified_label/conformal_check.json
+2026-12-02 13:24:00,654 INFO research.mospi: figure mospi/cv_benchmark
+2026-12-02 13:24:00,830 INFO research.mospi: figure mospi/reliability
+2026-12-02 13:24:01,026 INFO research.mospi: figure mospi/conformal_coverage
+2026-12-02 13:24:01,173 INFO research.mospi: figure mospi/loso_auc
+2026-12-02 13:24:01,363 INFO research.mospi: figure mospi/shap_summary
+2026-12-02 13:24:01,948 INFO research.mospi: figure mospi/shap_beeswarm
+2026-12-02 13:24:02,144 INFO research.mospi: figure mospi/risk_ranking
+2026-12-02 13:24:02,420 INFO research.mospi: figure mospi/snapshot_check
+2026-12-02 13:24:02,664 INFO research.mospi: figure mospi/cv_status_aware
+2026-12-02 13:24:02,666 INFO research.mospi: wrote results/mospi/june2024_unified_label/tables.tex
+2026-12-02 13:24:02,709 INFO research.mospi: wrote results/mospi/june2024_unified_label/summary.md
+2026-12-02 13:24:02,716 INFO research.mospi: wrote results/mospi/june2024_unified_label/run_manifest.json
+2026-12-02 13:24:02,716 INFO research.mospi: MoSPI study june2024_unified done in 2.4s

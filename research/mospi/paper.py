@@ -319,6 +319,25 @@ def facts() -> list[dict]:
         _cell(J, f"snapshot_check.json:cv_within_group|not_yet_due|{j_model}|auc_mean",
               f"snapshot_check.json:cv_within_group|not_yet_due|{j_model}|auc_std",
               fn=lambda m, sd: [m, sd], fmt=lambda v: f"{v[0]:.3f} ± {v[1]:.3f}"))
+    # V-B: conformal coverage and the finite-sample check under exchangeability
+    add("june2024_split_coverage", "V-B", "june2024: split-conformal coverage [95% CI]",
+        _cell(J, "conformal.json:split|coverage", fmt=_ci_fmt()))
+    add("june2024_split_class_coverage", "V-B", "june2024: split-conformal coverage, delayed / not delayed",
+        _cell(J, "conformal.json:split|point|coverage_delayed", "conformal.json:split|point|coverage_not_delayed",
+              fn=lambda a, b: [a, b], fmt=lambda v: f"{v[0]:.3f} / {v[1]:.3f}"))
+    for s in FULL:
+        add(f"{s}_coverage_null", "V-B", f"{s}: split-conformal test coverage under exchangeability: "
+            "expected; central 95% range; P(coverage <= observed)",
+            _cell(s, "conformal_check.json:split|expected_coverage", "conformal_check.json:split|range95_low",
+                  "conformal_check.json:split|range95_high", "conformal_check.json:split|p_at_most_observed",
+                  fn=lambda e, lo, hi, p: [e, lo, hi, p],
+                  formula="beta-binomial(n_test, r, n_cal + 1 - r), r = rank of the conformal quantile",
+                  fmt=lambda v: f"{v[0]:.3f}; [{v[1]:.3f}, {v[2]:.3f}]; {v[3]:.3f}"))
+    add("june2024_mondrian_null", "V-B", "june2024: Mondrian test coverage of delayed projects under exchangeability: "
+        "observed; P(coverage <= observed)",
+        _cell(J, "conformal_check.json:mondrian|classes|delayed|coverage",
+              "conformal_check.json:mondrian|classes|delayed|p_at_most_observed",
+              fn=lambda c, p: [c, p], fmt=lambda v: f"{v[0]:.3f}; {v[1]:.3f}"))
     # V-B: not yet due (October 2026)
     t = "test_metrics.json:at_threshold"
     add("nyd_test_delayed", "V-B", "oct2026, not yet due: test projects (delayed)",

@@ -27,7 +27,7 @@ from .figures import FIGURE_NAMES
 from .summary import value_ci
 
 COMMON_REQUIRED = ["dataset_profile.json", "cv_sanction.json", "cv_status_aware.json", "calibration.json",
-                   "test_metrics.json", "conformal.json", "loso.json", "shap.json", "ranking.json", "regression.json",
+                   "test_metrics.json", "conformal.json", "conformal_check.json", "loso.json", "shap.json", "ranking.json", "regression.json",
                    "status_aware.json", "snapshot_check.json", "elapsed_baseline.json", "cv_sanction_pool_check.json",
                    "tables.tex", "summary.md",
                    "reliability_test.csv", "ranking_curve.csv", "test_predictions.csv"]

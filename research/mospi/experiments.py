@@ -710,6 +710,91 @@ def pool_check(m: pd.DataFrame) -> dict:
     return out
 
 
+def conformal_rank(n_cal: int, alpha: float) -> int:
+    """Rank (1-based) of the calibration score that ``SplitConformal`` uses as its quantile.
+
+    It applies ``np.quantile(scores, ceil((n_cal + 1)(1 - alpha)) / n_cal, method="higher")``; this
+    mirrors that call on the ranks themselves, so the check follows the implementation exactly
+    (the call selects one order statistic above ceil((n_cal + 1)(1 - alpha)) unless that is n_cal,
+    which is slightly conservative and keeps coverage >= 1 - alpha).
+    """
+    level = np.ceil((n_cal + 1) * (1 - alpha)) / n_cal
+    return int(np.quantile(np.arange(n_cal), level, method="higher")) + 1
+
+
+def coverage_null(n_cal: int, alpha: float, n_test: int) -> np.ndarray:
+    """Distribution of the number of covered test projects under exchangeability.
+
+    If ``SplitConformal`` uses the r-th smallest of ``n_cal`` calibration scores (``conformal_rank``),
+    then for exchangeable, almost surely distinct scores the coverage given the calibration set is
+    Beta(r, n_cal + 1 - r), and the covered count on ``n_test`` new projects is beta-binomial
+    (Vovk 2012; Angelopoulos and Bates 2023). Returns the probability mass function over 0..n_test.
+    """
+    r = conformal_rank(n_cal, alpha)
+    return st.betabinom(n_test, r, n_cal + 1 - r).pmf(np.arange(n_test + 1))
+
+
+def _null_summary(pmf: np.ndarray, covered: int) -> dict:
+    n = len(pmf) - 1
+    cdf = np.cumsum(pmf)
+    lo = int(np.searchsorted(cdf, 0.025))
+    hi = int(np.searchsorted(cdf, 0.975))
+    return {"n_test": n, "covered": int(covered), "coverage": covered / n,
+            "expected_coverage": float((np.arange(n + 1) * pmf).sum() / n),
+            "range95_low": lo / n, "range95_high": hi / n,
+            "p_at_most_observed": float(cdf[covered]),
+            "p_at_least_observed": float(1.0 - (cdf[covered - 1] if covered > 0 else 0.0))}
+
+
+def coverage_check() -> dict:
+    """Finite-sample check of the saved conformal test coverage against what exchangeability implies.
+
+    Uses only the saved ``conformal.json`` (calibration sizes, alpha, test coverages) and the class
+    counts of ``test_predictions.csv``; it refits nothing. For split conformal the reference
+    distribution is that of overall coverage; for Mondrian, that of each class and of their sum. A
+    small ``p_at_most_observed`` says the test coverage is lower than exchangeability makes likely;
+    a large one says the shortfall is consistent with it, which does not show that the target is met.
+    """
+    conf = load_json("conformal.json")
+    y = pd.read_csv(common.results_dir() / "test_predictions.csv")["y"].to_numpy()
+    n_cls = {"delayed": int((y == 1).sum()), "not_delayed": int((y == 0).sum())}
+    alpha = conf["alpha"]
+
+    def count(pt, key, n):
+        return int(round(pt[key] * n))
+
+    sp = conf["split"]
+    n_cal = sp["fit"]["n_calibration"]
+    split = {"n_calibration": n_cal, "rank": conformal_rank(n_cal, alpha),
+             **_null_summary(coverage_null(n_cal, alpha, len(y)), count(sp["point"], "coverage", len(y)))}
+    mo = conf["mondrian"]
+    n_cal_c = {"delayed": mo["fit"]["n_calibration_delay"], "not_delayed": mo["fit"]["n_calibration_no_delay"]}
+    pmfs, classes, total = {}, {}, 0
+    for c in ("delayed", "not_delayed"):
+        pmfs[c] = coverage_null(n_cal_c[c], alpha, n_cls[c])
+        cov_c = count(mo["point"], f"coverage_{c}", n_cls[c])
+        total += cov_c
+        classes[c] = {"n_calibration": n_cal_c[c], "rank": conformal_rank(n_cal_c[c], alpha),
+                      **_null_summary(pmfs[c], cov_c)}
+    mondrian = {"classes": classes,
+                "overall": _null_summary(np.convolve(pmfs["delayed"], pmfs["not_delayed"]), total)}
+    out = {"alpha": alpha, "target_coverage": 1 - alpha,
+           "assumption": "calibration (validation) and test projects exchangeable: random splits of one report",
+           "not_covered": "other report dates or data sources (no exchangeability between editions)",
+           "method": "beta-binomial reference distribution of the covered count, Beta(rank, n_cal + 1 - rank) coverage, "
+                     "rank = order statistic that SplitConformal selects",
+           "split": split, "mondrian": mondrian}
+    save_json("conformal_check.json", out)
+    return out
+
+
+def run_coverage_check() -> dict:
+    """Rerun only the finite-sample coverage check (needs the saved conformal.json and test_predictions.csv)."""
+    t0 = time.perf_counter()
+    coverage_check()
+    return {"coverage_check": time.perf_counter() - t0}
+
+
 def run_pool() -> dict:
     """Rerun only the candidate-pool check (needs the saved cv_sanction.json and cv_sanction_folds.csv)."""
     m = D.modelling_frame(D.load())
@@ -744,6 +829,7 @@ def run_all() -> dict:
     t0 = time.perf_counter(); cv = cv_benchmark(m, D.SANCTION_FEATURES, "sanction"); timings["cv"] = time.perf_counter() - t0
     t0 = time.perf_counter(); pool_check(m); timings["pool_check"] = time.perf_counter() - t0
     t0 = time.perf_counter(); h = heldout(m, cv); timings["heldout"] = time.perf_counter() - t0
+    t0 = time.perf_counter(); coverage_check(); timings["coverage_check"] = time.perf_counter() - t0
     t0 = time.perf_counter(); snapshot_check(m, cv); timings["snapshot"] = time.perf_counter() - t0
     t0 = time.perf_counter(); elapsed_baseline(m); timings["elapsed_baseline"] = time.perf_counter() - t0
     t0 = time.perf_counter(); loso(m, cv); timings["loso"] = time.perf_counter() - t0

@@ -293,3 +293,39 @@
 2026-12-02 10:47:03,259 INFO research.mospi: wrote results/mospi/summary.md
 2026-12-02 10:47:03,259 INFO research.mospi: wrote results/mospi/run_manifest.json
 2026-12-02 10:47:03,259 INFO research.mospi: MoSPI study june2024 done in 146.5s
+2026-12-02 13:18:22,132 INFO research.mospi: wrote results/mospi/conformal_check.json
+2026-12-02 13:18:23,854 INFO research.mospi: figure mospi/cv_benchmark
+2026-12-02 13:18:24,185 INFO research.mospi: figure mospi/reliability
+2026-12-02 13:18:24,408 INFO research.mospi: figure mospi/conformal_coverage
+2026-12-02 13:18:24,764 INFO research.mospi: figure mospi/loso_auc
+2026-12-02 13:18:25,084 INFO research.mospi: figure mospi/shap_summary
+2026-12-02 13:18:26,089 INFO research.mospi: figure mospi/shap_beeswarm
+2026-12-02 13:18:26,392 INFO research.mospi: figure mospi/risk_ranking
+2026-12-02 13:18:26,855 INFO research.mospi: figure mospi/snapshot_check
+2026-12-02 13:18:27,286 INFO research.mospi: figure mospi/cv_status_aware
+2026-12-02 13:18:27,313 INFO research.mospi: wrote results/mospi/tables.tex
+2026-12-02 13:18:27,398 INFO research.mospi: wrote results/mospi/summary.md
+2026-12-02 13:18:27,398 INFO research.mospi: wrote results/mospi/run_manifest.json
+2026-12-02 13:18:27,398 INFO research.mospi: MoSPI study june2024 done in 5.3s
+2026-12-02 13:22:00,802 INFO research.mospi: wrote results/mospi/oct2026/comparison_with_june2024.md
+2026-12-02 13:22:00,895 INFO research.mospi: wrote results/mospi/paper_tables.json
+2026-12-02 13:22:00,895 INFO research.mospi: wrote results/mospi/paper_tables.md
+2026-12-02 13:22:00,895 INFO research.mospi: wrote results/mospi/paper_tables.tex
+2026-12-02 13:23:46,273 INFO research.mospi: wrote results/mospi/conformal_check.json
+2026-12-02 13:23:46,653 INFO research.mospi: figure mospi/cv_benchmark
+2026-12-02 13:23:46,838 INFO research.mospi: figure mospi/reliability
+2026-12-02 13:23:47,039 INFO research.mospi: figure mospi/conformal_coverage
+2026-12-02 13:23:47,189 INFO research.mospi: figure mospi/loso_auc
+2026-12-02 13:23:47,378 INFO research.mospi: figure mospi/shap_summary
+2026-12-02 13:23:48,338 INFO research.mospi: figure mospi/shap_beeswarm
+2026-12-02 13:23:48,671 INFO research.mospi: figure mospi/risk_ranking
+2026-12-02 13:23:49,132 INFO research.mospi: figure mospi/snapshot_check
+2026-12-02 13:23:49,573 INFO research.mospi: figure mospi/cv_status_aware
+2026-12-02 13:23:49,573 INFO research.mospi: wrote results/mospi/tables.tex
+2026-12-02 13:23:49,670 INFO research.mospi: wrote results/mospi/summary.md
+2026-12-02 13:23:49,681 INFO research.mospi: wrote results/mospi/run_manifest.json
+2026-12-02 13:23:49,681 INFO research.mospi: MoSPI study june2024 done in 3.4s
+2026-12-02 13:24:04,769 INFO research.mospi: wrote results/mospi/oct2026/comparison_with_june2024.md
+2026-12-02 13:24:04,814 INFO research.mospi: wrote results/mospi/paper_tables.json
+2026-12-02 13:24:04,816 INFO research.mospi: wrote results/mospi/paper_tables.md
+2026-12-02 13:24:04,816 INFO research.mospi: wrote results/mospi/paper_tables.tex

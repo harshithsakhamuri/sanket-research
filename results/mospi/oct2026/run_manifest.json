@@ -30,5 +30,57 @@
     "skip_extract": false,
     "figures_only": false,
     "study": "oct2026"
-  }
+  },
+  "partial_runs": [
+    {
+      "finished_at": "2026-12-02T07:48:32+00:00",
+      "seed": 42,
+      "python": "3.12.10",
+      "libraries": {
+        "pdfplumber": "0.11.11",
+        "scikit-learn": "1.9.1",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.4.1",
+        "shap": "0.54.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1"
+      },
+      "step_seconds": {
+        "coverage_check": 0.004642500018235296,
+        "figures_tables_summary": 3.1124463999876752
+      },
+      "total_seconds": 3.120785800041631,
+      "args": {
+        "skip_extract": false,
+        "figures_only": false,
+        "only_coverage": true,
+        "study": "oct2026"
+      }
+    },
+    {
+      "finished_at": "2026-12-02T07:53:54+00:00",
+      "seed": 42,
+      "python": "3.12.10",
+      "libraries": {
+        "pdfplumber": "0.11.11",
+        "scikit-learn": "1.9.1",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.4.1",
+        "shap": "0.54.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1"
+      },
+      "step_seconds": {
+        "coverage_check": 0.006624200032092631,
+        "figures_tables_summary": 2.430562099965755
+      },
+      "total_seconds": 2.4406090999837033,
+      "args": {
+        "skip_extract": false,
+        "figures_only": false,
+        "only_coverage": true,
+        "study": "oct2026"
+      }
+    }
+  ]
 }

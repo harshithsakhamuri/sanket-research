@@ -1567,6 +1567,88 @@
       ]
     },
     {
+      "key": "june2024_split_coverage",
+      "section": "V-B",
+      "label": "june2024: split-conformal coverage [95% CI]",
+      "value": {
+        "estimate": 0.8792134831460674,
+        "ci_low": 0.8455056179775281,
+        "ci_high": 0.9101825842696628,
+        "se": 0.017614190018329857,
+        "n_resamples": 1000
+      },
+      "display": "0.879 [0.846, 0.910]",
+      "sources": [
+        "june2024/conformal.json:split|coverage"
+      ]
+    },
+    {
+      "key": "june2024_split_class_coverage",
+      "section": "V-B",
+      "label": "june2024: split-conformal coverage, delayed / not delayed",
+      "value": [
+        0.9230769230769231,
+        0.8074074074074075
+      ],
+      "display": "0.923 / 0.807",
+      "sources": [
+        "june2024/conformal.json:split|point|coverage_delayed",
+        "june2024/conformal.json:split|point|coverage_not_delayed"
+      ]
+    },
+    {
+      "key": "june2024_coverage_null",
+      "section": "V-B",
+      "label": "june2024: split-conformal test coverage under exchangeability: expected; central 95% range; P(coverage <= observed)",
+      "value": [
+        0.904761904761305,
+        0.8595505617977528,
+        0.9438202247191011,
+        0.1373112475250532
+      ],
+      "display": "0.905; [0.860, 0.944]; 0.137",
+      "sources": [
+        "june2024/conformal_check.json:split|expected_coverage",
+        "june2024/conformal_check.json:split|range95_low",
+        "june2024/conformal_check.json:split|range95_high",
+        "june2024/conformal_check.json:split|p_at_most_observed"
+      ],
+      "formula": "beta-binomial(n_test, r, n_cal + 1 - r), r = rank of the conformal quantile"
+    },
+    {
+      "key": "oct2026_coverage_null",
+      "section": "V-B",
+      "label": "oct2026: split-conformal test coverage under exchangeability: expected; central 95% range; P(coverage <= observed)",
+      "value": [
+        0.9034852546922801,
+        0.8579088471849866,
+        0.9436997319034852,
+        0.6996525321845566
+      ],
+      "display": "0.903; [0.858, 0.944]; 0.700",
+      "sources": [
+        "oct2026/conformal_check.json:split|expected_coverage",
+        "oct2026/conformal_check.json:split|range95_low",
+        "oct2026/conformal_check.json:split|range95_high",
+        "oct2026/conformal_check.json:split|p_at_most_observed"
+      ],
+      "formula": "beta-binomial(n_test, r, n_cal + 1 - r), r = rank of the conformal quantile"
+    },
+    {
+      "key": "june2024_mondrian_null",
+      "section": "V-B",
+      "label": "june2024: Mondrian test coverage of delayed projects under exchangeability: observed; P(coverage <= observed)",
+      "value": [
+        0.8823529411764706,
+        0.21817730536941407
+      ],
+      "display": "0.882; 0.218",
+      "sources": [
+        "june2024/conformal_check.json:mondrian|classes|delayed|coverage",
+        "june2024/conformal_check.json:mondrian|classes|delayed|p_at_most_observed"
+      ]
+    },
+    {
       "key": "nyd_test_delayed",
       "section": "V-B",
       "label": "oct2026, not yet due: test projects (delayed)",

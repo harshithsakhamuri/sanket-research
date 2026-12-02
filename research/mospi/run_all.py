@@ -15,7 +15,8 @@ Steps: extract (PDF -> CSV + validation), experiments, figures, tables, summary.
 ``--skip-extract`` reuses the extracted CSV; ``--figures-only`` rebuilds figures/tables/summary;
 ``--only-snapshot`` reruns only the deadline-rule diagnostic, ``--only-elapsed`` only the elapsed-time
 baselines on the not-yet-due test projects, ``--only-pool`` only the candidate-pool check (decision tree
-and SVC added to the CV benchmark); each then rebuilds figures/tables/summary.
+and SVC added to the CV benchmark), ``--only-coverage`` only the finite-sample conformal coverage check
+(conformal_check.json); each then rebuilds figures/tables/summary.
 """
 from __future__ import annotations
 
@@ -39,13 +40,13 @@ def _steps(study: str):
 
 
 def run_study(study: str, skip_extract: bool = False, figures_only: bool = False, only_snapshot: bool = False,
-              only_elapsed: bool = False, only_pool: bool = False) -> dict:
+              only_elapsed: bool = False, only_pool: bool = False, only_coverage: bool = False) -> dict:
     common.use(study)
     setup_logging()
     extract_fn, tables_fn, summary_fn = _steps(study)
     t_all = time.perf_counter()
     timings: dict = {}
-    partial = only_snapshot or only_elapsed or only_pool
+    partial = only_snapshot or only_elapsed or only_pool or only_coverage
     if partial and not figures_only:
         if only_snapshot:
             timings.update(experiments.run_snapshot())
@@ -53,6 +54,8 @@ def run_study(study: str, skip_extract: bool = False, figures_only: bool = False
             timings.update(experiments.run_elapsed())
         if only_pool:
             timings.update(experiments.run_pool())
+        if only_coverage:
+            timings.update(experiments.run_coverage_check())
     elif not figures_only:
         if extract_fn and not skip_extract:
             t0 = time.perf_counter()
@@ -72,6 +75,8 @@ def run_study(study: str, skip_extract: bool = False, figures_only: bool = False
         args["only_elapsed"] = True
     if only_pool:
         args["only_pool"] = True
+    if only_coverage:
+        args["only_coverage"] = True
     if study != "june2024":
         args["study"] = study
     entry = {"finished_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -98,8 +103,10 @@ def main(argv: list[str] | None = None) -> None:
                     help="rerun only the elapsed-time baselines on the not-yet-due test projects")
     ap.add_argument("--only-pool", action="store_true",
                     help="rerun only the candidate-pool check (decision tree and SVC on the CV folds)")
+    ap.add_argument("--only-coverage", action="store_true",
+                    help="rerun only the finite-sample conformal coverage check")
     args = ap.parse_args(argv)
-    flags = (args.figures_only, args.only_snapshot, args.only_elapsed, args.only_pool)
+    flags = (args.figures_only, args.only_snapshot, args.only_elapsed, args.only_pool, args.only_coverage)
     if args.study == "all":
         run_study("oct2026", args.skip_extract, *flags)
         run_study("oct2026_nyd", True, *flags)

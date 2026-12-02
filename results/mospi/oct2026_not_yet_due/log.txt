@@ -149,3 +149,31 @@
 2026-12-02 10:53:29,191 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/summary.md
 2026-12-02 10:53:29,205 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/run_manifest.json
 2026-12-02 10:53:29,205 INFO research.mospi: MoSPI study oct2026_nyd done in 117.6s
+2026-12-02 13:18:34,608 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/conformal_check.json
+2026-12-02 13:18:34,921 INFO research.mospi: figure mospi/cv_benchmark
+2026-12-02 13:18:35,079 INFO research.mospi: figure mospi/reliability
+2026-12-02 13:18:35,269 INFO research.mospi: figure mospi/conformal_coverage
+2026-12-02 13:18:35,380 INFO research.mospi: figure mospi/loso_auc
+2026-12-02 13:18:35,570 INFO research.mospi: figure mospi/shap_summary
+2026-12-02 13:18:35,995 INFO research.mospi: figure mospi/shap_beeswarm
+2026-12-02 13:18:36,196 INFO research.mospi: figure mospi/risk_ranking
+2026-12-02 13:18:36,615 INFO research.mospi: figure mospi/snapshot_check
+2026-12-02 13:18:37,096 INFO research.mospi: figure mospi/cv_status_aware
+2026-12-02 13:18:37,112 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/tables.tex
+2026-12-02 13:18:37,163 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/summary.md
+2026-12-02 13:18:37,163 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/run_manifest.json
+2026-12-02 13:18:37,163 INFO research.mospi: MoSPI study oct2026_nyd done in 2.6s
+2026-12-02 13:23:56,131 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/conformal_check.json
+2026-12-02 13:23:56,445 INFO research.mospi: figure mospi/cv_benchmark
+2026-12-02 13:23:56,620 INFO research.mospi: figure mospi/reliability
+2026-12-02 13:23:56,820 INFO research.mospi: figure mospi/conformal_coverage
+2026-12-02 13:23:56,953 INFO research.mospi: figure mospi/loso_auc
+2026-12-02 13:23:57,142 INFO research.mospi: figure mospi/shap_summary
+2026-12-02 13:23:57,586 INFO research.mospi: figure mospi/shap_beeswarm
+2026-12-02 13:23:57,775 INFO research.mospi: figure mospi/risk_ranking
+2026-12-02 13:23:57,987 INFO research.mospi: figure mospi/snapshot_check
+2026-12-02 13:23:58,227 INFO research.mospi: figure mospi/cv_status_aware
+2026-12-02 13:23:58,227 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/tables.tex
+2026-12-02 13:23:58,272 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/summary.md
+2026-12-02 13:23:58,274 INFO research.mospi: wrote results/mospi/oct2026_not_yet_due/run_manifest.json
+2026-12-02 13:23:58,274 INFO research.mospi: MoSPI study oct2026_nyd done in 2.1s
